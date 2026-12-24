@@ -1,0 +1,4344 @@
+
+Gemini
+Cuộc trò chuyện mới
+Thư viện
+Đã lên lịch
+Tuỳ chỉnh
+
+Hiện thêm
+Sổ ghi chú mới
+Kết quả thi tuyển nhà giáo Bắc Ninh 2026
+Đề Thi Học Sinh Giỏi Tiếng Anh 9
+Ứng dụng AI xây dựng môi trường ngoại ngữ THCS
+Tất cả sổ ghi chú
+Hướng dẫn gửi file
+Tạo Quizizz Từ Vựng
+Animal Selection Confusion
+Ôn Tập Tiếng Anh
+Tarot Kết Quả HSK4
+Tìm File Nghe
+Ôn tập Tiếng Anh
+Bài tập tiếng Anh
+Đề cương Tiếng Anh 11
+Tự động hóa chấm điểm
+Cấu Trúc Đoạn HSG
+Danh sách học sinh đạt giải
+Tổng hợp FCE HSG
+Kết quả bài làm
+Tạo Prompt Tử Vi
+Đọc file PDF
+Xuất Đề Word
+Bảng Hỏi Đáp Hoạt Động
+Bảng Luyện Nói
+Bảng Hoạt Động Trường
+Essay Review And Polish
+Bài Tập Đuôi Ed
+Tổng Hợp Key (71-80)
+Tổng Hợp Key
+Giải thích từ vựng
+Ôn thi HSG 9
+Trò chuyện với Gemini
+file:///Users/admin/Downloads/Chinh%20Phu%CC%A3c%20%C4%90e%CC%82%CC%80%20So%CC%82%CC%81%2005%20-%20THCS%20Ca%CC%82%CC%89m%20Giang.html
+
+bạn có làm đc như thế này k
+
+Mình không thể truy cập hoặc đọc trực tiếp file cục bộ (file:///Users/admin/...) nằm trên máy tính của bạn vì lý do bảo mật.
+
+Tuy nhiên, bạn hoàn toàn có thể gửi nội dung cho mình bằng một trong 2 cách sau:
+
+Tải trực tiếp file HTML đó lên (bấm vào biểu tượng dấu + hoặc đính kèm file trong khung chat).
+
+Mở file đó bằng trình duyệt, chụp ảnh màn hình giao diện gửi qua đây (nếu bạn muốn mình xem bố cục/thiết kế), hoặc mở bằng Notepad/VS Code rồi copy mã nguồn dán vào.
+
+Ngay khi xem được mẫu, mình có thể làm lại một bản tương tự (file HTML/CSS/JS trọn gói trong 1 file duy nhất) theo đúng cấu trúc, giao diện và các tính năng bạn cần như: nhập họ tên/lớp, đếm ngược thời gian, chống chuyển tab, hộp thoại xác nhận nộp bài, hay giải thích đáp án chi tiết sau khi nộp.
+
+Làm được hoàn toàn nhé! Giao diện này được xây dựng rất đẹp, trực quan và bắt mắt — kiểu game hóa (gamification) dạng 1 file HTML/CSS/JS duy nhất.
+
+Mình có thể thiết kế lại cho bạn một bản giống hệt về bố cục, màu sắc, hiệu ứng nổi 3D và tính năng, mang thương hiệu của bạn (Ms. Chung / Cô Nguyễn Thị Chung – Trường THCS Cẩm Giang) cho môn Tiếng Anh (Global Success, ôn thi vào 10, hay HSG):
+
+Header: Logo cúp vàng, tiêu đề đề thi, phụ đề (môn, lớp, trường) và khung thông tin GV phụ trách: Nguyễn Thị Chung (kèm SĐT nếu bạn muốn).
+
+Thanh trạng thái & điều khiển:
+
+Tính Điểm (ví dụ +0,25đ/câu), đếm Sao (thưởng chuỗi trả lời đúng) và đồng hồ đếm ngược.
+
+Tùy chọn Thời gian (dropdown: 30s, 45s, 60s, 90s...), nút Bật/Tắt âm thanh hiệu ứng đúng/sai, và nút Chơi lại.
+
+Hệ thống 3 chặng (tabs) & thanh tiến trình cầu vồng:
+
+Ví dụ: 1. Khởi động thông minh → 2. Vượt chướng ngại vật → 3. Chinh phục đỉnh vinh quang.
+
+Thẻ câu hỏi & 4 đáp án A, B, C, D dạng nút 3D:
+
+Đổi màu xanh lá ngay khi chọn đúng (kèm hiệu ứng/âm thanh chúc mừng), màu đỏ khi chọn sai.
+
+Có thể tích hợp thêm giải thích đáp án chi tiết ngay sau khi chọn hoặc ở màn hình tổng kết, cùng tính năng nhập họ tên/lớp và chống chuyển tab nếu bạn cần dùng để kiểm tra.
+
+Bạn muốn làm bộ đề này cho lớp nào / nội dung nào (ví dụ: gửi danh sách câu hỏi kèm đáp án)? Mình sẽ code trọn gói thành 1 file HTML để bạn tải về và mở dùng ngay trên trình duyệt.
+
+ôn thi vào 10
+
+hệ thống 3 chặng tên khác đi
+
+có từ vựng kèm theo sau test
+
+sđt 0967087749
+
+yêu cầu hs chụp ảnh màn hình gửi cô giáo
+
+Tôi sẽ tạo ngay cho bạn ứng dụng web trắc nghiệm game hóa "CHINH PHỤC TIẾNG ANH VÀO 10" trong một file HTML duy nhất, tích hợp đầy đủ giao diện nút bấm nổi 3D tươi sáng, thông tin cô Nguyễn Thị Chung, hệ thống 3 chặng mới, 18 câu hỏi sát đề thi vào 10 kèm giải thích chi tiết, màn hình tổng kết dễ chụp ảnh gửi Zalo và bảng tổng hợp từ vựng sau bài test.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+Ứng dụng đã hoàn thiện trong một file HTML duy nhất với giao diện tươi sáng, nút bấm nổi 3D và đầy đủ tính năng bạn yêu cầu:
+
+Thông tin thương hiệu: Cô Nguyễn Thị Chung – SĐT/Zalo: 0967087749 (Trường THCS Cẩm Giang).
+
+Hệ thống 3 chặng mới: 1. Bứt tốc nền tảng → 2. Chinh phục ngữ pháp → 3. Về đích vào 10 (tổng 18 câu ôn thi vào 10 có giải thích chi tiết).
+
+Màn hình tổng kết: Hiển thị rõ họ tên, lớp, điểm /10, sao, xếp loại kèm khung nhắc học sinh chụp ảnh màn hình gửi Zalo cô giáo.
+
+Tổng hợp từ vựng sau test: Bảng 14 từ vựng, cụm động từ và cấu trúc trọng tâm có phiên âm, nghĩa và ví dụ ngắn gọn.
+
+Bạn có thể bấm nút Preview để chạy thử ngay, hoặc tải file HTML về gửi cho học sinh làm trên điện thoại/máy tính. Nếu bạn muốn thay bộ 18 câu hỏi bằng đề riêng của mình thì gửi mình nhé!
+
+tôi cho nguồn đề
+
+Được luôn cô nhé! Cô cứ gửi nguồn đề qua đây (dán trực tiếp nội dung, gửi ảnh chụp, hoặc đính kèm file Word/PDF/HTML đều được).
+
+Mình sẽ giữ nguyên giao diện nút nổi 3D, thông tin cô Nguyễn Thị Chung (0967087749), hệ thống 3 chặng và khung nhắc học sinh chụp ảnh màn hình, rồi cập nhật toàn bộ câu hỏi, đáp án, giải thích chi tiết và bảng từ vựng theo đúng đề cô gửi vào 1 file HTML duy nhất.
+
+Cô gửi đề đi ạ!
+
+sentences to make a meaningful conversation in each of the following questions.
+
+Question 3.
+
+a. John: That sounds amazing! Italy is such a beautiful country to visit.
+
+b. Mary: Yes, I'm going to Italy next month, and I can't wait to explore the countryside.
+
+c. John: Have you booked your holiday for this summer yet?
+
+A. c-b-a B. b-c-a C. c-a-b D. a-c-b
+
+Question 4.
+
+a. Jack: It's true, I don't have much free time to go out because of my important coming exam. b.Anne: I think you should hang out with your friends to relax.
+
+c. Jack: And I am also very busy with other activities too, but I sometimes go out with my family.
+
+d. Anne: Hi Jack, How are you? I'm sorry to hear that you're so busy with your studies.
+
+A. d-b-a-c B. b-d-c-a C. b-a-c-d D. d-a-b-c
+
+Mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the following questions.
+
+Question 5. As soon as I arrive at the airport, I ________ immediately.
+
+A. will phone B. phone C. have phoned D. am phoning
+
+Question 6. If you’re new to the city, you might need to learn ________ to deal with traffic jams effectively.
+
+A. what B. where C. how D. who
+
+Question 7. Renting an apartment in the city center is usually ________ renting one in the suburbs.
+
+A. as expensive B. more expensive than
+
+C. expensive more than D. expensive than
+
+Question 8. Many young adults worry about ________ trends in job markets.
+
+A. economic B. economics C. economically D. economize
+
+Question 9. Simona ________ in France when she was a child.
+
+A. has lived
+
+B. lived
+
+C. had lived
+
+D. is living
+
+
+
+Question 10: Unless you ________ enough water, you ________ become dehydrated.
+
+A. drink – might B. drink - won’t C. drink – will D. will drink - might
+
+Question 11. We need to ________ our use of plastic to help the environment.
+
+A. look forward to B. catch up with C. get on with D. cut down on
+
+Question 12. We decided ________ this whole week learning to cook traditional food.
+
+A. spending B. to spend C. spent D. spend
+
+Question 13. Despite all the difficulties, they remain ________ about the success of their plan.
+
+A. optimistic B. worried C. unsure D. anxious
+
+Question 14. There are also some commodities, soft drinks, fast food and ________ specialties in this shop.
+
+A. international B. local C. nationwide D. worldwide
+
+Question 15. To succeed in your career, it is important to ________ a decision and take risks.
+
+A. do B. make C. take D. have
+
+Question 16. Watching the sunset from the top of Machu Picchu was a(n) ________ moment of awe and wonder.
+
+A. unpleasant B. helpless C. forgettable D. exhilarating
+
+Read the following advertisement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks.
+
+Community Announcement
+
+Our local community is organizing a “Clean and Green Day” this Saturday to make our neighborhood a better place. All residents are encouraged to join and help. The event will start at 8 a.m. at the community center. Please bring gloves, trash bags, and a (17) ________ thought to work together. After cleaning, there will be a short talk about how to protect the environment. Volunteers who (18) ________ in the project will receive certificates of appreciation. Everyone (19) ________ welcome to join and make a difference!
+
+Question 17. A. positive   B. negative  C. balanced  D. useless
+
+Question 18. A. participation  B. participate  C. participating  D. participated
+
+Question 19. A. being B. are  C. be  D. is 
+
+Read the following passage and mark the letter A, B, C or D to indicate the word or phrase that best fits each of the numbered blanks.
+
+Studying abroad is a big challenge for anyone to face, so it’s natural to feel anxious. But that doesn’t mean you shouldn’t give it a go. There are some tips to make the most out of your study abroad experience. First of all, you should learn (20) ________ about the country before you go. It really helps if you can find out about the culture and the (21) ________people behave. You can find lots of information in books and on websites. Secondly, don’t be afraid to try new things, even if it seems strange or scary. Whether it’s learning a new language (22) ________ trying a food you’ve never had before, there are plenty of opportunities for you to learn and grow during your time abroad. Besides, it’s (23) ________ to keep a journal. Make yourself write something every day. Journaling can help you figure out what your favourite parts are. It also (24) ________ you to reflect on what you’ve learned, and it can be a great way to connect with people who have been in similar situations as you.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Question 20. A. anything
+
+B. nothing
+
+C. a thing
+
+D. something
+
+Question 21. A. way
+
+B. type
+
+C. rule
+
+D. manner
+
+Question 22. A. and
+
+B. but
+
+C. so
+
+D. or
+
+Question 23. A. advise
+
+B. advised
+
+C. advisable
+
+D. advising
+
+Question 24. A. suggests
+
+B. allows
+
+C. makes
+
+D. has
+
+
+
+
+
+Read the following passage and mark the letter A, B, C or D on your answer sheet to indicate the correct answer to each of the questions.
+
+Teenagers can live a balanced lifestyle by getting enough exercise, eating healthily and having enough rest.
+
+They need to be involved in a fair level of physical activity to maintain a fit and healthy lifestyle. Physical activity can include a variety of activities such as cycling, playing sports, or walking a dog. Teenagers should aim to perform two or more of these activities regularly.
+
+Healthy eating is also an important part of a teenager's life. A human needs food to create energy so that they can function. Eating healthily consists of eating a balance of the five food groups. These include: fruit, vegetables, meat, dairy and a small amount of sugary foods. Having a balanced diet will result in better brain function, healthy weight gain and greater fitness.
+
+Finally, a person needs to stop work or movement in order to relax, refresh oneself and recover. Many people think that rest and sleep are the same thing but they are not. Sleep is when your body shuts down to repair and refresh itself. Rest is a time where your body relaxes such as when you go on a holiday or engage in activities that make you happy and give you pleasure. When you rest, you relax and relieve your mind and body of all the things in life that may cause you stress.
+
+Question 25. What is the benefit of a balanced diet?
+
+A. Gaining more weight B. Functioning better brain
+
+C. Making greater brain D. Forming better bodies
+
+Question 26.The word maintain inparagraph 1 is OPPOSITE in meaning to _________.
+
+A. abolish B.continue C. keep D. sustain
+
+Question 27. What does the word “These” refer to?
+
+A. Sugary foods B. Fruits
+
+C. Physical activities D. Five groups of food
+
+Question 28. The word engage inparagraph 3 is CLOSEST in meaning to _________.
+
+A. include B. participate C. jump D. register
+
+Question 29. Which of the following is NOT TRUE, according to the passage?
+
+A. Physical activity can include many activities such as cycling, playing sports.
+
+B. Eating healthily consists of eating a balance of the five food groups.
+
+C. Having a balanced diet will result in better brain function.
+
+D. Rest and sleep are the same thing because your body can relax
+
+Question 30. What is the best title for this text?
+
+A. Ways of balancing lifestyle B. Benefits of physical exercise
+
+C. How to get enough rest D. Life with stress
+
+Mình đã nhận được trọn bộ đề từ Câu 3 đến Câu 30 (28 câu hỏi). Tuy nhiên, để ứng dụng web_code_canvas hoạt động tốt nhất, mình cần mở rộng công cụ web_code_canvas trước để tạo file HTML mới với đầy đủ 28 câu hỏi, giải thích chi tiết và bảng từ vựng sau bài test đúng theo đề bạn vừa gửi.
+
+Mình tiến hành gọi công cụ ngay đây.Mình sẽ đóng gói trọn bộ 28 câu hỏi (Câu 3 – Câu 30) của bạn vào ứng dụng web trắc nghiệm game hóa một file HTML duy nhất với đầy đủ:
+
+Giao diện nổi 3D tươi sáng, thương hiệu Cô Nguyễn Thị Chung – SĐT/Zalo: 0967087749 (Trường THCS Cẩm Giang).
+
+Hệ thống 3 chặng mới: 1. Bứt tốc nền tảng (Câu 3–12) → 2. Chinh phục ngữ pháp & Đọc điền (Câu 13–24) → 3. Về đích vào 10 (Câu 25–30 – Đọc hiểu).
+
+Đầy đủ đoạn văn gốc cho các phần quảng cáo (Câu 17–19), điền từ (Câu 20–24) và đọc hiểu (Câu 25–30) hiển thị rõ ràng bên trên câu hỏi.
+
+Có giải thích chi tiết ngay sau khi chọn đáp án, màn hình tổng kết dễ chụp ảnh gửi Zalo cô giáo và bảng từ vựng trọng tâm rút ra từ chính đề thi sau khi hoàn thành.
+
+Mình tạo file HTML ngay đây.I will now update the single-file interactive quiz application "Chinh Phục Tiếng Anh Vào 10 - THCS Cẩm Giang" (index.html) with your exact 28-question dataset (Câu 3 to Câu 30), passage/advertisement boxes for reading and cloze questions, the time-limit selector inside the welcome modal, the updated 3-stage tabs, and the 14-item vocabulary review table.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+All 28 questions (Câu 3 to Câu 30) from your exam source are now embedded in index.html, organized across the 3 requested stages with automatic passage boxes for questions 17–30, a time-limit selector inside the start modal, the Zalo screenshot reminder for Ms. Nguyễn Thị Chung (0967087749), and the 14-word vocabulary table at the end.
+
+KHÔNG VÀO ĐƯỢC, CỨ ẤN VÀO LÀM BÀI LÀ NÓ LOAD LẠI
+
+Lỗi bấm vào nút "Bắt đầu làm bài" mà trang cứ load lại (tải lại từ đầu) thường xảy ra vì một trong hai nguyên nhân chính trong file HTML/JavaScript:
+
+Nút nằm bên trong thẻ <form> nhưng chưa chặn hành vi gửi form mặc định (type="submit"): Khi bạn bấm nút, trình duyệt tưởng là bạn đang gửi biểu mẫu (submit form) nên tự động tải lại trang.
+
+File HTML bị mở trực tiếp từ giao diện xem trước (Preview/Canvas) hoặc thiếu hàm event.preventDefault() khi xử lý sự kiện click.
+
+Cách khắc phục nhanh nhất
+Bạn có thể mở rộng công cụ web_code_canvas để mình sửa trực tiếp lại file index.html hoàn chỉnh (chuyển nút bắt đầu sang type="button", bỏ thẻ <form> không cần thiết và thêm event.preventDefault()).
+
+Trong lúc đó, nếu bạn đã tải file index.html về máy tính, bạn có thể tự sửa ngay trong 10 giây bằng Notepad hoặc VS Code theo các bước sau:
+
+Mở file index.html bằng Notepad (chuột phải vào file → chọn Open with → Notepad).
+
+Nhấn Ctrl + F (trên Mac là Cmd + F) và tìm cụm từ <form.
+
+Kiểm tra: Nếu thấy <form ...> bao quanh ô nhập tên và nút "Bắt đầu", hãy sửa thẻ mở thành <form onsubmit="return false;"> (hoặc xóa cả thẻ <form> và </form> đi).
+
+Tìm nút bấm bắt đầu (ví dụ: <button có chữ Bắt đầu hoặc Làm bài).
+
+Kiểm tra: Thêm thuộc tính type="button" vào thẻ nút đó (ví dụ: <button type="button" onclick="startQuiz()">Bắt đầu làm bài</button>).
+
+Lưu file (Ctrl + S / Cmd + S) rồi mở lại bằng trình duyệt Cốc Cốc/Chrome và bấm F5 để tải lại trang mới.
+
+Nếu bạn gửi lại đoạn code quanh nút Bắt đầu (hoặc tải file index.html hiện tại lên đây), mình sẽ sửa chính xác và xuất lại bản không bị lỗi load lại trang để bạn dùng ngay nhé!
+
+TÔI MUỐN NHƯ THẾ NÀY
+
+Tôi sẽ tạo lại file index.html bám sát 100% cấu trúc, giao diện (màu nền, nút bấm nổi 3D, linh vật cú mèo, bản đồ hành trình 3 chặng, hiệu ứng pháo hoa, âm thanh offline bằng Web Audio API) của file mẫu Chinh Phục Đề Số 06 - Toán 9.html bạn vừa gửi, đồng thời đưa toàn bộ 28 câu hỏi ôn thi vào 10 (Câu 3 – Câu 30) của bạn vào đúng 3 chặng:   
+Chinh Phục Đề Số 06 - Toán 9.html
+
+Chặng 1: Bứt tốc nền tảng (Câu 3 – Câu 16: Sắp xếp hội thoại, ngữ pháp, từ vựng & collocations).
+
+Chặng 2: Chinh phục đọc điền (Câu 17 – Câu 24: Quảng cáo Clean and Green Day & Đoạn văn Studying abroad).
+
+Chặng 3: Về đích vào 10 (Câu 25 – Câu 30: Đọc hiểu Balanced lifestyle).
+
+Đồng thời tôi cũng giữ đúng thương hiệu Cô Nguyễn Thị Chung (0967087749, Trường THCS Cẩm Giang), thêm ô nhập Họ tên & Lớp (không dùng thẻ <form> để đảm bảo không bao giờ bị lỗi load lại trang khi bấm bắt đầu), màn hình tổng kết nhắc học sinh chụp ảnh gửi Zalo cô giáo và bảng tổng hợp từ vựng sau bài test.
+
+Mình tạo file ngay đây.Tôi sẽ cập nhật lại toàn bộ file index.html theo đúng 100% giao diện, bố cục, nút bấm 3D, bong bóng nổi, linh vật cú mèo SVG, hiệu ứng pháo hoa, âm thanh Web Audio API offline, thanh HUD và 3 màn hình (homeScreen, gameScreen, resultScreen) giống hệt file "Chinh Phục Đề Số 06 - Toán 9.html" mà cô đã gửi.
+
+Đồng thời, tôi đã xử lý triệt để lỗi tải lại trang bằng cách:
+
+Không dùng thẻ <form> bao quanh ô nhập tên/lớp hoặc nút bấm.
+
+Mọi nút <button> đều có type="button".
+
+Đưa 2 ô nhập Họ và tên (id="studentName") và Lớp (id="studentClass") ra ngay phía trên nút 🚀 BẮT ĐẦU HÀNH TRÌNH trên màn hình chính.
+
+Đầy đủ 28 câu hỏi (Câu 3 – Câu 30) theo đúng đáp án cô yêu cầu, kèm đoạn văn/thông báo cho Câu 17–30, giải thích tiếng Việt ngắn gọn, khung nhắc học sinh chụp ảnh màn hình gửi Zalo cô Nguyễn Thị Chung (0967087749) và bảng 14 từ vựng trọng tâm sau bài test.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+Bản index.html đã được làm mới hoàn toàn theo đúng mẫu Toán 9 – THCS Cẩm Giang cô gửi:
+
+Không còn lỗi tải lại trang khi nhấn bắt đầu (đã bỏ hoàn toàn <form>, mọi nút đều dùng type="button").
+
+3 chặng mới: 1. Bứt tốc nền tảng (14 câu: 3–16), 2. Chinh phục đọc điền (8 câu: 17–24), 3. Về đích vào 10 (6 câu: 25–30).
+
+Màn hình tổng kết: Hiển thị rõ họ tên, lớp, điểm, sao, số câu đúng /28, huy chương, khung nhắc chụp ảnh màn hình gửi Zalo cô Nguyễn Thị Chung (0967087749) và bảng 14 từ vựng trọng tâm sau bài test.
+
+Cô có thể bấm Preview để chạy thử hoặc tải file HTML về gửi ngay cho học sinh nhé!
+
+BỎ CHỮ THCS CẨM GIANG ĐI
+
+Mình sẽ cập nhật lại file index.html để bỏ hoàn toàn dòng chữ "THCS Cẩm Giang" ở tất cả các vị trí (tiêu đề trang <title>, header, màn hình kết quả và chân trang footer), đồng thời giữ nguyên toàn bộ giao diện nút nổi 3D, 3 chặng, 28 câu hỏi (Câu 3 – Câu 30), thông tin Cô Nguyễn Thị Chung (0967087749) và bảng từ vựng sau bài test.
+
+Mình tạo lại file ngay đây.Tôi sẽ cập nhật ngay file index.html để xóa bỏ hoàn toàn mọi cụm từ "THCS Cẩm Giang" ở tiêu đề trang (<title>), phụ đề header, màn hình kết quả và chân trang (footer), đồng thời giữ nguyên toàn bộ giao diện, tính năng, 28 câu hỏi, giải thích và bảng từ vựng.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+Mình đã xóa sạch cụm từ "THCS Cẩm Giang" khỏi <title>, phụ đề trên header và dòng footer credit, đồng thời chuẩn hóa nhãn giáo viên thành "Cô Nguyễn Thị Chung • Zalo: 0967087749". Mọi tính năng, 28 câu hỏi, hiệu ứng pháo hoa, âm thanh và bảng từ vựng đều được giữ nguyên. Cô có thể bấm Preview để kiểm tra lại ngay nhé!
+
+BỎ LỚP 9A ĐI
+
+Mình sẽ cập nhật file index.html để xóa bỏ hoàn toàn tất cả các vị trí có chứa cụm từ "9A" / "Lớp 9A" (trong placeholder ô nhập lớp, lời thoại linh vật cú mèo, và giá trị mặc định trong hàm captureStudentInfo()). Mọi tính năng, giao diện nút nổi 3D, 28 câu hỏi, 3 chặng, hiệu ứng pháo hoa, âm thanh và bảng từ vựng đều được giữ nguyên.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+Mình đã xóa sạch mọi ký tự "9A" và "Lớp 9A" ở tất cả các vị trí (placeholder ô nhập lớp, lời thoại linh vật cú mèo và giá trị mặc định khi học sinh chưa nhập lớp). Ngoài ra, toàn bộ file cũng không chứa chữ "THCS Cẩm Giang". Cô có thể bấm Preview để kiểm tra lại ngay nhé!
+
+TÔI MUỐN HS LÀM XONG SẼ HIỆN ĐIỂM VÀ YÊU CẦU HS CHỤP GỬI CHO GV
+
+Tôi sẽ cập nhật lại file index.html để làm nổi bật hơn nữa phần hiển thị điểm số và yêu cầu chụp ảnh màn hình gửi giáo viên ngay khi học sinh hoàn thành bài test:
+
+Phiếu Kết Quả (đẹp, gọn, dễ chụp 1 khung hình trên điện thoại/máy tính): Hiển thị to rõ Họ và tên, Lớp, Điểm số quy đổi thang điểm 10 (ví dụ 8.5 / 10), Tổng điểm & Sao, Số câu đúng /28, kèm ngày/giờ nộp bài để tránh gửi lại ảnh cũ.
+
+Khung nhắc nộp bài nổi bật (màu vàng/cam viền nét đứt có biểu tượng 📸): Ghi rõ: "📸 YÊU CẦU: Học sinh vui lòng CHỤP ẢNH MÀN HÌNH kết quả này và gửi ngay qua Zalo cô Nguyễn Thị Chung (SĐT: 0967087749) để cô ghi nhận điểm!"
+
+Đảm bảo không còn bất kỳ chữ "THCS Cẩm Giang" hay "Lớp 9A" nào, và giữ nguyên toàn bộ 28 câu hỏi, 3 chặng, giao diện nổi 3D, không lỗi tải lại trang, cùng bảng từ vựng trọng tâm phía dưới.
+
+Mình cập nhật file index.html ngay đây.I will now update index.html to upgrade the Result Screen (#resultScreen) with a crisp, screenshot-ready "PHIẾU BÁO ĐIỂM" (Score Report Card) featuring the real-time completion timestamp, a large score badge out of 10, the student's details, medal, 3 stats, and a prominent camera callout box reminding students to screenshot and send their score to Ms. Nguyễn Thị Chung (0967087749) via Zalo. All 28 questions, visual theme, 3D buttons, and the 14-word vocabulary table remain completely intact.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+I have updated index.html with the upgraded screenshot-ready Phiếu báo điểm at the top of #resultScreen:
+
+Displays Họ và tên, Lớp, and the real-time Ngày & Giờ hoàn thành.
+
+Features a prominent Score Badge out of 10 (e.g., 8.9 / 10), medal/rank, and the 3-stat grid (Số câu đúng, Tổng điểm tích lũy, Ngôi sao).
+
+Includes the highlighted amber/orange dashed callout box instructing students to take a screenshot and send it via Zalo to cô Nguyễn Thị Chung (SĐT: 0967087749).
+
+Updated the final button label to "🏆 Nộp bài & Xem điểm".
+
+You can click Preview to test it right away!
+
+tức là khi học sinh làm xong chưa hiện đáp án ngay, sau khi xong hệ thống tính điểm, hiện lại phần giải thích các câu bao gồm ngữ pháp, từ vựng. không tính số giây cho mỗi câu, tổng thời gian là 60p
+
+I will now update index.html to switch to a true 60-minute exam mode: removing per-question timers and immediate feedback, adding a single global 60:00 countdown timer with a question-number navigator and custom submit confirmation modal, and building the detailed post-submission Answer Review (Ngữ pháp & Từ vựng) with filter buttons alongside the screenshot-ready score card.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+I have updated index.html with all requested exam-mode changes:
+
+Global 60:00 timer: Replaced per-question timers with a single 60:00 countdown timer that auto-submits when time runs out.
+
+No immediate feedback: Clicking A/B/C/D highlights the option in blue only, saves the choice, and lets students freely change answers before submitting via the stage tabs, question-number navigator (3–30), or Prev/Next buttons.
+
+Custom submit confirmation modal: Warns students if any questions are unanswered (no native confirm()/alert()).
+
+Post-submission Review & Score Card: Displays the screenshot-ready Phiếu báo điểm (including actual time taken and Zalo reminder for cô Nguyễn Thị Chung – 0967087749), followed by the filterable 28-question Answer & Grammar/Vocabulary Review (Tất cả (28), Câu sai / Bỏ trống, Câu đúng) and the 14-item vocabulary table with part of speech.
+
+có chống gian lận thoát màn hình nữa, phiếu báo điểm hơi rối mắt
+
+Tôi sẽ cập nhật ngay file index.html để bổ sung tính năng chống gian lận thoát màn hình (tab-switching / blur detection) và thiết kế lại Phiếu báo điểm thật tối giản, gọn gàng, sạch mắt để học sinh chụp 1 khung hình là gửi rõ ràng cho cô.
+
+Các thay đổi chính được cập nhật:
+Chống gian lận thoát màn hình:
+
+Theo dõi sự kiện chuyển tab, thu nhỏ trình duyệt (visibilitychange) hoặc bấm ra ngoài cửa sổ (blur).
+
+Có một pill đếm số lần vi phạm trên thanh HUD (màu xanh khi 0, chuyển đỏ cảnh báo nếu thoát màn hình).
+
+Hiện hộp thoại cảnh báo tùy chỉnh mỗi khi học sinh quay lại sau khi rời màn hình, ghi rõ số lần vi phạm (nếu chạm mốc 3 lần sẽ tự động thu bài để đảm bảo công bằng).
+
+Ghi nhận rõ số lần thoát màn hình ngay trên Phiếu báo điểm.
+
+Thiết kế lại Phiếu báo điểm thật gọn, dễ nhìn:
+
+Bỏ hết các khung lồng khung rườm rà.
+
+Bố cục sạch trên nền trắng sắc nét gồm: Tên đề & Ngày giờ nộp → Điểm /10 cực to ở giữa → Thông tin gọn (Họ tên | Lớp | Số câu đúng | Thời gian làm | Số lần thoát màn hình) → 1 dòng nhắc ngắn gọn: "📸 Vui lòng chụp ảnh màn hình phiếu này gửi Zalo cô Nguyễn Thị Chung (0967087749)".
+
+Giữ nguyên toàn bộ 28 câu hỏi (Câu 3 – Câu 30), 60:00 làm bài, không hiện đáp án ngay khi chọn, giải thích ngữ pháp & từ vựng chi tiết sau khi nộp và bảng 14 từ vựng trọng tâm.
+
+Mình cập nhật file index.html ngay đây.I will now update index.html to add anti-cheating tab-switching detection (with a HUD counter pill, custom return warning modal, and auto-submit on the 3rd violation) and redesign the Phiếu báo điểm into a clean, minimalist, uncluttered card that is easy to read and screenshot.
+
+Chinh Phục Tiếng Anh Vào 10
+20:59 24 thg 12
+I have updated index.html with both requested upgrades:
+
+Anti-cheating tab-switching detection: Added the ⚠️ Thoát: 0/3 HUD pill (green → amber → red), debounced visibilitychange + window.blur listeners active only during the exam, a custom return warning modal, and automatic submission on the 3rd violation with a notice on the score card.
+
+Minimalist Score Report Card (#scoreReportCard): Redesigned with a crisp white card, generous spacing, large centered score out of 10, a single subtle status badge, a clean divider-lined info grid (Name, Class, Correct count, Time used, Tab exits), and a slim screenshot reminder strip for cô Nguyễn Thị Chung (0967087749).
+
+You can click Preview to test both the warning modal and the updated score card right away!
+
+II. PRONUNCIATION.
+
+Mark the letter A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation in each of the following questions. (0.5 point)
+
+Question 9. A. chicken B. school C. children D. cheap
+
+Question 10. A. visual B. show C. musician D. nation
+
+
+
+III. VOCABULARY AND GRAMMAR .
+
+Mark the letter A, B, C, or D to indicate the correct answer to each of the following questions. (2.25 points)
+
+Question 11. This restaurant ______ very delicious dishes such as beef noodle soup, snail rice noodles, and sweet gruel.
+
+A. serves B. eats C. drinks D. uses
+
+Question 12. Your painting is different _____ her painting .
+
+A. with B. as C. to D. from
+
+Question 13. How _____ water do you drink every day?.
+
+A. long B. many C. much D. far
+
+Question 14. This year’s musical festival is not _____ it was last year.
+
+A. as exciting than B. same exciting as C. as exciting as D. as exciting more
+
+Question 15. The local ______ has a great collection of painting by local artist
+
+A. theatre B. art gallery C. cinema D. concert
+
+Question 16. To become a student at Quoc Hoc - Hue ,you have to pass a/an_______ .
+
+A. entrance exam B. test C. interview D. exam
+
+Question 17. We_______ English to children in a primary school last summer.
+
+A. taught B. teaching C. teach D. to teach
+
+Question 18. The school year usually begins _____September 5th every year.
+
+A. at B. on C. in D. from
+
+Question 19. People usually produce ______ from soya beans or peanuts.
+
+A. apple juice B. lemonade C. cooking oil D. mineral water
+
+
+
+Read the following advertisement / school announcement and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks from 20 to 22. (0.75 point)
+
+Eat Well, Live Well!
+
+Do you want to have more energy for studying and playing? Eating healthy (20) ______ every day is the best way to stay strong. At our school, we are starting a “Healthy Lunch” program to encourage students to make better food choices.
+
+Every week, the canteen will prepare special meals with fresh vegetables, rice, and meat. Students can also enjoy fruit juice and milk instead of soft (21) ______. These drinks give you vitamins and help your body grow.
+
+The Food Fair will be organized (22) ______ the school yard every Saturday morning. Join us to learn more about healthy cooking and try delicious dishes made by teachers and students.
+
+Question 20. A. clothes B. food C. games D. stories
+
+Question 21. A. drinks B. players C. books D. shoes
+
+Question 22. A. on B. at C. in D. into
+
+
+
+IV. READING:
+
+Read the following passage and mark the letter A, B, C, or D to indicate the correct option that best fits each of the numbered blanks from 23 to 27. (1.25 points)
+
+Last Friday, our class had a trip to Greenfield Secondary School. It was exciting because we could see a different learning environment.
+
+First, the teachers took us to the (23) ______ where students were reading books quietly. After that, we visited the science lab. There were (24) ______ interesting experiments for us to watch.
+
+During break time, we went to the (25) ______ and played games with the students there. They were friendly and welcomed us warmly.
+
+At lunchtime, we ate in the canteen (26) ______ noon, and we talked with new friends. In the afternoon, our teacher asked us to write a short report. We all (27) ______ a lot from this wonderful trip.
+
+Question 23. A. classroom B. library C. playground D. hall
+
+Question 24. A. an B. a lot of C. much D. little
+
+Question 25. A. canteen B. lab C. playground D. office
+
+Question 26. A. in B. on C. at D. into
+
+Question 27. A. learns B. learning C. learned D. learn
+
+
+
+Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 28 to 32. (1.25 points)
+
+Playing a musical instrument
+
+Playing a musical instrument is a great hobby to have. I started playing the piano when I was five years old and still really enjoy it now: it’s a perfect way to relax and cheers me up when I’m feeling down. When I lived at home with my parents, we had a lovely reddish brown piano in the house and I had piano lessons every week. However, when I went to university, I had to leave my family, my home and my piano behind.
+
+I missed playing the piano so much that I spent all the money I got for my eighteenth birthday on a brand new electric piano. It was quite difficult getting it from the music shop to my house: I had to take a friend with me to get it into a taxi and then carry it to the door. I am very glad I bought it though. I was able to play whenever I wanted, using headphones so that I wouldn’t disturb my flatmates. When I was studying or writing an essay, I used to take a break to play something energetically. It really helped ease my frustration! When I was feeling a bit homesick, playing music that I learned on my old piano made me feel better.
+
+Question 28. What is the passage about?
+
+A. the writer’s hobby B. the writer’s favorite subject
+
+C. a musical instrument D. a subject
+
+Question 29. When did he start playing the piano?
+
+A. five years ago B. when he went to university
+
+C. when he was five D. when he was three
+
+Question 30. The word closest in meaning to “feeling down” is…
+
+A. tired B. exciting C. excited D. happy
+
+Question 31. Which of the following statements is NOT TRUE?
+
+A. He played music when he was homesick.
+
+B. He used headphones in order not to disturb his flatmates.
+
+C. Playing the piano didn’t help him with his study.
+
+D. His hobby is playing a musical instrument
+
+Question 32. What does the word “ It” in paragraph 2 refer to?
+
+A. the piano B. the money C. birthday D. electric piano
+
+TÔI CẦN TẠO FILE NÀY, YÊU CẦU GIAO DIỆN CHRISMAS CHO HỌC SINH, YÊU CẦU TƯƠNG TỰ FILE TRÊN
+
+Python
+html_content = r'''<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎄 CHRISTMAS ENGLISH CHALLENGE – MS. CHUNG</title>
+  <style>
+    :root {
+      --bg-xmas: linear-gradient(135deg, #0f2027 0%, #165b33 45%, #8f1d2c 100%);
+      --card-bg: rgba(255, 255, 255, 0.97);
+      --primary: #165b33;
+      --primary-dark: #0e3d22;
+      --red: #c41e3a;
+      --red-dark: #8b1327;
+      --gold: #d97706;
+      --gold-light: #fef3c7;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --text: #1e293b;
+      --muted: #64748b;
+      --shadow-3d: 0 12px 28px rgba(0, 0, 0, 0.25), 0 4px 0 rgba(0, 0, 0, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: var(--bg-xmas);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding-bottom: 40px;
+    }
+
+    /* Snowfall Canvas */
+    #snowCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Fireworks Canvas */
+    #fireworksCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    .app-container {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* Top Header */
+    .top-header {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 22px;
+      padding: 14px 20px;
+      box-shadow: var(--shadow-3d);
+      border: 3px solid #fde68a;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #c41e3a, #165b33);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.9rem;
+      box-shadow: 0 4px 0 #0e3d22;
+    }
+    .brand-title {
+      font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+      font-weight: 900;
+      background: linear-gradient(90deg, #b91c1c, #165b33, #d97706);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .teacher-badge {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #d97706;
+      color: #78350f;
+      padding: 8px 14px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      box-shadow: 0 3px 0 #b45309;
+    }
+
+    /* 3D Buttons */
+    .btn-3d {
+      border: none;
+      border-radius: 14px;
+      padding: 11px 20px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+    }
+    .btn-3d:hover:not(:disabled) { filter: brightness(1.06); }
+    .btn-3d:active:not(:disabled) { transform: translateY(3px); }
+    .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-xmas-red {
+      background: linear-gradient(180deg, #e11d48, #be123c);
+      box-shadow: 0 5px 0 #881337, 0 8px 16px rgba(190, 18, 60, 0.35);
+    }
+    .btn-xmas-red:active:not(:disabled) { box-shadow: 0 1px 0 #881337; }
+
+    .btn-xmas-green {
+      background: linear-gradient(180deg, #16a34a, #165b33);
+      box-shadow: 0 5px 0 #0e3d22, 0 8px 16px rgba(22, 91, 51, 0.35);
+    }
+    .btn-xmas-green:active:not(:disabled) { box-shadow: 0 1px 0 #0e3d22; }
+
+    .btn-gold {
+      background: linear-gradient(180deg, #fbbf24, #d97706);
+      color: #451a03;
+      box-shadow: 0 5px 0 #92400e, 0 8px 16px rgba(217, 119, 6, 0.3);
+    }
+    .btn-gold:active:not(:disabled) { box-shadow: 0 1px 0 #92400e; }
+
+    .btn-neutral {
+      background: linear-gradient(180deg, #f8fafc, #e2e8f0);
+      color: #1e293b;
+      box-shadow: 0 4px 0 #94a3b8;
+    }
+    .btn-neutral:active:not(:disabled) { box-shadow: 0 1px 0 #94a3b8; }
+
+    .btn-sm {
+      padding: 7px 13px;
+      font-size: 0.88rem;
+      border-radius: 11px;
+    }
+
+    /* Screens */
+    .screen {
+      display: none;
+      animation: popIn 0.3s ease;
+    }
+    .screen.active { display: block; }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 26px;
+      padding: 24px;
+      box-shadow: var(--shadow-3d);
+      border: 4px solid #fff;
+    }
+
+    /* HOME SCREEN */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 22px;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    }
+
+    .hero-title {
+      font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+      font-weight: 900;
+      color: #991b1b;
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+    .hero-desc {
+      font-size: 1.04rem;
+      color: #334155;
+      font-weight: 600;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 600px) {
+      .input-row { grid-template-columns: 1fr; }
+    }
+    .field-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #165b33;
+      margin-bottom: 5px;
+      text-align: left;
+    }
+    .field-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 13px;
+      border: 2.5px solid #cbd5e1;
+      font-size: 1rem;
+      font-weight: 700;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .field-input:focus {
+      border-color: #165b33;
+      background: #f0fdf4;
+    }
+
+    .rule-note {
+      background: #fef2f2;
+      border: 2px dashed #dc2626;
+      color: #991b1b;
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .mascot-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fef2f2, #ecfdf5);
+      border-radius: 22px;
+      padding: 18px;
+      border: 3px dashed #dc2626;
+    }
+    .xmas-emoji {
+      font-size: 5rem;
+      line-height: 1.1;
+      animation: bounceSlow 2.6s infinite ease-in-out;
+    }
+    @keyframes bounceSlow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    .speech-bubble {
+      background: #fff;
+      border: 3px solid #165b33;
+      border-radius: 16px;
+      padding: 10px 14px;
+      font-weight: 800;
+      color: #165b33;
+      margin-top: 10px;
+      text-align: center;
+      font-size: 0.95rem;
+      box-shadow: 0 3px 0 #bbf7d0;
+    }
+
+    /* 3 Stages Cards */
+    .journey-map {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+    @media (max-width: 820px) {
+      .journey-map { grid-template-columns: 1fr; }
+    }
+    .stage-card {
+      position: relative;
+      border-radius: 20px;
+      padding: 18px;
+      color: #fff;
+      border: 3px solid rgba(255,255,255,0.85);
+      overflow: hidden;
+    }
+    .stage-1 {
+      background: linear-gradient(135deg, #dc2626, #991b1b);
+      box-shadow: 0 7px 0 #7f1d1d;
+    }
+    .stage-2 {
+      background: linear-gradient(135deg, #16a34a, #165b33);
+      box-shadow: 0 7px 0 #0e3d22;
+    }
+    .stage-3 {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      box-shadow: 0 7px 0 #78350f;
+    }
+    .stage-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.22);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.8rem;
+      margin-bottom: 8px;
+    }
+    .stage-title {
+      font-size: 1.2rem;
+      font-weight: 900;
+      margin-bottom: 5px;
+    }
+    .stage-info {
+      font-size: 0.9rem;
+      opacity: 0.95;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    /* HUD */
+    .hud-bar {
+      background: rgba(255, 255, 255, 0.97);
+      border-radius: 20px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow-3d);
+      border: 3px solid #fde68a;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .hud-stats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 0.93rem;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+    }
+    .stat-timer {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #78350f;
+      min-width: 112px;
+      justify-content: center;
+    }
+    .stat-timer.danger {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #991b1b;
+    }
+    .stat-done {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #14532d;
+    }
+    .stat-cheat {
+      background: #ecfdf5;
+      border-color: #10b981;
+      color: #065f46;
+    }
+    .stat-cheat.warn {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #92400e;
+    }
+    .stat-cheat.danger {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #991b1b;
+    }
+
+    /* Stage Tabs */
+    .stage-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 680px) {
+      .stage-tabs { grid-template-columns: 1fr; }
+    }
+    .stage-tab {
+      border: 2.5px solid #e2e8f0;
+      background: rgba(255,255,255,0.92);
+      color: #334155;
+      border-radius: 14px;
+      padding: 9px 12px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+    }
+    .stage-tab.active {
+      background: linear-gradient(90deg, #b91c1c, #165b33);
+      color: #fff;
+      border-color: #fde68a;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+    }
+
+    /* Progress Bar */
+    .progress-wrap {
+      background: rgba(255,255,255,0.45);
+      border-radius: 999px;
+      height: 14px;
+      overflow: hidden;
+      border: 2px solid #fff;
+      margin-bottom: 14px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #dc2626, #f59e0b, #16a34a);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* Passage box */
+    .passage-box {
+      background: #fffbeb;
+      border: 2.5px solid #f59e0b;
+      border-left: 7px solid #b91c1c;
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: #1e293b;
+    }
+    .passage-title {
+      font-weight: 900;
+      color: #991b1b;
+      margin-bottom: 6px;
+      font-size: 1.05rem;
+    }
+
+    /* Question */
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .q-stage-tag {
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 0.86rem;
+      color: #fff;
+      background: linear-gradient(90deg, #b91c1c, #165b33);
+    }
+    .q-number {
+      font-weight: 900;
+      color: #475569;
+      font-size: 0.98rem;
+    }
+    .q-text {
+      font-size: clamp(1.1rem, 2vw, 1.32rem);
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.55;
+      margin-bottom: 16px;
+      padding: 14px 18px;
+      background: #f8fafc;
+      border-radius: 16px;
+      border-left: 7px solid #165b33;
+    }
+    .ul {
+      text-decoration: underline;
+      text-decoration-thickness: 3px;
+      text-underline-offset: 3px;
+      color: #b91c1c;
+      font-weight: 900;
+    }
+
+    /* Options Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 680px) {
+      .options-grid { grid-template-columns: 1fr; }
+    }
+    .opt-btn {
+      background: linear-gradient(180deg, #ffffff, #f8fafc);
+      border: 3px solid #cbd5e1;
+      box-shadow: 0 4px 0 #94a3b8;
+      border-radius: 16px;
+      padding: 14px 16px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #1e293b;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      transition: all 0.12s ease;
+      font-family: inherit;
+    }
+    .opt-btn:hover {
+      border-color: #165b33;
+      background: #f0fdf4;
+    }
+    .opt-btn.selected {
+      background: linear-gradient(180deg, #dcfce7, #bbf7d0);
+      border-color: #165b33;
+      box-shadow: 0 4px 0 #0e3d22;
+      color: #0e3d22;
+    }
+    .opt-letter {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #b91c1c, #dc2626);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .opt-btn.selected .opt-letter {
+      background: #165b33;
+    }
+
+    /* Navigator Grid */
+    .nav-panel {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 2px dashed #cbd5e1;
+    }
+    .nav-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #475569;
+      margin-bottom: 8px;
+    }
+    .nav-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .nav-dot {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 2px solid #cbd5e1;
+      background: #fff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      color: #334155;
+      transition: all 0.12s;
+    }
+    .nav-dot.answered {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #14532d;
+    }
+    .nav-dot.current {
+      background: #b91c1c;
+      border-color: #7f1d1d;
+      color: #fff;
+      transform: scale(1.08);
+    }
+
+    .q-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    /* Minimalist Score Report Card */
+    .score-card {
+      background: #ffffff;
+      border-radius: 22px;
+      border: 3px solid #165b33;
+      padding: 26px 24px;
+      max-width: 680px;
+      margin: 0 auto 24px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .score-card-head {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #b91c1c;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .score-card-title {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: #165b33;
+      margin-bottom: 4px;
+    }
+    .score-card-time {
+      font-size: 0.86rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .big-score {
+      font-size: 3.4rem;
+      font-weight: 900;
+      color: #b91c1c;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .big-score span {
+      font-size: 1.4rem;
+      color: #64748b;
+    }
+    .rank-badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1.5px solid #f59e0b;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+    .score-info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+      border-top: 1.5px solid #e2e8f0;
+      border-bottom: 1.5px solid #e2e8f0;
+      text-align: left;
+      margin-bottom: 16px;
+    }
+    .score-info-item {
+      padding: 10px 12px;
+      font-size: 0.93rem;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .score-info-item strong {
+      color: #475569;
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .score-info-item span {
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .zalo-strip {
+      background: #fffbeb;
+      border: 2px dashed #d97706;
+      color: #92400e;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.93rem;
+      line-height: 1.45;
+    }
+
+    /* Post-submission Review Section */
+    .review-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 2px solid #cbd5e1;
+      background: #fff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: #165b33;
+      color: #fff;
+      border-color: #165b33;
+    }
+
+    .review-item {
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-left: 6px solid #16a34a;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .review-item.wrong {
+      border-left-color: #dc2626;
+      background: #fef2f2;
+    }
+    .review-q {
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 6px;
+      line-height: 1.45;
+    }
+    .review-ans {
+      font-size: 0.93rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .review-exp {
+      font-size: 0.9rem;
+      color: #334155;
+      background: rgba(255,255,255,0.85);
+      padding: 8px 12px;
+      border-radius: 10px;
+      line-height: 1.5;
+    }
+
+    /* Vocab Table */
+    .vocab-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+    table.vocab-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    table.vocab-table th {
+      background: #165b33;
+      color: #fff;
+      padding: 10px 12px;
+      text-align: left;
+      font-weight: 800;
+    }
+    table.vocab-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+    table.vocab-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    /* Custom Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-overlay.show { display: flex; }
+    .modal-box {
+      background: #fff;
+      border-radius: 22px;
+      max-width: 440px;
+      width: 100%;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      border: 4px solid #fde68a;
+    }
+    .modal-title {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #991b1b;
+      margin-bottom: 10px;
+    }
+    .modal-desc {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.5;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-credit {
+      text-align: center;
+      color: #fef3c7;
+      font-weight: 800;
+      margin-top: 20px;
+      font-size: 0.92rem;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.35);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="snowCanvas"></canvas>
+  <canvas id="fireworksCanvas"></canvas>
+
+  <div class="app-container">
+    <!-- HEADER -->
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-icon">🎄</div>
+        <div>
+          <div class="brand-title">CHRISTMAS ENGLISH CHALLENGE</div>
+          <div class="brand-sub">Kiểm tra tổng hợp • Pronunciation – Vocabulary – Grammar – Reading</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+        <div class="teacher-badge">👩‍🏫 Cô Nguyễn Thị Chung • Zalo: 0967087749</div>
+        <button type="button" id="soundBtn" class="btn-3d btn-neutral btn-sm" onclick="toggleSound()">🔊 Âm thanh: BẬT</button>
+      </div>
+    </header>
+
+    <!-- SCREEN 1: HOME -->
+    <section id="homeScreen" class="screen active">
+      <div class="card">
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">🎅 Thử Thách Giáng Sinh – Chinh Phục Điểm 10!</h1>
+            <p class="hero-desc">
+              Hoàn thành <strong>24 câu hỏi (Câu 9 – Câu 32)</strong> trong thời gian <strong>60 phút</strong>.
+              Hệ thống chấm điểm tự động, giải thích chi tiết <strong>ngữ pháp & từ vựng</strong> sau khi nộp bài!
+            </p>
+
+            <div class="input-row">
+              <div class="field-group">
+                <label for="studentName">👤 Họ và tên học sinh *</label>
+                <input type="text" id="studentName" class="field-input" placeholder="Ví dụ: Nguyễn Minh Anh" />
+              </div>
+              <div class="field-group">
+                <label for="studentClass">🏫 Lớp *</label>
+                <input type="text" id="studentClass" class="field-input" placeholder="Ví dụ: 7A2" />
+              </div>
+            </div>
+
+            <div class="rule-note">
+              ⚠️ <strong>Quy định làm bài:</strong> Tổng thời gian <strong>60 phút</strong> • Không hiện đáp án ngay khi chọn •
+              <strong>Chống gian lận:</strong> Thoát màn hình/chuyển tab tối đa <strong>3 lần</strong> (lần thứ 3 hệ thống tự động thu bài).
+            </div>
+
+            <button type="button" class="btn-3d btn-xmas-red" style="font-size:1.15rem; padding:14px 28px;" onclick="startExam()">
+              🎁 BẮT ĐẦU LÀM BÀI
+            </button>
+          </div>
+
+          <div class="mascot-box">
+            <div class="xmas-emoji">⛄</div>
+            <div class="speech-bubble">
+              Merry Christmas! Chúc các bạn làm bài thật tập trung và đạt điểm cao nhé! ✨
+            </div>
+          </div>
+        </div>
+
+        <h2 style="font-size:1.2rem; font-weight:900; color:#165b33; text-align:center;">
+          ❄️ CẤU TRÚC 3 CHẶNG BÀI THI (CÂU 9 – CÂU 32)
+        </h2>
+        <div class="journey-map">
+          <div class="stage-card stage-1">
+            <div class="stage-badge">CHẶNG 1 • 11 CÂU</div>
+            <div class="stage-title">🔔 Jingle Pronunciation &amp; Vocab</div>
+            <div class="stage-info">Câu 9 – Câu 19: Phát âm (ch, s/sh) &amp; Từ vựng, Ngữ pháp trọng tâm.</div>
+          </div>
+          <div class="stage-card stage-2">
+            <div class="stage-badge">CHẶNG 2 • 8 CÂU</div>
+            <div class="stage-title">🎅 Santa’s Cloze Challenge</div>
+            <div class="stage-info">Câu 20 – Câu 27: Đọc điền thông báo “Eat Well, Live Well!” &amp; chuyến đi Greenfield.</div>
+          </div>
+          <div class="stage-card stage-3">
+            <div class="stage-badge">CHẶNG 3 • 5 CÂU</div>
+            <div class="stage-title">⭐ Starlight Reading</div>
+            <div class="stage-info">Câu 28 – Câu 32: Đọc hiểu “Playing a musical instrument”.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: EXAM -->
+    <section id="gameScreen" class="screen">
+      <div class="hud-bar">
+        <div class="hud-stats">
+          <div class="stat-pill stat-timer" id="timerPill">⏱️ <span id="timerVal">60:00</span></div>
+          <div class="stat-pill stat-done">✅ Đã làm: <span id="doneCount">0</span>/24</div>
+          <div class="stat-pill stat-cheat" id="cheatPill">⚠️ Thoát: <span id="cheatCount">0</span>/3</div>
+        </div>
+        <button type="button" class="btn-3d btn-xmas-red btn-sm" onclick="openSubmitModal()">🏁 Nộp bài</button>
+      </div>
+
+      <div class="stage-tabs">
+        <button type="button" class="stage-tab" id="tab-0" onclick="jumpToStage(0)">🔔 Chặng 1: Phát âm &amp; Ngữ pháp (9–19)</button>
+        <button type="button" class="stage-tab" id="tab-1" onclick="jumpToStage(1)">🎅 Chặng 2: Đọc điền (20–27)</button>
+        <button type="button" class="stage-tab" id="tab-2" onclick="jumpToStage(2)">⭐ Chặng 3: Đọc hiểu (28–32)</button>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="card">
+        <div class="q-header">
+          <div class="q-stage-tag" id="qStageTag">CHẶNG 1</div>
+          <div class="q-number" id="qNumber">Câu 9</div>
+        </div>
+
+        <div id="passageContainer"></div>
+        <div class="q-text" id="qText"></div>
+        <div class="options-grid" id="optionsGrid"></div>
+
+        <div class="q-footer">
+          <button type="button" class="btn-3d btn-neutral" id="prevBtn" onclick="prevQuestion()">⬅️ Câu trước</button>
+          <span style="font-weight:700; color:#64748b; font-size:0.9rem;">Có thể đổi đáp án trước khi nộp bài</span>
+          <button type="button" class="btn-3d btn-xmas-green" id="nextBtn" onclick="nextQuestion()">Câu tiếp ➡️</button>
+        </div>
+
+        <div class="nav-panel">
+          <div class="nav-title">🗺️ Chọn nhanh câu hỏi (Câu 9 – Câu 32):</div>
+          <div class="nav-grid" id="navGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: RESULTS -->
+    <section id="resultScreen" class="screen">
+      <!-- Minimalist Screenshot-ready Score Card -->
+      <div class="score-card">
+        <div class="score-card-head">🎄 Phiếu Báo Điểm – Christmas English Challenge</div>
+        <div class="score-card-title" id="resTitle">Hoàn thành bài làm</div>
+        <div class="score-card-time" id="resTimestamp">--/--/---- --:--</div>
+
+        <div class="big-score"><span id="resScore10" style="font-size:3.4rem; color:#b91c1c;">0</span><span> / 10</span></div>
+        <div class="rank-badge" id="resRank">Hoàn thành</div>
+
+        <div class="score-info-grid">
+          <div class="score-info-item"><strong>Họ và tên</strong><span id="resName">--</span></div>
+          <div class="score-info-item"><strong>Lớp</strong><span id="resClass">--</span></div>
+          <div class="score-info-item"><strong>Số câu đúng</strong><span id="resCorrect">0 / 24</span></div>
+          <div class="score-info-item"><strong>Thời gian làm bài</strong><span id="resDuration">00:00</span></div>
+          <div class="score-info-item" style="grid-column: span 2;"><strong>Số lần thoát màn hình</strong><span id="resViolations">0 / 3 lần</span></div>
+        </div>
+
+        <div class="zalo-strip">
+          📸 Vui lòng <strong>chụp ảnh màn hình phiếu này</strong> và gửi Zalo <strong>cô Nguyễn Thị Chung (SĐT: 0967087749)</strong> để ghi nhận điểm!
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-bottom:20px;">
+        <button type="button" class="btn-3d btn-xmas-green" onclick="restartExam()">🔄 Làm lại bài</button>
+        <button type="button" class="btn-3d btn-gold" onclick="launchFireworks(4)">🎆 Bắn pháo hoa</button>
+      </div>
+
+      <!-- Detailed Review Card -->
+      <div class="card" style="margin-bottom:20px;">
+        <h2 style="font-size:1.3rem; font-weight:900; color:#165b33; margin-bottom:10px;">
+          📘 Giải thích chi tiết (Ngữ pháp &amp; Từ vựng)
+        </h2>
+        <div class="review-controls">
+          <button type="button" class="filter-btn active" id="flt-all" onclick="filterReview('all')">Tất cả (24)</button>
+          <button type="button" class="filter-btn" id="flt-wrong" onclick="filterReview('wrong')">Câu sai / Bỏ trống</button>
+          <button type="button" class="filter-btn" id="flt-correct" onclick="filterReview('correct')">Câu đúng</button>
+        </div>
+        <div id="reviewContainer"></div>
+      </div>
+
+      <!-- Vocabulary Table -->
+      <div class="card">
+        <h2 style="font-size:1.3rem; font-weight:900; color:#991b1b; margin-bottom:6px;">
+          🎁 Bảng tổng hợp từ vựng trọng tâm sau bài test
+        </h2>
+        <p style="font-size:0.92rem; color:#475569; font-weight:600;">Ôn lại các từ và cụm từ quan trọng xuất hiện trong đề để nhớ lâu hơn nhé!</p>
+        <div class="vocab-wrap">
+          <table class="vocab-table">
+            <thead>
+              <tr>
+                <th>STT</th>
+                <th>Từ / Cụm từ</th>
+                <th>Loại từ</th>
+                <th>Phiên âm</th>
+                <th>Nghĩa tiếng Việt</th>
+              </tr>
+            </thead>
+            <tbody id="vocabBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer-credit">
+      🎄 Christmas English Challenge • GV phụ trách: Cô Nguyễn Thị Chung (Zalo: 0967087749)
+    </div>
+  </div>
+
+  <!-- SUBMIT CONFIRM MODAL -->
+  <div class="modal-overlay" id="submitModal">
+    <div class="modal-box">
+      <div class="modal-title">🎁 Xác nhận nộp bài?</div>
+      <div class="modal-desc" id="submitModalDesc">Bạn đã sẵn sàng nộp bài chưa?</div>
+      <div class="modal-actions">
+        <button type="button" class="btn-3d btn-neutral" onclick="closeSubmitModal()">Làm tiếp</button>
+        <button type="button" class="btn-3d btn-xmas-green" onclick="finalizeExam('manual')">Nộp bài ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANTI-CHEAT WARNING MODAL -->
+  <div class="modal-overlay" id="cheatModal">
+    <div class="modal-box">
+      <div class="modal-title">⚠️ Cảnh báo thoát màn hình!</div>
+      <div class="modal-desc" id="cheatModalDesc"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-3d btn-xmas-red" onclick="closeCheatModal()">Tôi đã hiểu &amp; Tiếp tục</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ================= PASSAGES ================= */
+    const PASSAGES = {
+      ad: {
+        title: "📢 Advertisement / School Announcement: Eat Well, Live Well! (Questions 20–22)",
+        html: `Do you want to have more energy for studying and playing? Eating healthy <strong>(20) ______</strong> every day is the best way to stay strong. At our school, we are starting a “Healthy Lunch” program to encourage students to make better food choices.<br>
+        Every week, the canteen will prepare special meals with fresh vegetables, rice, and meat. Students can also enjoy fruit juice and milk instead of soft <strong>(21) ______</strong>. These drinks give you vitamins and help your body grow.<br>
+        The Food Fair will be organized <strong>(22) ______</strong> the school yard every Saturday morning. Join us to learn more about healthy cooking and try delicious dishes made by teachers and students.`
+      },
+      cloze: {
+        title: "🏫 Reading Cloze: A Trip to Greenfield Secondary School (Questions 23–27)",
+        html: `Last Friday, our class had a trip to Greenfield Secondary School. It was exciting because we could see a different learning environment.<br>
+        First, the teachers took us to the <strong>(23) ______</strong> where students were reading books quietly. After that, we visited the science lab. There were <strong>(24) ______</strong> interesting experiments for us to watch.<br>
+        During break time, we went to the <strong>(25) ______</strong> and played games with the students there. They were friendly and welcomed us warmly.<br>
+        At lunchtime, we ate in the canteen <strong>(26) ______</strong> noon, and we talked with new friends. In the afternoon, our teacher asked us to write a short report. We all <strong>(27) ______</strong> a lot from this wonderful trip.`
+      },
+      reading: {
+        title: "🎹 Reading Comprehension: Playing a musical instrument (Questions 28–32)",
+        html: `Playing a musical instrument is a great hobby to have. I started playing the piano when I was five years old and still really enjoy it now: it’s a perfect way to relax and cheers me up when I’m <u>feeling down</u>. When I lived at home with my parents, we had a lovely reddish brown piano in the house and I had piano lessons every week. However, when I went to university, I had to leave my family, my home and my piano behind.<br>
+        I missed playing the piano so much that I spent all the money I got for my eighteenth birthday on a brand new electric piano. It was quite difficult getting it from the music shop to my house: I had to take a friend with me to get it into a taxi and then carry it to the door. I am very glad I bought <u>it</u> though. I was able to play whenever I wanted, using headphones so that I wouldn’t disturb my flatmates. When I was studying or writing an essay, I used to take a break to play something energetically. It really helped ease my frustration! When I was feeling a bit homesick, playing music that I learned on my old piano made me feel better.`
+      }
+    };
+
+    /* ================= 24 QUESTIONS (Q9 - Q32) ================= */
+    const QUESTIONS = [
+      {
+        num: 9, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 9. Mark the letter A, B, C, or D to indicate the word whose underlined part differs in pronunciation.",
+        options: [`<span class="ul">ch</span>icken`, `s<span class="ul">ch</span>ool`, `<span class="ul">ch</span>ildren`, `<span class="ul">ch</span>eap`],
+        answer: 1,
+        exp: "Phát âm: <b>school</b> có âm <b>ch</b> đọc là /k/. Các từ còn lại (chicken, children, cheap) đều đọc là /tʃ/."
+      },
+      {
+        num: 10, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 10. Mark the letter A, B, C, or D to indicate the word whose underlined part differs in pronunciation.",
+        options: [`vi<span class="ul">s</span>ual`, `<span class="ul">sh</span>ow`, `mu<span class="ul">s</span>ician`, `na<span class="ul">t</span>ion`],
+        answer: 0,
+        exp: "Phát âm: <b>visual</b> có âm <b>s</b> đọc là /ʒ/. Các từ còn lại (show, musician, nation) đều đọc là /ʃ/."
+      },
+      {
+        num: 11, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 11. This restaurant ______ very delicious dishes such as beef noodle soup, snail rice noodles, and sweet gruel.",
+        options: ["serves", "eats", "drinks", "uses"],
+        answer: 0,
+        exp: "Từ vựng: <b>serve dishes</b> (phục vụ các món ăn). Nhà hàng phục vụ các món ăn ngon."
+      },
+      {
+        num: 12, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 12. Your painting is different ______ her painting.",
+        options: ["with", "as", "to", "from"],
+        answer: 3,
+        exp: "Ngữ pháp: Cấu trúc <b>be different from</b> (khác với)."
+      },
+      {
+        num: 13, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 13. How ______ water do you drink every day?",
+        options: ["long", "many", "much", "far"],
+        answer: 2,
+        exp: "Ngữ pháp: <b>water</b> là danh từ không đếm được nên dùng <b>How much + N (không đếm được)</b> để hỏi số lượng."
+      },
+      {
+        num: 14, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 14. This year’s musical festival is not ______ it was last year.",
+        options: ["as exciting than", "same exciting as", "as exciting as", "as exciting more"],
+        answer: 2,
+        exp: "Ngữ pháp: So sánh bằng dạng phủ định <b>not as + adj + as</b> (không thú vị bằng)."
+      },
+      {
+        num: 15, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 15. The local ______ has a great collection of painting by local artist.",
+        options: ["theatre", "art gallery", "cinema", "concert"],
+        answer: 1,
+        exp: "Từ vựng: <b>art gallery</b> (phòng trưng bày nghệ thuật) là nơi có bộ sưu tập tranh."
+      },
+      {
+        num: 16, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 16. To become a student at Quoc Hoc - Hue, you have to pass a/an ______.",
+        options: ["entrance exam", "test", "interview", "exam"],
+        answer: 0,
+        exp: "Từ vựng: <b>entrance exam</b> (kỳ thi tuyển sinh đầu vào)."
+      },
+      {
+        num: 17, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 17. We ______ English to children in a primary school last summer.",
+        options: ["taught", "teaching", "teach", "to teach"],
+        answer: 0,
+        exp: "Ngữ pháp: Dấu hiệu <b>last summer</b> → thì Quá khứ đơn. Quá khứ của <i>teach</i> là <b>taught</b>."
+      },
+      {
+        num: 18, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 18. The school year usually begins ______ September 5th every year.",
+        options: ["at", "on", "in", "from"],
+        answer: 1,
+        exp: "Ngữ pháp: Giới từ chỉ ngày cụ thể (<b>September 5th</b>) dùng <b>on</b>."
+      },
+      {
+        num: 19, stage: 0, stageName: "🔔 Chặng 1: Phát âm & Ngữ pháp",
+        q: "Question 19. People usually produce ______ from soya beans or peanuts.",
+        options: ["apple juice", "lemonade", "cooking oil", "mineral water"],
+        answer: 2,
+        exp: "Từ vựng: <b>cooking oil</b> (dầu ăn) được làm từ đậu nành (soya beans) hoặc lạc (peanuts)."
+      },
+      {
+        num: 20, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "ad",
+        q: "Question 20. Eating healthy (20) ______ every day is the best way to stay strong.",
+        options: ["clothes", "food", "games", "stories"],
+        answer: 1,
+        exp: "Từ vựng: <b>healthy food</b> (thức ăn lành mạnh) phù hợp với ngữ cảnh “Eat Well, Live Well!”."
+      },
+      {
+        num: 21, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "ad",
+        q: "Question 21. Students can also enjoy fruit juice and milk instead of soft (21) ______.",
+        options: ["drinks", "players", "books", "shoes"],
+        answer: 0,
+        exp: "Cụm từ: <b>soft drinks</b> (nước ngọt có ga)."
+      },
+      {
+        num: 22, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "ad",
+        q: "Question 22. The Food Fair will be organized (22) ______ the school yard every Saturday morning.",
+        options: ["on", "at", "in", "into"],
+        answer: 2,
+        exp: "Giới từ: <b>in the school yard</b> (ở trong sân trường)."
+      },
+      {
+        num: 23, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "cloze",
+        q: "Question 23. First, the teachers took us to the (23) ______ where students were reading books quietly.",
+        options: ["classroom", "library", "playground", "hall"],
+        answer: 1,
+        exp: "Từ vựng: Nơi học sinh đọc sách yên tĩnh là <b>library</b> (thư viện)."
+      },
+      {
+        num: 24, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "cloze",
+        q: "Question 24. There were (24) ______ interesting experiments for us to watch.",
+        options: ["an", "a lot of", "much", "little"],
+        answer: 1,
+        exp: "Ngữ pháp: <b>experiments</b> là danh từ đếm được số nhiều nên dùng <b>a lot of</b> (nhiều)."
+      },
+      {
+        num: 25, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "cloze",
+        q: "Question 25. During break time, we went to the (25) ______ and played games with the students there.",
+        options: ["canteen", "lab", "playground", "office"],
+        answer: 2,
+        exp: "Từ vựng: Giờ ra chơi đi chơi trò chơi ở <b>playground</b> (sân chơi)."
+      },
+      {
+        num: 26, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "cloze",
+        q: "Question 26. At lunchtime, we ate in the canteen (26) ______ noon, and we talked with new friends.",
+        options: ["in", "on", "at", "into"],
+        answer: 2,
+        exp: "Giới từ: <b>at noon</b> (vào buổi trưa)."
+      },
+      {
+        num: 27, stage: 1, stageName: "🎅 Chặng 2: Đọc điền", passage: "cloze",
+        q: "Question 27. We all (27) ______ a lot from this wonderful trip.",
+        options: ["learns", "learning", "learned", "learn"],
+        answer: 2,
+        exp: "Ngữ pháp: Toàn bộ bài kể về chuyến đi đã diễn ra (<i>Last Friday</i>) nên dùng quá khứ đơn: <b>learned</b>."
+      },
+      {
+        num: 28, stage: 2, stageName: "⭐ Chặng 3: Đọc hiểu", passage: "reading",
+        q: "Question 28. What is the passage about?",
+        options: ["the writer’s hobby", "the writer’s favorite subject", "a musical instrument", "a subject"],
+        answer: 0,
+        exp: "Đọc hiểu: Câu mở đầu nêu rõ <i>“Playing a musical instrument is a great hobby to have.”</i> và kể về sở thích chơi piano của tác giả."
+      },
+      {
+        num: 29, stage: 2, stageName: "⭐ Chặng 3: Đọc hiểu", passage: "reading",
+        q: "Question 29. When did he start playing the piano?",
+        options: ["five years ago", "when he went to university", "when he was five", "when he was three"],
+        answer: 2,
+        exp: "Đọc hiểu: <i>“I started playing the piano when I was five years old”</i> → khi 5 tuổi."
+      },
+      {
+        num: 30, stage: 2, stageName: "⭐ Chặng 3: Đọc hiểu", passage: "reading",
+        q: "Question 30. The word closest in meaning to “feeling down” is…",
+        options: ["tired", "exciting", "excited", "happy"],
+        answer: 0,
+        exp: "Từ vựng: <b>feeling down</b> (buồn bã, chán nản) gần nghĩa nhất với <b>tired</b> (mệt mỏi/uể oải) trong 4 lựa chọn (3 từ còn lại đều mang nghĩa tích cực)."
+      },
+      {
+        num: 31, stage: 2, stageName: "⭐ Chặng 3: Đọc hiểu", passage: "reading",
+        q: "Question 31. Which of the following statements is NOT TRUE?",
+        options: [
+          "He played music when he was homesick.",
+          "He used headphones in order not to disturb his flatmates.",
+          "Playing the piano didn’t help him with his study.",
+          "His hobby is playing a musical instrument."
+        ],
+        answer: 2,
+        exp: "Đọc hiểu: Câu C sai vì trong bài nói khi học hoặc viết luận, anh ấy giải lao bằng cách chơi nhạc và điều đó <i>“really helped ease my frustration!”</i> (giúp giải tỏa căng thẳng)."
+      },
+      {
+        num: 32, stage: 2, stageName: "⭐ Chặng 3: Đọc hiểu", passage: "reading",
+        q: "Question 32. What does the word “It” in paragraph 2 refer to?",
+        options: ["the piano", "the money", "birthday", "electric piano"],
+        answer: 3,
+        exp: "Đọc hiểu: Câu trước nói anh ấy mua <i>“a brand new electric piano”</i> → đại từ <b>it</b> trong <i>“I am very glad I bought it though”</i> thay cho <b>electric piano</b>."
+      }
+    ];
+
+    /* ================= VOCAB TABLE ================= */
+    const VOCAB = [
+      ["serve", "v", "/sɜːv/", "phục vụ (đồ ăn, thức uống)"],
+      ["different from", "phr.", "/ˈdɪfrənt frəm/", "khác với"],
+      ["art gallery", "n", "/ɑːt ˈɡæləri/", "phòng trưng bày nghệ thuật"],
+      ["entrance exam", "n", "/ˈentrəns ɪɡˈzæm/", "kỳ thi tuyển sinh đầu vào"],
+      ["cooking oil", "n", "/ˈkʊkɪŋ ɔɪl/", "dầu ăn"],
+      ["soft drinks", "n", "/sɒft drɪŋks/", "nước ngọt có ga"],
+      ["encourage", "v", "/ɪnˈkʌrɪdʒ/", "khuyến khích"],
+      ["environment", "n", "/ɪnˈvaɪrənmənt/", "môi trường"],
+      ["experiment", "n", "/ɪkˈsperɪmənt/", "thí nghiệm"],
+      ["canteen", "n", "/kænˈtiːn/", "căng tin, nhà ăn trường học"],
+      ["feeling down", "phr.", "/ˈfiːlɪŋ daʊn/", "cảm thấy buồn, xuống tinh thần"],
+      ["disturb", "v", "/dɪˈstɜːb/", "làm phiền"],
+      ["frustration", "n", "/frʌˈstreɪʃn/", "sự bực bội, căng thẳng"],
+      ["homesick", "adj", "/ˈhəʊmsɪk/", "nhớ nhà"]
+    ];
+
+    /* ================= STATE ================= */
+    let currentIdx = 0;
+    let userAnswers = new Array(QUESTIONS.length).fill(null);
+    let totalSeconds = 60 * 60;
+    let remainingSeconds = totalSeconds;
+    let timerInterval = null;
+    let examActive = false;
+    let violationCount = 0;
+    let lastViolationTime = 0;
+    let soundOn = true;
+    let audioCtx = null;
+
+    /* ================= SOUND ================= */
+    function toggleSound() {
+      soundOn = !soundOn;
+      document.getElementById("soundBtn").textContent = soundOn ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
+    }
+    function playBeep(freq = 560, dur = 0.06) {
+      if (!soundOn) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.frequency.value = freq;
+        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g);
+        g.connect(audioCtx.destination);
+        o.start();
+        o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    /* ================= SCREENS ================= */
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function startExam() {
+      const name = document.getElementById("studentName").value.trim();
+      const cls = document.getElementById("studentClass").value.trim();
+      if (!name || !cls) {
+        alert("Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi bắt đầu!");
+        return;
+      }
+      playBeep(700, 0.09);
+      userAnswers = new Array(QUESTIONS.length).fill(null);
+      currentIdx = 0;
+      remainingSeconds = totalSeconds;
+      violationCount = 0;
+      examActive = true;
+      updateCheatHUD();
+      buildNavGrid();
+      startGlobalTimer();
+      showScreen("gameScreen");
+      renderQuestion();
+    }
+
+    function restartExam() {
+      if (timerInterval) clearInterval(timerInterval);
+      examActive = false;
+      showScreen("homeScreen");
+    }
+
+    /* ================= TIMER ================= */
+    function startGlobalTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      updateTimerUI();
+      timerInterval = setInterval(() => {
+        if (remainingSeconds > 0) {
+          remainingSeconds--;
+          updateTimerUI();
+        } else {
+          clearInterval(timerInterval);
+          finalizeExam("timeout");
+        }
+      }, 1000);
+    }
+
+    function formatMMSS(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function updateTimerUI() {
+      document.getElementById("timerVal").textContent = formatMMSS(remainingSeconds);
+      const pill = document.getElementById("timerPill");
+      pill.classList.toggle("danger", remainingSeconds <= 300);
+    }
+
+    /* ================= ANTI-CHEAT ================= */
+    function registerViolation() {
+      if (!examActive) return;
+      const now = Date.now();
+      if (now - lastViolationTime < 1500) return;
+      lastViolationTime = now;
+      violationCount++;
+      updateCheatHUD();
+      playBeep(260, 0.22);
+
+      if (violationCount >= 3) {
+        document.getElementById("cheatModal").classList.remove("show");
+        finalizeExam("cheat");
+      } else {
+        document.getElementById("cheatModalDesc").innerHTML =
+          `Hệ thống phát hiện bạn vừa rời khỏi màn hình làm bài (<strong>Lần ${violationCount}/3</strong>).<br>Nếu thoát thêm <strong>${3 - violationCount} lần</strong> nữa, bài thi sẽ tự động nộp!`;
+        document.getElementById("cheatModal").classList.add("show");
+      }
+    }
+
+    function updateCheatHUD() {
+      document.getElementById("cheatCount").textContent = violationCount;
+      const pill = document.getElementById("cheatPill");
+      pill.className = "stat-pill stat-cheat";
+      if (violationCount === 1 || violationCount === 2) pill.classList.add("warn");
+      if (violationCount >= 3) pill.classList.add("danger");
+    }
+
+    function closeCheatModal() {
+      document.getElementById("cheatModal").classList.remove("show");
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden && examActive) registerViolation();
+    });
+    window.addEventListener("blur", () => {
+      if (examActive) registerViolation();
+    });
+
+    /* ================= RENDER QUESTION ================= */
+    function buildNavGrid() {
+      const grid = document.getElementById("navGrid");
+      grid.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "nav-dot";
+        b.id = `nav-${idx}`;
+        b.textContent = q.num;
+        b.onclick = () => {
+          currentIdx = idx;
+          renderQuestion();
+        };
+        grid.appendChild(b);
+      });
+    }
+
+    function updateProgressAndNav() {
+      const done = userAnswers.filter(a => a !== null).length;
+      document.getElementById("doneCount").textContent = done;
+      document.getElementById("progressFill").style.width = `${Math.round((done / QUESTIONS.length) * 100)}%`;
+
+      QUESTIONS.forEach((_, idx) => {
+        const el = document.getElementById(`nav-${idx}`);
+        if (!el) return;
+        el.className = "nav-dot";
+        if (userAnswers[idx] !== null) el.classList.add("answered");
+        if (idx === currentIdx) el.classList.add("current");
+      });
+
+      const curStage = QUESTIONS[currentIdx].stage;
+      [0, 1, 2].forEach(s => {
+        document.getElementById(`tab-${s}`).classList.toggle("active", s === curStage);
+      });
+    }
+
+    function renderQuestion() {
+      const q = QUESTIONS[currentIdx];
+      document.getElementById("qStageTag").textContent = q.stageName;
+      document.getElementById("qNumber").textContent = `Câu ${q.num} / 32`;
+
+      const pBox = document.getElementById("passageContainer");
+      if (q.passage && PASSAGES[q.passage]) {
+        const p = PASSAGES[q.passage];
+        pBox.innerHTML = `<div class="passage-box"><div class="passage-title">${p.title}</div><div>${p.html}</div></div>`;
+      } else {
+        pBox.innerHTML = "";
+      }
+
+      document.getElementById("qText").innerHTML = q.q;
+
+      const grid = document.getElementById("optionsGrid");
+      grid.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      q.options.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt-btn" + (userAnswers[currentIdx] === i ? " selected" : "");
+        btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>`;
+        btn.onclick = () => {
+          playBeep(620, 0.05);
+          userAnswers[currentIdx] = i;
+          renderQuestion();
+        };
+        grid.appendChild(btn);
+      });
+
+      document.getElementById("prevBtn").disabled = currentIdx === 0;
+      document.getElementById("nextBtn").textContent =
+        currentIdx === QUESTIONS.length - 1 ? "🏁 Nộp bài" : "Câu tiếp ➡️";
+
+      updateProgressAndNav();
+    }
+
+    function prevQuestion() {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderQuestion();
+      }
+    }
+    function nextQuestion() {
+      if (currentIdx < QUESTIONS.length - 1) {
+        currentIdx++;
+        renderQuestion();
+      } else {
+        openSubmitModal();
+      }
+    }
+    function jumpToStage(st) {
+      const idx = QUESTIONS.findIndex(q => q.stage === st);
+      if (idx >= 0) {
+        currentIdx = idx;
+        renderQuestion();
+      }
+    }
+
+    /* ================= SUBMIT ================= */
+    function openSubmitModal() {
+      const unanswered = userAnswers.filter(a => a === null).length;
+      const desc = unanswered > 0
+        ? `Bạn còn <strong>${unanswered} câu chưa chọn đáp án</strong>. Bạn có chắc chắn muốn nộp bài ngay bây giờ không?`
+        : `Bạn đã trả lời đầy đủ <strong>24/24 câu hỏi</strong>. Sẵn sàng nộp bài để xem điểm và giải thích chi tiết nhé!`;
+      document.getElementById("submitModalDesc").innerHTML = desc;
+      document.getElementById("submitModal").classList.add("show");
+    }
+    function closeSubmitModal() {
+      document.getElementById("submitModal").classList.remove("show");
+    }
+
+    function finalizeExam(reason) {
+      examActive = false;
+      if (timerInterval) clearInterval(timerInterval);
+      closeSubmitModal();
+      closeCheatModal();
+
+      let correct = 0;
+      QUESTIONS.forEach((q, idx) => {
+        if (userAnswers[idx] === q.answer) correct++;
+      });
+
+      const score10 = ((correct / QUESTIONS.length) * 10).toFixed(2).replace(/\.00$/, "");
+      const usedSec = totalSeconds - remainingSeconds;
+      const now = new Date();
+      const ts = now.toLocaleString("vi-VN");
+
+      let title = "Hoàn thành bài thi";
+      if (reason === "timeout") title = "Hết thời gian – Tự động nộp bài";
+      if (reason === "cheat") title = "Vi phạm thoát màn hình (3/3) – Thu bài";
+
+      let rank = "Cố gắng thêm nhé! 💪";
+      const ratio = correct / QUESTIONS.length;
+      if (ratio >= 0.9) rank = "Xuất sắc – Quán quân Giáng Sinh! 🏆";
+      else if (ratio >= 0.75) rank = "Giỏi – Rất đáng khen! 🥇";
+      else if (ratio >= 0.5) rank = "Khá – Tiếp tục phát huy! 🥈";
+
+      document.getElementById("resTitle").textContent = title;
+      document.getElementById("resTimestamp").textContent = `Thời điểm nộp bài: ${ts}`;
+      document.getElementById("resScore10").textContent = score10;
+      document.getElementById("resRank").textContent = rank;
+      document.getElementById("resName").textContent = document.getElementById("studentName").value.trim() || "Học sinh";
+      document.getElementById("resClass").textContent = document.getElementById("studentClass").value.trim() || "--";
+      document.getElementById("resCorrect").textContent = `${correct} / ${QUESTIONS.length}`;
+      document.getElementById("resDuration").textContent = formatMMSS(usedSec);
+      document.getElementById("resViolations").textContent = `${violationCount} / 3 lần`;
+
+      renderReview("all");
+      renderVocab();
+      showScreen("resultScreen");
+      launchFireworks(5);
+      playBeep(880, 0.14);
+    }
+
+    /* ================= REVIEW ================= */
+    function filterReview(mode) {
+      ["all", "wrong", "correct"].forEach(m => {
+        document.getElementById(`flt-${m}`).classList.toggle("active", m === mode);
+      });
+      renderReview(mode);
+    }
+
+    function renderReview(mode) {
+      const box = document.getElementById("reviewContainer");
+      box.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      let count = 0;
+
+      QUESTIONS.forEach((q, idx) => {
+        const picked = userAnswers[idx];
+        const isOk = picked === q.answer;
+        if (mode === "wrong" && isOk) return;
+        if (mode === "correct" && !isOk) return;
+        count++;
+
+        const div = document.createElement("div");
+        div.className = "review-item" + (isOk ? "" : " wrong");
+        const pickedText = picked === null ? "Chưa chọn" : `${letters[picked]}. ${q.options[picked]}`;
+        div.innerHTML = `
+          <div class="review-q">${q.q}</div>
+          <div class="review-ans">
+            Bạn chọn: <span style="color:${isOk ? '#15803d' : '#b91c1c'}">${pickedText}</span>
+            &nbsp;|&nbsp; Đáp án đúng: <span style="color:#15803d">${letters[q.answer]}. ${q.options[q.answer]}</span>
+          </div>
+          <div class="review-exp">💡 ${q.exp}</div>
+        `;
+        box.appendChild(div);
+      });
+
+      if (count === 0) {
+        box.innerHTML = `<div style="padding:14px; text-align:center; font-weight:700; color:#64748b;">Không có câu hỏi nào trong mục này.</div>`;
+      }
+    }
+
+    function renderVocab() {
+      const tb = document.getElementById("vocabBody");
+      tb.innerHTML = VOCAB.map((v, i) => `
+        <tr>
+          <td><strong>${i + 1}</strong></td>
+          <td><strong>${v[0]}</strong></td>
+          <td>${v[1]}</td>
+          <td>${v[2]}</td>
+          <td>${v[3]}</td>
+        </tr>
+      `).join("");
+    }
+
+    /* ================= SNOWFALL ================= */
+    const snowCanvas = document.getElementById("snowCanvas");
+    const sCtx = snowCanvas.getContext("2d");
+    let flakes = [];
+    function initSnow() {
+      snowCanvas.width = window.innerWidth;
+      snowCanvas.height = window.innerHeight;
+      flakes = Array.from({ length: 55 }, () => ({
+        x: Math.random() * snowCanvas.width,
+        y: Math.random() * snowCanvas.height,
+        r: Math.random() * 3.2 + 1.4,
+        s: Math.random() * 1.1 + 0.5,
+        d: Math.random() * 0.8 - 0.4
+      }));
+    }
+    function drawSnow() {
+      sCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+      sCtx.fillStyle = "rgba(255,255,255,0.82)";
+      sCtx.beginPath();
+      flakes.forEach(f => {
+        sCtx.moveTo(f.x, f.y);
+        sCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        f.y += f.s;
+        f.x += f.d;
+        if (f.y > snowCanvas.height) { f.y = -5; f.x = Math.random() * snowCanvas.width; }
+        if (f.x > snowCanvas.width) f.x = 0;
+        if (f.x < 0) f.x = snowCanvas.width;
+      });
+      sCtx.fill();
+      requestAnimationFrame(drawSnow);
+    }
+    window.addEventListener("resize", () => { initSnow(); resizeFw(); });
+    initSnow();
+    drawSnow();
+
+    /* ================= FIREWORKS ================= */
+    const fwCanvas = document.getElementById("fireworksCanvas");
+    const fwCtx = fwCanvas.getContext("2d");
+    let particles = [];
+    let fwAnim = false;
+    function resizeFw() {
+      fwCanvas.width = window.innerWidth;
+      fwCanvas.height = window.innerHeight;
+    }
+    resizeFw();
+
+    function launchFireworks(bursts = 3) {
+      const colors = ["#ef4444", "#22c55e", "#facc15", "#ffffff", "#fb923c"];
+      for (let b = 0; b < bursts; b++) {
+        setTimeout(() => {
+          const cx = Math.random() * fwCanvas.width * 0.7 + fwCanvas.width * 0.15;
+          const cy = Math.random() * fwCanvas.height * 0.4 + fwCanvas.height * 0.1;
+          for (let i = 0; i < 34; i++) {
+            const ang = (Math.PI * 2 * i) / 34;
+            const spd = Math.random() * 4.5 + 2;
+            particles.push({ x: cx, y: cy, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd, a: 1, c: colors[i % colors.length], r: Math.random() * 4 + 2 });
+          }
+          if (!fwAnim) { fwAnim = true; requestAnimationFrame(updateFw); }
+        }, b * 240);
+      }
+    }
+    function updateFw() {
+      fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+      particles = particles.filter(p => p.a > 0.02);
+      particles.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.vy += 0.07; p.a -= 0.018;
+        fwCtx.globalAlpha = p.a;
+        fwCtx.fillStyle = p.c;
+        fwCtx.beginPath();
+        fwCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        fwCtx.fill();
+      });
+      fwCtx.globalAlpha = 1;
+      if (particles.length) requestAnimationFrame(updateFw);
+      else fwAnim = false;
+    }
+  </script>
+</body>
+</html>
+'''
+
+filename = "Christmas_English_Challenge_Ms_Chung.html"
+with open(filename, "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print(f"Saved {filename} ({len(html_content)} bytes)")
+
+Kết quả chạy mã
+Saved Christmas_English_Challenge_Ms_Chung.html (59220 bytes)
+
+Your HTML file is ready
+
+Biểu tượng HTML
+Christmas_English_Challenge_Ms_Chung
+ HTML 
+Tôi đã tạo file Christmas_English_Challenge_Ms_Chung.html theo đúng yêu cầu của bạn với trọn bộ 24 câu hỏi (Câu 9 – Câu 32) và giao diện Giáng sinh (Christmas):
+
+Giao diện & hiệu ứng Giáng sinh: Tông màu đỏ – xanh thông – vàng kim, tuyết rơi nhẹ trên nền, linh vật người tuyết và hiệu ứng pháo hoa khi hoàn thành bài.
+
+Thương hiệu: Cô Nguyễn Thị Chung – Zalo: 0967087749 (không có chữ trường/lớp cố định).
+
+Chế độ thi 60 phút: Đồng hồ đếm ngược chung 60:00, không hiện đáp án ngay khi chọn, có thanh chuyển nhanh 3 chặng (1. Phát âm & Ngữ pháp, 2. Đọc điền, 3. Đọc hiểu) và bảng chọn câu hỏi từ 9 đến 32.
+
+Chống gian lận thoát màn hình: Tự động đếm số lần chuyển tab/rời cửa sổ (⚠️ Thoát: 0/3), hiện hộp thoại cảnh báo và tự động thu bài ở lần vi phạm thứ 3.
+
+Phiếu báo điểm tối giản & dễ chụp: Hiển thị rõ điểm /10, xếp loại, họ tên, lớp, số câu đúng /24, thời gian làm bài, số lần thoát màn hình và dòng nhắc chụp ảnh gửi Zalo cô Nguyễn Thị Chung (0967087749).
+
+Sau khi nộp bài: Có bộ lọc xem lại chi tiết (Tất cả / Câu sai / Câu đúng) kèm giải thích ngữ pháp & từ vựng cho từng câu và bảng tổng hợp 14 từ vựng trọng tâm.
+
+Bạn tải file về và mở trực tiếp bằng trình duyệt (Chrome/Cốc Cốc/Safari) là có thể gửi cho học sinh làm ngay!
+
+KHÔNG CÓ DEMO À
+
+Mình cần mở rộng công cụ web_code_canvas để hiển thị bản demo tương tác trực tiếp (có nút Preview chạy ngay) ngay trong khung chat cho file Christmas_English_Challenge_Ms_Chung.html của cô. Mình mở công cụ ngay đây ạ.Mình tạo bản demo chạy trực tiếp (Preview) của file Christmas_English_Challenge_Ms_Chung.html ngay đây để cô xem trước giao diện và bấm thử nhé!I will now create the complete, single-file interactive web quiz application "🎄 CHRISTMAS ENGLISH CHALLENGE – MS. CHUNG" with a festive Christmas theme (red, pine green, gold, falling snow canvas, fireworks canvas, snowman mascot, 3D buttons), 60-minute global timer, anti-cheating tab-switch detection, minimalist screenshot-ready score report card, all 24 exact questions (Questions 9–32), detailed Vietnamese explanations, and the 14-word vocabulary table.
+
+🎄 CHRISTMAS ENGLISH CHALLENGE – MS. CHUNG
+
+
+
+I have generated the complete single-file HTML application christmas_english_challenge.html with:
+
+Festive Christmas UI: Red, pine green, and gold palette with 3D buttons, a snowman mascot, falling snow canvas, and celebratory fireworks canvas on completion.
+
+Exam & Anti-Cheating System: 60:00 global countdown timer, no <form> tags, all buttons set to type="button", inline validation (no alert()/confirm()), and a 3-strike tab-switch/blur detector with automatic submission.
+
+All 24 Exact Questions (Q9–Q32): Organized across 3 stages with passages for Eat Well, Live Well! (Q20–22), Greenfield Secondary School (Q23–27), and Playing a musical instrument (Q28–32).
+
+Minimalist Score Card & Review: Screenshot-ready Phiếu Báo Điểm featuring Ms. Nguyễn Thị Chung's Zalo reminder (0967087749), filterable detailed Vietnamese explanations, and the 14-word vocabulary table.
+
+You can click the Preview button in the editor to test it directly!
+
+FILE XUẤT K PHẢI HTML COCOCC À
+
+File Christmas_English_Challenge_Ms_Chung.html vẫn là file .html chuẩn nhé — khi tải về máy tính, bạn chỉ cần nhấn đúp chuột là nó tự mở bằng trình duyệt mặc định (hoặc chuột phải → Open with / Mở bằng → Cốc Cốc).
+
+Lý do bạn thấy biểu tượng khác (không phải icon Cốc Cốc) hoặc không mở thẳng bằng Cốc Cốc thường chỉ vì máy tính chưa đặt Cốc Cốc làm trình duyệt mặc định cho file .html, chứ bản chất file vẫn hoàn toàn giống nhau.
+
+Cách mở bằng Cốc Cốc và đặt làm mặc định (trên Mac / Windows):
+Trên macOS (MacBook): Chuột phải vào file .html → Mở bằng (Open With) → chọn Cốc Cốc. Muốn lần sau tự mở bằng Cốc Cốc: chuột phải → Lấy thông tin (Get Info) → ở mục Mở bằng, chọn Cốc Cốc → bấm Thay đổi tất cả (Change All).
+
+Trên Windows: Chuột phải vào file .html → Open with → Choose another app → chọn Cốc Cốc → tích vào ô Always use this app to open .html files → OK.
+
+Nếu bạn muốn mình xuất lại trực tiếp file .html tải về (đúng như bản demo christmas_english_challenge.html ở trên), bạn nhắn một câu là mình xuất lại ngay nhé!
+
+MỞ TRÊN ĐT
+
+File Christmas_English_Challenge_Ms_Chung.html đã được thiết kế chuẩn responsive nên mở trên điện thoại vẫn hiển thị đẹp, vừa màn hình và bấm dễ.
+
+Tuy nhiên, trình duyệt mặc định trong Zalo/Messenger đôi khi sẽ chặn JavaScript hoặc không chạy mượt khi mở file .html trực tiếp. Bạn hướng dẫn học sinh mở theo đúng cách sau:
+
+1. Trên iPhone (iOS)
+Bấm vào file .html trong Zalo → bấm nút Chia sẻ (góc trên/dưới) → chọn Lưu vào Tệp (Save to Files).
+
+Mở ứng dụng Tệp (Files) trên iPhone → chạm vào file .html → nếu nó chỉ hiện mã hoặc bản xem trước tĩnh, bấm nút Chia sẻ → chọn Mở trong Safari (hoặc Chrome / Cốc Cốc).
+
+2. Trên điện thoại Android
+Bấm vào file .html trong Zalo → chọn Tải về (hoặc dấu 3 chấm ⋮ → Lưu vào máy).
+
+Mở ứng dụng Quản lý tệp (Files / Tệp của bạn) → vào thư mục Download / Zalo.
+
+Chạm vào file .html → chọn Mở bằng Chrome / Cốc Cốc / Samsung Internet.
+
+💡 Mẹo gửi cho cả lớp tiện nhất (khỏi tải file)
+Thay vì gửi file .html bắt học sinh tải về từng bước, bạn có thể đưa file đó thành 1 đường link web miễn phí để học sinh bấm thẳng trên Zalo là vào làm luôn:
+
+Vào trang Netlify Drop ([app.netlify.com/drop](https://app.netlify.com/drop)) hoặc Tiiny.host trên máy tính.
+
+Kéo thả đúng 1 file Christmas_English_Challenge_Ms_Chung.html vào.
+
+Trang sẽ cấp ngay cho bạn 1 đường link ngắn — copy link đó gửi vào nhóm lớp là cả iPhone lẫn Android đều mở chơi mượt ngay.
+
+XUẤT LẠI FILE NHƯ TRƯỚC CHO TÔI
+
+Mình đã xuất lại file Christmas_English_Challenge_Ms_Chung.html giống hệt bản trước để bạn tải về nhé.   
+Christmas_English_Challenge_Ms_Chung.html
+
+Nội dung giữ nguyên: Trọn bộ 24 câu hỏi (Câu 9 – Câu 32) chia làm 3 chặng, giao diện Giáng sinh có tuyết rơi & pháo hoa, thời gian làm bài 60 phút, chống gian lận thoát màn hình (tối đa 3 lần), phiếu báo điểm tối giản nhắc chụp gửi Zalo cô Nguyễn Thị Chung (0967087749), giải thích chi tiết ngữ pháp & từ vựng sau khi nộp bài và bảng 14 từ vựng trọng tâm.   
+Christmas_English_Challenge_Ms_Chung.html
+
+Cách mở: Tải về máy tính rồi chuột phải → Mở bằng (Open with) → Cốc Cốc / Chrome; hoặc trên điện thoại lưu vào Tệp/Download rồi mở bằng Safari/Chrome để làm bài mượt nhất.
+
+tại sao tôi vào đươc bằng máy tính là đt k vào đc
+
+Lý do file .html mở mượt trên máy tính nhưng trên điện thoại lại không vào được hoặc không bấm được thường do 3 nguyên nhân phổ biến sau:
+
+Mở trực tiếp bên trong Zalo / Messenger (trình xem trước):
+Các ứng dụng chat thường mở file .html bằng trình xem tĩnh (chỉ hiện chữ hoặc hiện mã code) và chặn JavaScript để bảo mật. Vì vậy nút "Bắt đầu làm bài" sẽ không hoạt động.
+
+Hệ điều hành điện thoại hạn chế chạy file nội bộ (đặc biệt là iPhone/iOS):
+Khác với máy tính (chỉ cần nhấp đúp là mở thẳng bằng Cốc Cốc/Chrome), điện thoại không coi file .html trong thư mục Tệp là trang web đầy đủ để chạy code tương tác.
+
+Bạn đang gửi nhầm đường dẫn cục bộ (file:///Users/admin/...):
+Nếu bạn copy đường dẫn trên thanh địa chỉ máy tính gửi qua điện thoại, điện thoại sẽ không thể truy cập được file nằm trên ổ cứng máy tính của bạn.
+
+Cách khắc phục nhanh nhất (dùng được cho cả máy tính & điện thoại)
+Thay vì gửi file .html trực tiếp, bạn hãy đưa file đó thành 1 đường link web miễn phí — chỉ mất khoảng 15 giây:
+
+Trên máy tính, vào trang Tiiny.host (tiiny.host) hoặc Netlify Drop ([app.netlify.com/drop](https://app.netlify.com/drop)).
+
+Kéo thả đúng file Christmas_English_Challenge_Ms_Chung.html vào ô tải lên.
+
+Đặt tên link (nếu dùng Tiiny.host) rồi bấm Publish / Deploy.
+
+Trang sẽ tạo ra 1 đường link dạng https://... — bạn copy link đó gửi vào nhóm lớp là cả iPhone, Android lẫn máy tính bấm thẳng trên Zalo đều vào làm mượt ngay.
+
+Ngoài ra, nếu chỉ muốn mở tạm trên điện thoại mà không đưa lên mạng: trên Android hãy tải file về thư mục Download rồi mở bằng Chrome/Cốc Cốc; còn trên iPhone thì dùng cách tạo link web ở trên là ổn định nhất vì Safari thường chặn chạy JavaScript từ file local.
+
+nhưng netlify hiện private phải đăng nhập
+
+Trên Netlify Drop, nếu bạn chưa đăng nhập hoặc chưa mở công khai dự án thì trang có thể bị đặt ở chế độ Private / yêu cầu đăng nhập để bảo vệ bản nháp.
+
+Bạn có 2 cách xử lý cực nhanh:
+
+Cách 1: Chuyển dự án trên Netlify sang Public (công khai)
+Đăng nhập vào tài khoản Netlify của bạn và mở dự án vừa tạo.
+
+Vào mục Site configuration (hoặc Project settings) → General → Site access / Visitor access.
+
+Đổi từ Private / Password protected sang Public (hoặc tắt yêu cầu đăng nhập / mật khẩu) rồi lưu lại.
+(Lưu ý: Nếu bạn chỉ kéo thả ở chế độ chưa đăng nhập thì Netlify sẽ nhắc đăng nhập để giữ link vĩnh viễn và mở quyền truy cập công khai).
+
+Cách 2: Dùng Tiiny.host (nhanh và đỡ rắc rối hơn)
+Nếu không muốn chỉnh cài đặt trên Netlify, bạn làm theo cách này:
+
+Vào tiiny.host.
+
+Kéo thả đúng 1 file Christmas_English_Challenge_Ms_Chung.html vào ô tải lên.
+
+Gõ tên link ngắn tùy thích (ví dụ: ms-chung-christmas) → bấm Publish.
+
+Lấy đường link [https://ms-chung-christmas.tiiny.site](https://ms-chung-christmas.tiiny.site) gửi thẳng vào nhóm lớp — học sinh bấm vào trên Zalo, iPhone hay Android đều mở làm ngay, không phải đăng nhập.
+
+(Nếu bạn muốn dùng lâu dài và miễn phí hoàn toàn, không giới hạn lượt xem, GitHub Pages cũng là lựa chọn rất ổn để lưu nhiều đề thi sau này).
+
+mất phí ấy, k còn cách nào html chạy đc luôn trên đt à
+
+Có nhé — hoàn toàn có cách miễn phí 100% để học sinh bấm link trên điện thoại (Zalo, iPhone, Android) là chạy mượt ngay mà không cần trả tiền và không cần tải file.
+
+Cách 1: GitHub Pages (Miễn phí vĩnh viễn, không giới hạn lượt xem)
+Đây là cách ổn định nhất, bạn làm 1 lần sau này cứ thêm đề mới vào là xong:
+
+Tạo 1 tài khoản miễn phí tại github.com.
+
+Bấm dấu + (góc trên phải) → New repository → đặt tên (ví dụ: de-tieng-anh), chọn Public → bấm Create repository.
+
+Bấm uploading an existing file → kéo file Christmas_English_Challenge_Ms_Chung.html vào → đổi tên file thành index.html (hoặc giữ nguyên tên rồi thêm tên file vào cuối link) → bấm Commit changes.
+
+Vào mục Settings → Pages → ở mục Branch, chọn main rồi bấm Save.
+
+Đợi khoảng 30 giây, GitHub sẽ hiện đường link [https://ten-tai-khoan.github.io/de-tieng-anh/](https://ten-tai-khoan.github.io/de-tieng-anh/) — copy gửi Zalo là cả lớp vào làm mượt trên mọi điện thoại.
+
+Cách 2: Google Sites (Rất dễ, dùng luôn tài khoản Google)
+Vào sites.google.com → tạo 1 trang web mới (trống).
+
+Ở cột bên phải chọn Nhúng (Embed) → chuyển sang tab Nhúng mã (Embed code).
+
+Mở file .html trên máy tính bằng Notepad/VS Code, copy toàn bộ mã nguồn dán vào đó → bấm Tiếp theo → Chèn (Insert).
+
+Kéo khung hiển thị rộng ra cho dễ nhìn → bấm Công bố (Publish) → lấy link gửi vào nhóm lớp.
+(Lưu ý nhỏ: Google Sites đôi khi hơi bị cuộn trong khung trên điện thoại, nên GitHub Pages vẫn hiển thị đẹp nhất).
+
+Cách 3: Không đưa lên web (mở file trực tiếp trên điện thoại)
+Nếu chỉ gửi file .html qua Zalo cho học sinh tự mở không cần link web:
+
+Trên Android: Tải file về máy → vào Quản lý tệp / Download → bấm vào file → chọn mở bằng Chrome hoặc Cốc Cốc.
+
+Trên iPhone: Lưu file vào Tệp (Files) → mở bằng ứng dụng Documents by Readdle (miễn phí trên App Store) hoặc Chrome (vì Safari mặc định hay hạn chế chạy file JavaScript lưu sẵn trong máy).
+
+Bạn thấy GitHub Pages hay Google Sites tiện hơn? Nếu làm GitHub Pages, mình có thể hướng dẫn từng bước ngắn gọn nếu bạn bị vướng ở đâu nhé!
+
+GITHUB K ĐC
+
+Bạn đang bị vướng ở bước nào trên GitHub (không đăng nhập/tạo tài khoản được, upload file không hiện, hay mở link bị lỗi 404)?
+
+Bạn cứ chụp màn hình chỗ bị lỗi hoặc nói ngắn gọn dòng thông báo lỗi, mình chỉ cách xử lý ngay cho nhanh.
+
+Trong lúc đó, đây là 2 lỗi hay gặp nhất trên GitHub Pages và cách sửa trong 10 giây:
+
+Mở link báo lỗi 404: Kiểm tra lại tên file đã đổi thành index.html (chữ thường hết, không có dấu cách) chưa. Nếu giữ tên cũ là Christmas_English_Challenge_Ms_Chung.html thì phải gõ thêm tên file vào cuối đường link mới mở được.
+
+Vào Settings → Pages không thấy chọn main: Do bạn chưa bấm Commit changes sau khi tải file lên. Quay lại tab Code kiểm tra xem đã có file trong thư mục chưa nhé.
+
+Nếu vẫn ngại GitHub, bạn dùng Google Sites (nhanh và dễ nhất)
+Không cần tạo tài khoản mới, dùng luôn Gmail đang có:
+
+Vào sites.google.com → bấm dấu + tạo trang trống.
+
+Cột bên phải chọn Nhúng (Embed) → chọn tab Nhúng mã (Embed code).
+
+Mở file .html trên máy tính bằng Notepad/VS Code, copy toàn bộ code dán vào đó → bấm Tiếp theo → Chèn.
+
+Kéo khung cho rộng ra rồi bấm Công bố (Publish) → lấy link gửi Zalo cho học sinh là mở thẳng trên điện thoại được ngay.
+
+Bạn muốn mình xem lỗi GitHub hay chuyển sang làm trên Google Sites?
+
+NHƯNG GOOGLE SITE HAY BỊ BẤM LOẠN LÊN Ý
+
+Đúng là nhúng mã HTML vào Google Sites rất hay gặp tình trạng "bấm loạn" trên điện thoại: cuộn bị kẹt giữa 2 thanh cuộn (của Google Sites và của khung nhúng), bấm trượt nút, hoặc giao diện bị thu nhỏ/méo chữ.
+
+Bạn có 2 cách xử lý gọn nhất để học sinh bấm mượt trên cả iPhone lẫn Android mà không tốn phí:
+
+Cách 1: Dùng Cloudflare Pages (Khuyên dùng – dễ hơn GitHub, miễn phí)
+Thay vì phải tạo repo phức tạp như GitHub, Cloudflare Pages cho phép bạn kéo thả trực tiếp file .html (tương tự Netlify) nhưng miễn phí vĩnh viễn và không bắt người xem đăng nhập.
+
+1
+Đăng nhập Cloudflare
+1 phút
+Truy cập dash.cloudflare.com và đăng nhập bằng tài khoản Google (hoặc tạo tài khoản miễn phí).
+Verification: Bạn nhìn thấy bảng điều khiển chính của Cloudflare.
+
+2
+Mở mục tải file trực tiếp
+1 phút
+Ở menu bên trái, chọn Workers & Pages → bấm nút Create → chọn tab Pages → chọn Upload assets (hoặc Create using direct upload).
+Verification: Xuất hiện ô đặt tên dự án và khu vực kéo thả file.
+
+3
+Tải file và xuất link
+1 phút
+Đặt tên ngắn gọn (ví dụ: ms-chung-xmas), sau đó kéo thả file Christmas_English_Challenge_Ms_Chung.html vào (nên đổi tên thành index.html trước khi kéo để link ngắn gọn nhất) → bấm Deploy site.
+Verification: Hệ thống hiện đường link dạng [https://ms-chung-xmas.pages.dev](https://ms-chung-xmas.pages.dev) — mở thử bằng điện thoại thấy giao diện tràn màn hình, không bị thanh cuộn lồng nhau.
+
+Cách 2: Chỉnh lại nếu bạn vẫn muốn dùng tạm Google Sites
+Để giảm tối đa tình trạng bị bấm loạn hoặc kẹt cuộn trên Google Sites:
+
+Mở trang chỉnh sửa trên Google Sites → bấm vào khung mã vừa nhúng → kéo chiều cao khung dài xuống hết cỡ (tầm 1200–1500px) để nội dung bên trong không bị sinh thêm thanh cuộn thứ hai.
+
+Không chèn thêm chữ hay ảnh khác sát cạnh khung nhúng (tránh chạm nhầm khi học sinh vuốt màn hình điện thoại).
+
+Chuyển chế độ xem trước sang biểu tượng điện thoại (góc dưới bên phải trong Google Sites) → vuốt thử.
+Verification: Nút "🎁 BẮT ĐẦU LÀM BÀI" và 4 đáp án A, B, C, D bấm ăn ngay, không bị nhảy trang hoặc cuộn kép.
+
+TÔI MUỐN HƯỚNG DẪN DÙNG GITHUB TẠO LINK
+
+Mình hướng dẫn bạn từng bước thật chi tiết, ngắn gọn và dễ làm để đưa file Christmas_English_Challenge_Ms_Chung.html lên GitHub Pages tạo link miễn phí gửi thẳng qua Zalo cho học sinh nhé!
+
+Bước 1: Chuẩn bị file (Rất quan trọng)
+Trên máy tính, bạn tìm file Christmas_English_Challenge_Ms_Chung.html và đổi tên thành index.html (viết thường toàn bộ, không dấu cách).
+
+Mẹo: Việc đặt tên là index.html giúp đường link ngắn gọn, mở lên tự động chạy bài thi ngay mà không bị lỗi 404.
+
+Bước 2: Tạo kho chứa (Repository) trên GitHub
+Truy cập github.com và đăng nhập (hoặc bấm Sign up để tạo tài khoản miễn phí bằng Gmail).
+
+Ở góc trên bên phải, bấm biểu tượng dấu + → chọn New repository.
+
+Điền thông tin:
+
+Repository name: đặt tên ngắn không dấu, ví dụ: christmas-quiz (hoặc ms-chung-english).
+
+Chọn chế độ Public (bắt buộc để dùng GitHub Pages miễn phí).
+
+Kéo xuống dưới cùng, bấm nút xanh Create repository.
+
+Bước 3: Tải file index.html lên
+Ở trang vừa mở ra, bạn tìm và bấm vào dòng chữ màu xanh uploading an existing file.
+
+Kéo thả file index.html từ máy tính vào ô tải lên (hoặc bấm choose your files).
+
+Chờ thanh tải chạy xong (hiện tên file index.html), kéo xuống dưới cùng bấm nút xanh Commit changes.
+
+Bước 4: Bật GitHub Pages để lấy link
+Nhìn thanh menu trên cùng của kho chứa, bấm vào tab Settings (hình bánh răng).
+
+Nhìn menu cột bên trái, kéo xuống mục Code and automation → bấm Pages.
+
+Ở mục Build and deployment → dòng Branch:
+
+Đang là None → bấm đổi thành main.
+
+Ô bên cạnh giữ nguyên /(root).
+
+Bấm Save.
+
+Bước 5: Lấy link gửi Zalo cho học sinh
+Đợi khoảng 1 – 2 phút cho GitHub xử lý, sau đó bấm tải lại trang (F5 / Cmd+R).
+
+Phía trên cùng mục Pages sẽ hiện một khung có đường link dạng:
+[https://ten-tai-khoan-cua-ban.github.io/christmas-quiz/](https://ten-tai-khoan-cua-ban.github.io/christmas-quiz/)
+
+Bạn bấm Visit site để kiểm tra. Chạy mượt trên máy tính lẫn điện thoại rồi thì copy đường link đó gửi thẳng vào nhóm Zalo lớp!
+
+💡 Lưu ý nhỏ để không bị lỗi:
+
+Nếu mở link vẫn báo 404: kiểm tra lại tên file có đúng là index.html (chữ i viết thường, không bị thành index.html.html) chưa.
+
+Nếu sau này bạn có đề mới (ví dụ Đề vào 10), chỉ cần lặp lại từ Bước 2 tạo kho chứa mới tên khác (ví dụ de-vao-10) là có thêm link mới, hoàn toàn miễn phí.
+
+Bạn làm đến bước nào bị vướng cứ chụp màn hình gửi lên, mình chỉ tiếp ngay nhé!
+
+FILE HTML THÔI CHỨ K INDEX HTML ẤY
+
+Bạn không bắt buộc phải đổi tên thành index.html nhé. Vẫn để nguyên tên gốc là Christmas_English_Challenge_Ms_Chung.html và tải lên GitHub bình thường.
+
+Sự khác biệt duy nhất nằm ở cách lấy đường link ở bước cuối:
+
+Sau khi bật Settings → Pages → Branch: main → Save, GitHub sẽ cấp cho bạn một đường link gốc có dạng:
+[https://ten-tai-khoan.github.io/ten-kho-chua/](https://ten-tai-khoan.github.io/ten-kho-chua/)
+(Nếu bấm thẳng vào link gốc này mà chưa có file index.html thì thường sẽ hiện lỗi 404).
+
+Bạn chỉ cần viết thêm đúng tên file vào phía sau đường link đó, ví dụ:
+[https://ten-tai-khoan.github.io/ten-kho-chua/Christmas_English_Challenge_Ms_Chung.html](https://ten-tai-khoan.github.io/ten-kho-chua/Christmas_English_Challenge_Ms_Chung.html)
+
+Verification: Dán đường link đầy đủ này vào trình duyệt điện thoại hoặc máy tính — bài thi Christmas English Challenge sẽ mở lên ngay.
+
+Lưu ý nhỏ: Tên file phân biệt chữ hoa/chữ thường, nên bạn gõ đúng y hệt tên file đã tải lên (nếu tên file có dấu cách thì trình duyệt sẽ tự đổi thành %20).
+
+hướng dẫn lại
+
+Mình hướng dẫn lại từ đầu thật gọn, giữ nguyên tên file Christmas_English_Challenge_Ms_Chung.html (không cần đổi sang index.html) nhé:
+
+Đăng nhập GitHub: Vào github.com → đăng nhập (hoặc bấm Sign up tạo tài khoản miễn phí bằng Gmail).
+
+Tạo kho chứa (Repository):
+
+Bấm dấu + ở góc trên bên phải → chọn New repository.
+
+Repository name: đặt tên ngắn không dấu (ví dụ: de-giang-sinh).
+
+Chọn Public.
+
+Kéo xuống bấm Create repository.
+
+Tải file HTML lên:
+
+Bấm dòng chữ màu xanh uploading an existing file.
+
+Kéo thả đúng file Christmas_English_Challenge_Ms_Chung.html vào ô tải lên.
+
+Kéo xuống bấm nút xanh Commit changes.
+
+Bật chế độ tạo link (GitHub Pages):
+
+Bấm tab Settings (hình bánh răng ở thanh menu trên).
+
+Ở cột bên trái, bấm mục Pages.
+
+Tại dòng Branch: đổi từ None sang main (ô bên cạnh giữ nguyên /(root)) → bấm Save.
+
+Lấy đường link gửi học sinh:
+
+Đợi khoảng 1–2 phút rồi tải lại trang (F5). GitHub sẽ hiện link gốc có dạng:
+[https://ten-tai-khoan.github.io/de-giang-sinh/](https://ten-tai-khoan.github.io/de-giang-sinh/)
+
+Vì không đổi tên file thành index.html, bạn chỉ cần thêm đúng tên file vào cuối link là dùng được ngay trên cả máy tính lẫn điện thoại:
+[https://ten-tai-khoan.github.io/de-giang-sinh/Christmas_English_Challenge_Ms_Chung.html](https://ten-tai-khoan.github.io/de-giang-sinh/Christmas_English_Challenge_Ms_Chung.html)
+
+Bạn copy đường link đầy đủ đó gửi vào nhóm Zalo lớp là học sinh bấm thẳng vào làm bài được luôn! Nếu làm tới bước nào bị vướng, bạn nhắn số bước đó để mình chỉ tiếp nhé.
+
+k hiện đường link ấy
+
+Trên GitHub Pages, sau khi bấm Save ở mục Branch: main, đường link sẽ không hiện ra ngay lập tức mà thường cần 1–2 phút xử lý, hoặc do một số bước nhỏ bị sót. Bạn kiểm tra nhanh 3 chỗ sau nhé:
+
+Chờ và tải lại trang (F5 / Cmd+R):
+
+Chuyển sang tab Actions (trên thanh menu ngang cùng hàng với Code, Settings).
+
+Xem có dòng pages build and deployment màu xanh lá (✓) chưa.
+
+Nếu đang màu vàng (xoay tròn) thì đợi thêm khoảng 30 giây – 1 phút. Khi chuyển xanh lá, quay lại Settings → Pages và bấm F5 là sẽ thấy khung link [https://...github.io/](https://...github.io/)... hiện ở trên cùng.
+
+Kiểm tra đúng nhánh (Branch) đã chọn chưa:
+
+Ở Settings → Pages, dòng Branch phải đang hiện là main (hoặc master nếu kho chứa cũ), ô bên cạnh là /(root).
+
+Nếu vẫn đang là None, bạn chọn lại main rồi nhớ bấm nút Save bên cạnh.
+
+Kiểm tra kho chứa đã ở chế độ Public chưa:
+
+Nhìn lên góc trên bên trái cạnh tên kho chứa xem có chữ Public không.
+
+Nếu đang là Private, tài khoản GitHub miễn phí sẽ không tạo được link Pages. Bạn vào Settings → General, kéo xuống dưới cùng phần Danger Zone → bấm Change visibility → đổi sang Public.
+
+(Lưu ý: Nếu tab Actions đã hiện dấu tích xanh lá mà bạn vẫn chưa thấy link ở Settings → Pages, bạn vẫn có thể tự ghép link dùng ngay theo mẫu: [https://ten-tai-khoan-github-cua-ban.github.io/ten-kho-chua/Christmas_English_Challenge_Ms_Chung.html](https://ten-tai-khoan-github-cua-ban.github.io/ten-kho-chua/Christmas_English_Challenge_Ms_Chung.html) nhé!)
+
+Nếu vẫn chưa thấy, bạn mô tả ngắn gọn hoặc chụp màn hình tab Settings → Pages gửi lên để mình xem đúng chỗ vướng nhé.
+
+dang quêu
+
+Chắc ý bạn là đang quay (đang xoay vòng/loading) ở tab Actions trên GitHub phải không?
+
+Nếu đúng là đang quay vòng (màu vàng):
+
+Bạn cứ chờ khoảng 1 – 2 phút cho GitHub xử lý xong.
+
+Khi nào thấy chuyển sang dấu tích xanh lá (✓), bạn quay lại Settings → Pages và bấm tải lại trang (F5 / Cmd+R) là đường link sẽ hiện ra.
+
+Nếu quá 3 phút vẫn quay hoặc chuyển thành dấu X đỏ, bạn chụp màn hình gửi lên mình xem giúp nhé!
+
+(Mẹo nhỏ: Nếu muốn chắc chắn không bị nhầm hoặc gõ sai, bạn nhớ gửi kèm tên tài khoản GitHub và tên kho chứa là mình ghép sẵn đường link chuẩn cho bạn bấm thử luôn).
+
+404 not found
+
+Lỗi 404 Not Found trên GitHub Pages gần như chắc chắn là do một trong 2 nguyên nhân sau:
+
+1. Chưa thêm tên file vào cuối đường link
+Nếu bạn để nguyên tên file gốc (Christmas_English_Challenge_Ms_Chung.html) mà bấm thẳng vào link gốc:
+[https://ten-tai-khoan.github.io/ten-kho-chua/](https://ten-tai-khoan.github.io/ten-kho-chua/) → GitHub sẽ báo 404 vì nó mặc định đi tìm file tên là index.html.
+
+Cách sửa ngay: Gõ thêm đúng tên file vào phía sau link gốc:
+[https://ten-tai-khoan.github.io/ten-kho-chua/Christmas_English_Challenge_Ms_Chung.html](https://ten-tai-khoan.github.io/ten-kho-chua/Christmas_English_Challenge_Ms_Chung.html)
+
+Lưu ý: GitHub phân biệt chữ hoa và chữ thường, nên Christmas... khác với christmas....
+
+2. Sai tên file hoặc file chưa nằm đúng thư mục gốc
+Quay lại tab Code của kho chứa trên GitHub, kiểm tra xem file đã nằm ngay bên ngoài (không bị lồng trong thư mục con) và tên có bị thừa đuôi .html (như .html.html) hay dấu cách không.
+
+Cách sửa dứt điểm nhất: Bấm vào tên file → bấm biểu tượng cây bút (Edit) → đổi tên file thành index.html → kéo xuống bấm Commit changes. Đợi khoảng 1 phút là link gốc [https://ten-tai-khoan.github.io/ten-kho-chua/](https://ten-tai-khoan.github.io/ten-kho-chua/) sẽ mở thẳng bài thi luôn, không bao giờ lo gõ sai tên file nữa.
+
+Bạn copy đường link bạn đang bị lỗi 404 dán vào đây, mình kiểm tra chính xác chỗ sai cho bạn trong 1 giây nhé!
+
+https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/
+
+Đường link gốc bạn vừa gửi là:
+[https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/)
+
+Nếu bấm vào link này đang báo 404 Not Found, thì thường là do bạn chưa thêm tên file HTML vào cuối đường link (trừ khi bạn đã đổi tên file thành index.html).
+
+Bạn thử bấm vào đường link đầy đủ này xem đã vào được chưa nhé:
+[https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/Christmas_English_Challenge_Ms_Chung.html](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/Christmas_English_Challenge_Ms_Chung.html)
+
+Nếu bấm link trên vẫn báo 404, bạn kiểm tra nhanh 2 điểm:
+Vào lại tab Code của kho chứa E7---13--DE-CUOI-KI-I---MS-CHUNG trên GitHub.
+
+Nhìn xem chính xác tên file bạn đã tải lên là gì (có chữ hoa/thường hay dấu cách nào không). Nếu muốn khỏi phải gõ thêm tên file dài, bạn bấm vào tên file đó → bấm biểu tượng cây bút (Edit) → đổi tên thành index.html → bấm Commit changes. Đợi khoảng 1 phút là link gốc bạn vừa gửi sẽ tự động mở thẳng bài thi!
+
+gửi lại tôi link nào
+
+Link đầy đủ để mở trực tiếp bài thi của bạn là:
+
+[https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/Christmas_English_Challenge_Ms_Chung.html](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/Christmas_English_Challenge_Ms_Chung.html)
+
+Nếu bấm vào vẫn bị 404, bạn vào lại tab Code trên GitHub, kiểm tra xem file đã tải lên có đúng từng chữ hoa/thường như Christmas_English_Challenge_Ms_Chung.html không nhé. (Nếu tên file khác hoặc bạn đã đổi thành index.html thì dùng lại link gốc: [https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/)).
+
+ile tải đây
+
+A ha! Nhìn tên file bạn tải lên là ra ngay lý do bị lỗi 404 Not Found: tên file thực tế của bạn là E7 - 13- ON TAP CUOI KI - MS.CHUNG.html (có dấu cách và dấu gạch nối khác với tên cũ).
+
+Bạn bấm thẳng vào đường link đầy đủ đã được mã hóa dấu cách (%20) dưới đây nhé:
+
+[https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/E7%20-%2013-%20ON%20TAP%20CUOI%20KI%20-%20MS.CHUNG.html](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/E7%20-%2013-%20ON%20TAP%20CUOI%20KI%20-%20MS.CHUNG.html)
+
+(Nếu muốn link ngắn gọn, dễ nhìn hơn để gửi Zalo cho học sinh, bạn chỉ cần vào tab Code trên GitHub → bấm vào file đó → bấm biểu tượng cây bút Edit → đổi tên thành index.html → Commit changes. Đợi khoảng 1 phút là link gốc [https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/) sẽ tự động mở thẳng bài thi luôn!)
+
+vẫn k đc
+
+Nếu bấm link đầy đủ vừa rồi mà vẫn báo 404 Not Found, thì thường là do một trong 3 nguyên nhân sau trên GitHub:
+
+GitHub Pages chưa chạy xong hoặc đang bị lỗi Build (dấu X đỏ / vòng tròn vàng):
+
+Bạn vào tab Actions trên GitHub (cùng hàng với Code, Settings).
+
+Xem dòng pages build and deployment có dấu tích xanh lá (✓) chưa. Nếu chưa xanh thì link chưa hoạt động.
+
+Tên file thực tế trên GitHub khác với tên bạn gửi ở đây:
+
+Đôi khi lúc tải lên, GitHub giữ tên khác hoặc file bị thừa một dấu cách, khác chữ hoa/chữ thường, hoặc bị lồng trong một thư mục con.
+
+Cách xử lý dứt điểm nhất (làm 1 lần là hết lỗi 404 luôn):
+Bạn đổi tên file trực tiếp ngay trên GitHub thành index.html:
+
+Vào tab Code của kho chứa E7---13--DE-CUOI-KI-I---MS-CHUNG.
+
+Bấm trực tiếp vào tên file .html của bạn.
+
+Ở góc trên bên phải khung xem code, bấm biểu tượng cây bút (Edit this file).
+
+Nhìn lên ô tên file ở trên cùng, xóa hết tên cũ đi và gõ đúng 10 ký tự chữ thường: index.html.
+
+Bấm nút xanh Commit changes... (xác nhận thêm 1 lần nữa).
+
+Đợi khoảng 1 phút rồi mở lại đường link gốc:
+[https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/)
+
+Bạn thử làm bước đổi tên sang index.html này xem nhé. Nếu vẫn báo lỗi, bạn chụp ảnh màn hình tab Code và Settings → Pages gửi lên để mình nhìn trực tiếp đúng chỗ vướng cho nhanh!
+
+vậy có cách nào code luôn trên github k
+
+Có nhé! Bạn tạo file và dán code trực tiếp ngay trên GitHub được luôn, không cần tải lên từ máy tính. Cách này vừa nhanh, vừa chắc chắn đặt đúng tên index.html nên không bị lỗi 404 do sai tên file hay thừa dấu cách.
+
+Cách tạo và dán code trực tiếp trên GitHub:
+Vào kho chứa (Repository) của bạn:
+Mở repo E7---13--DE-CUOI-KI-I---MS-CHUNG trên GitHub.
+
+Tạo file mới:
+
+Ở tab Code, bấm nút Add file (góc trên bên phải danh sách file) → chọn Create new file.
+
+Ở ô Name your file..., gõ đúng: index.html (chữ thường hết, không dấu cách).
+
+Dán toàn bộ code HTML vào:
+
+Trên máy tính, mở file E7 - 13- ON TAP CUOI KI - MS.CHUNG.html (hoặc Christmas_English_Challenge_Ms_Chung.html) bằng Notepad / TextEdit → nhấn Ctrl + A (chọn tất cả) → Ctrl + C (copy).
+
+Quay lại GitHub, bấm vào khung soạn thảo lớn ở dưới → nhấn Ctrl + V (dán toàn bộ code vào).
+
+Lưu lại (Commit):
+
+Bấm nút xanh Commit changes... (góc trên bên phải) → bấm xác nhận Commit changes một lần nữa trong hộp thoại hiện ra.
+
+Chờ 1–2 phút và mở link:
+
+Chờ tab Actions hiện dấu tích xanh lá (✓).
+
+Sau đó mở thẳng link gốc:
+[https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/)
+
+💡 Mẹo nhỏ để dùng lâu dài: Sau này mỗi lần muốn sửa câu hỏi hoặc làm đề mới, bạn chỉ cần bấm vào file index.html → bấm biểu tượng cây bút (Edit this file) → dán code mới đè lên → bấm Commit changes là link tự cập nhật, không phải tạo kho mới nữa!
+
+nó ra link luôn k hiện code
+
+Thế là thành công rồi đó bạn! Khi GitHub Pages đã hoạt động, đường link sẽ chạy thẳng giao diện bài thi (tuyết rơi, đồng hồ, câu hỏi) chứ không hiện code nữa — vì trình duyệt đã biến đoạn code HTML thành trang web hoàn chỉnh để học sinh vào làm bài.
+
+Giờ bạn chỉ cần:
+
+Mở thử đường link đó trên điện thoại (bấm trực tiếp từ Zalo) để kiểm tra xem giao diện, nút "🎁 BẮT ĐẦU LÀM BÀI" và bộ đếm thời gian 60:00 có chạy mượt chưa.
+
+Nếu đã ổn, bạn copy đúng đường link [https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/) gửi vào nhóm lớp cho học sinh làm bài ngay là được.
+
+Cần chỉnh sửa thêm câu hỏi hay giao diện gì sau này, bạn cứ nhắn mình nhé!
+
+ý là t chưa lấy đc code của nó
+
+Để lấy được toàn bộ mã code HTML từ file đã tải về máy tính (thay vì bấm đúp chuột bị mở ra trang web giao diện), bạn làm theo cách nhanh nhất dưới đây tùy theo máy tính bạn đang dùng:
+
+Cách 1: Dùng ngay trên trình duyệt (Nhanh nhất – áp dụng cho cả Windows & Mac)
+Mở file E7 - 13- ON TAP CUOI KI - MS.CHUNG.html bằng Cốc Cốc / Chrome như bình thường.
+
+Nhấn tổ hợp phím Ctrl + U (trên Windows) hoặc Cmd + Option + U (trên Mac).
+(Hoặc chuột phải vào khoảng trống bất kỳ trên trang web → chọn Xem nguồn trang / View page source).
+Verification: Một tab mới sẽ mở ra hiển thị toàn bộ chữ code bắt đầu bằng <!DOCTYPE html>.
+
+Nhấn Ctrl + A (hoặc Cmd + A) để bôi đen toàn bộ → nhấn Ctrl + C (hoặc Cmd + C) để copy.
+
+Quay lại GitHub, bấm vào khung soạn thảo file index.html → nhấn Ctrl + V (hoặc Cmd + V) để dán vào → bấm Commit changes.
+
+Cách 2: Mở file bằng Notepad (trên Windows)
+Tìm file E7 - 13- ON TAP CUOI KI - MS.CHUNG.html trong thư mục tải về.
+
+Chuột phải vào file → chọn Open with → chọn Notepad.
+Verification: Cửa sổ Notepad hiện ra chứa toàn bộ mã code thay vì giao diện bài thi.
+
+Nhấn Ctrl + A → Ctrl + C để copy toàn bộ rồi dán lên GitHub.
+
+(Lưu ý: Bạn không cần phải chọn copy bằng tay từ đầu đến cuối, cứ nhấn Ctrl + A là máy tự chọn sạch từ dòng đầu tới dòng cuối).
+
+k cấn commit changes đc
+
+Nút Commit changes trên GitHub thường bị mờ đi (không bấm được) do 3 lý do sau — bạn kiểm tra nhanh nhé:
+
+Chưa gõ tên file (hoặc bị trùng tên):
+Nhìn lên ô Name your file... xem đã gõ đúng index.html chưa. Nếu trong kho chứa đã có sẵn một file tên index.html rồi thì GitHub sẽ khóa nút lưu.
+
+Chưa có nội dung thay đổi:
+
+Nếu tạo file mới: phải dán mã code vào khung soạn thảo bên dưới (không để trống).
+
+Nếu sửa file cũ: phải có ít nhất 1 thay đổi so với bản trước đó nút mới sáng lên.
+
+Chưa kéo xuống đúng nút xác nhận:
+Trên giao diện mới của GitHub, bấm nút xanh Commit changes... ở góc trên bên phải xong, sẽ có một hộp thoại nhỏ bật lên — bạn phải bấm tiếp nút xanh Commit changes bên trong hộp thoại đó thì mới lưu thật sự.
+
+Nếu kiểm tra cả 3 chỗ mà vẫn bị khóa, bạn nhìn xem cạnh ô tên file hoặc trên nút đó có dòng chữ báo lỗi màu đỏ nào không rồi gửi lại mình xem giúp nhé!
+
+oke rồi
+
+Tuyệt vời! Vậy là link bài thi [https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/](https://nguyenthichung7693-sudo.github.io/E7---13--DE-CUOI-KI-I---MS-CHUNG/) đã hoạt động ổn định rồi. Giờ cô có thể gửi thẳng link đó vào nhóm Zalo cho học sinh làm bài trên cả điện thoại lẫn máy tính.
+
+Khi nào cần làm thêm đề mới, đổi giao diện hoặc chỉnh sửa câu hỏi, cô cứ nhắn nhé!
+
+tôi muốn đổi tên cái respiratory thì làm thế nào
+
+Chắc ý bạn là đổi tên repository (kho chứa) trên GitHub (ví dụ từ E7---13--DE-CUOI-KI-I---MS-CHUNG sang tên mới gọn hơn). Bạn làm theo 4 bước sau:
+
+Mở kho chứa (repository) bạn muốn đổi tên trên GitHub.
+
+Bấm vào tab Settings (hình bánh răng ở thanh menu trên cùng).
+
+Ngay ở mục đầu tiên General → Repository name, xóa tên cũ và gõ tên mới (nên viết ngắn gọn, không dấu, dùng dấu gạch nối -, ví dụ: de-tieng-anh-7).
+
+Bấm nút Rename ở bên cạnh để lưu lại.
+
+Lưu ý nhỏ sau khi đổi tên:
+
+Đường link GitHub Pages gửi cho học sinh sẽ đổi theo tên repository mới, có dạng:
+[https://nguyenthichung7693-sudo.github.io/ten-moi-cua-ban/](https://nguyenthichung7693-sudo.github.io/ten-moi-cua-ban/)
+
+Vì vậy, bạn nhớ copy lại link mới (và kiểm tra lại trong Settings → Pages nếu cần) trước khi gửi cho học sinh nhé!
+
+OKE, GIỜ CHỈ TẠO HTML CHO TÔI ĐỂ TÔI COPY SANG GITHUB
+
+Bạn chỉ cần bấm nút Copy code ở góc trên bên phải khung mã dưới đây, sau đó dán thẳng vào file index.html trên GitHub rồi bấm Commit changes là xong nhé!
+
+HTML
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎄 CHRISTMAS ENGLISH CHALLENGE – MS. CHUNG</title>
+  <style>
+    :root {
+      --bg-xmas: linear-gradient(135deg, #0f2027 0%, #165b33 45%, #8f1d2c 100%);
+      --card-bg: rgba(255, 255, 255, 0.97);
+      --primary: #165b33;
+      --primary-dark: #0e3d22;
+      --red: #c41e3a;
+      --red-dark: #8b1327;
+      --gold: #d97706;
+      --gold-light: #fef3c7;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --text: #1e293b;
+      --muted: #64748b;
+      --shadow-3d: 0 12px 28px rgba(0, 0, 0, 0.25), 0 4px 0 rgba(0, 0, 0, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: var(--bg-xmas);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding-bottom: 40px;
+    }
+
+    #snowCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    #fireworksCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    .app-container {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .top-header {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 22px;
+      padding: 14px 20px;
+      box-shadow: var(--shadow-3d);
+      border: 3px solid #fde68a;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #c41e3a, #165b33);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.9rem;
+      box-shadow: 0 4px 0 #0e3d22;
+    }
+    .brand-title {
+      font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+      font-weight: 900;
+      background: linear-gradient(90deg, #b91c1c, #165b33, #d97706);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .teacher-badge {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #d97706;
+      color: #78350f;
+      padding: 8px 14px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      box-shadow: 0 3px 0 #b45309;
+    }
+
+    .btn-3d {
+      border: none;
+      border-radius: 14px;
+      padding: 11px 20px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+    }
+    .btn-3d:hover:not(:disabled) { filter: brightness(1.06); }
+    .btn-3d:active:not(:disabled) { transform: translateY(3px); }
+    .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-xmas-red {
+      background: linear-gradient(180deg, #e11d48, #be123c);
+      box-shadow: 0 5px 0 #881337, 0 8px 16px rgba(190, 18, 60, 0.35);
+    }
+    .btn-xmas-red:active:not(:disabled) { box-shadow: 0 1px 0 #881337; }
+
+    .btn-xmas-green {
+      background: linear-gradient(180deg, #16a34a, #165b33);
+      box-shadow: 0 5px 0 #0e3d22, 0 8px 16px rgba(22, 91, 51, 0.35);
+    }
+    .btn-xmas-green:active:not(:disabled) { box-shadow: 0 1px 0 #0e3d22; }
+
+    .btn-gold {
+      background: linear-gradient(180deg, #fbbf24, #d97706);
+      color: #451a03;
+      box-shadow: 0 5px 0 #92400e, 0 8px 16px rgba(217, 119, 6, 0.3);
+    }
+    .btn-gold:active:not(:disabled) { box-shadow: 0 1px 0 #92400e; }
+
+    .btn-neutral {
+      background: linear-gradient(180deg, #f8fafc, #e2e8f0);
+      color: #1e293b;
+      box-shadow: 0 4px 0 #94a3b8;
+    }
+    .btn-neutral:active:not(:disabled) { box-shadow: 0 1px 0 #94a3b8; }
+
+    .btn-sm {
+      padding: 7px 13px;
+      font-size: 0.88rem;
+      border-radius: 11px;
+    }
+
+    .screen {
+      display: none;
+      animation: popIn 0.3s ease;
+    }
+    .screen.active { display: block; }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 26px;
+      padding: 24px;
+      box-shadow: var(--shadow-3d);
+      border: 4px solid #fff;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 22px;
+      align-items: center;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    }
+
+    .hero-title {
+      font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+      font-weight: 900;
+      color: #991b1b;
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+    .hero-desc {
+      font-size: 1.04rem;
+      color: #334155;
+      font-weight: 600;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    .input-row {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 600px) {
+      .input-row { grid-template-columns: 1fr; }
+    }
+    .field-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #165b33;
+      margin-bottom: 5px;
+      text-align: left;
+    }
+    .field-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 13px;
+      border: 2.5px solid #cbd5e1;
+      font-size: 1rem;
+      font-weight: 700;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .field-input:focus {
+      border-color: #165b33;
+      background: #f0fdf4;
+    }
+
+    .rule-note {
+      background: #fef2f2;
+      border: 2px dashed #dc2626;
+      color: #991b1b;
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .inline-error {
+      display: none;
+      background: #fee2e2;
+      color: #991b1b;
+      border: 2px solid #dc2626;
+      padding: 8px 12px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      text-align: left;
+    }
+    .inline-error.show { display: block; }
+
+    .mascot-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #fef2f2, #ecfdf5);
+      border-radius: 22px;
+      padding: 18px;
+      border: 3px dashed #dc2626;
+    }
+    .xmas-emoji {
+      font-size: 5rem;
+      line-height: 1.1;
+      animation: bounceSlow 2.6s infinite ease-in-out;
+    }
+    @keyframes bounceSlow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    .speech-bubble {
+      background: #fff;
+      border: 3px solid #165b33;
+      border-radius: 16px;
+      padding: 10px 14px;
+      font-weight: 800;
+      color: #165b33;
+      margin-top: 10px;
+      text-align: center;
+      font-size: 0.95rem;
+      box-shadow: 0 3px 0 #bbf7d0;
+    }
+
+    .journey-map {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+    @media (max-width: 820px) {
+      .journey-map { grid-template-columns: 1fr; }
+    }
+    .stage-card {
+      position: relative;
+      border-radius: 20px;
+      padding: 18px;
+      color: #fff;
+      border: 3px solid rgba(255,255,255,0.85);
+      overflow: hidden;
+    }
+    .stage-1 {
+      background: linear-gradient(135deg, #dc2626, #991b1b);
+      box-shadow: 0 7px 0 #7f1d1d;
+    }
+    .stage-2 {
+      background: linear-gradient(135deg, #16a34a, #165b33);
+      box-shadow: 0 7px 0 #0e3d22;
+    }
+    .stage-3 {
+      background: linear-gradient(135deg, #d97706, #b45309);
+      box-shadow: 0 7px 0 #78350f;
+    }
+    .stage-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.22);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.8rem;
+      margin-bottom: 8px;
+    }
+    .stage-title {
+      font-size: 1.2rem;
+      font-weight: 900;
+      margin-bottom: 5px;
+    }
+    .stage-info {
+      font-size: 0.9rem;
+      opacity: 0.95;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .hud-bar {
+      background: rgba(255, 255, 255, 0.97);
+      border-radius: 20px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow-3d);
+      border: 3px solid #fde68a;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .hud-stats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 0.93rem;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+    }
+    .stat-timer {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #78350f;
+      min-width: 112px;
+      justify-content: center;
+    }
+    .stat-timer.danger {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #991b1b;
+    }
+    .stat-done {
+      background: #dcfce7;
+      border-color: #16a34a;
+      color: #14532d;
+    }
+    .stat-cheat {
+      background: #ecfdf5;
+      border-color: #10b981;
+      color: #065f46;
+    }
+    .stat-cheat.warn {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #92400e;
+    }
+    .stat-cheat.danger {
+      background: #fee2e2;
+      border-color: #dc2626;
+      color: #991b1b;
+    }
+
+    .stage-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 680px) {
+      .stage-tabs { grid-template-columns: 1fr; }
+    }
+    .stage-tab {
+      border: 2.5px solid #e2e8f0;
+      background: rgba(255,255,255,0.92);
+      color: #334155;
+      border-radius: 14px;
+      padding: 9px 12px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+    .stage-tab.active {
+      background: linear-gradient(90deg, #b91c1c, #165b33);
+      color: #fff;
+      border-color: #fde68a;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+    }
+
+    .progress-wrap {
+      background: rgba(255,255,255,0.45);
+      border-radius: 999px;
+      height: 14px;
+      overflow: hidden;
+      border: 2px solid #fff;
+      margin-bottom: 14px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #dc2626, #f59e0b, #16a34a);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .passage-box {
+      background: #fffbeb;
+      border: 2.5px solid #f59e0b;
+      border-left: 7px solid #b91c1c;
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: #1e293b;
+    }
+    .passage-title {
+      font-weight: 900;
+      color: #991b1b;
+      margin-bottom: 6px;
+Bạn đã dừng câu trả lời này
+TẠO ĐƯỜNG LINK HTML CHO TÔI ĐỂ HỌC SINH ÔN TẬP CÁC TỪ VỰNG SAU
+
+YÊU CẦU 50 CÂU
+CÓ KIỂM TRA NGHĨA VÀ MEANING
+CÓ KIỂM TRA ÁP DỤNG VÀO CÂU TRẮC NGHIỆM 4 LỰA CHỌN
+CÓ TRACK GIAN LẬN
+175. Relic
+
+176. Takeaway
+
+177. Deep-rooted
+
+178. Basic
+
+179. Associated with
+
+180. Appear
+
+181. Communal house
+
+182. Anniversary
+
+183. Barefoot
+
+184. Fish and chips
+
+185. Gratitude
+
+186. Head – người lãnh đạo
+
+187. Cuisine
+
+188. Discover
+
+189. Emperor
+
+190. Horseback
+
+191. Learn by rote
+
+192. Lack of
+
+193. Lack
+
+194. Memory
+
+195. Touched (a) touching
+
+196. Pleasant
+
+197. Put up
+
+198. Tour
+
+199. Go on Ving
+
+200. Give a performance
+
+201. Learn by heart
+
+202. By chance
+
+203. Helpless
+
+204. Helpful
+
+205. Bully
+
+206. By mistake
+
+207. By chance
+
+208. On purpose
+
+209. Grow up
+
+210. Suburb = outskirt
+
+211. Board game
+
+212. Try to V
+
+213. Try Ving
+
+214. Exhausted = tired out
+
+215. Tobe rich in
+
+216. Scenery
+
+217. Revise = go over
+
+218. Whole = entire
+
+219. Soldier
+
+220. Species
+
+221. Guess
+
+222. Associated with
+
+223. Positive
+
+224. Negative
+
+225. Simple
+
+226. Basic
+
+227. Material
+
+228. Device
+
+229. Freedom
+
+230. Opportunity = chance
+
+231. Condition
+
+232. Interest
+
+233. Public
+
+234. Value
+thời gian làm bài 45 phút/
+
+File HTML ôn tập 50 câu từ vựng (175–234) của bạn đã sẵn sàng:
+
+Biểu tượng HTML
+On_tap_tu_vung_175_234_Ms_Chung
+ HTML 
+Các tính năng đã tích hợp sẵn:
+50 câu hỏi chia 2 phần rõ ràng:
+
+Phần 1 (Câu 1–25): Kiểm tra nghĩa tiếng Việt và từ đồng nghĩa (meaning).
+
+Phần 2 (Câu 26–50): Trắc nghiệm 4 lựa chọn áp dụng trực tiếp từ vựng vào câu.
+
+Thời gian làm bài: Đếm ngược 45 phút tự động thu bài khi hết giờ.
+
+Chống gian lận (Anti-cheat): Phát hiện thoát màn hình / chuyển tab tối đa 3 lần (lần thứ 3 hệ thống tự động thu bài và ghi nhận trên phiếu điểm).
+
+Phiếu báo điểm & thương hiệu: Thiết kế tối giản chuẩn để học sinh chụp ảnh gửi Zalo Cô Nguyễn Thị Chung (0967087749) kèm phần giải thích chi tiết từng câu sau khi nộp bài.
+
+Cách đưa lên GitHub lấy link ngay:
+Tải file On_tap_tu_vung_175_234_Ms_Chung.html về máy, sau đó mở bằng Notepad (hoặc chuột phải → mở bằng Chrome rồi nhấn Ctrl + U).
+
+Nhấn Ctrl + A → Ctrl + C để copy toàn bộ mã.
+
+Vào kho chứa (repository) trên GitHub → tạo file mới tên là index.html → dán mã vào → bấm Commit changes.
+
+Chờ 1–2 phút rồi mở link GitHub Pages gửi cho học sinh là chạy ngay!
+
+
+
+
+
+
+
+Gemini là một AI và có thể mắc sai sót.
+
+Đang phân tích
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎄 ÔN TẬP TỪ VỰNG (50 CÂU) – MS. CHUNG</title>
+  <style>
+    :root {
+      --bg-xmas: linear-gradient(135deg, #0f2027 0%, #165b33 45%, #8f1d2c 100%);
+      --card-bg: rgba(255, 255, 255, 0.97);
+      --primary: #165b33;
+      --red: #c41e3a;
+      --gold: #d97706;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --text: #1e293b;
+      --muted: #64748b;
+      --shadow-3d: 0 12px 28px rgba(0, 0, 0, 0.25), 0 4px 0 rgba(0, 0, 0, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: var(--bg-xmas);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+      padding-bottom: 40px;
+    }
+
+    #snowCanvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+    #fireworksCanvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 999; }
+
+    .app-container { position: relative; z-index: 2; max-width: 1100px; margin: 0 auto; padding: 14px; }
+
+    .top-header {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 20px;
+      padding: 12px 18px;
+      box-shadow: var(--shadow-3d);
+      border: 3px solid #fde68a;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 48px; height: 48px; flex-shrink: 0; border-radius: 13px;
+      background: linear-gradient(135deg, #c41e3a, #165b33);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.7rem; box-shadow: 0 3px 0 #0e3d22;
+    }
+    .brand-title {
+      font-size: clamp(1.05rem, 2.2vw, 1.45rem);
+      font-weight: 900;
+      background: linear-gradient(90deg, #b91c1c, #165b33, #d97706);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+    }
+    .brand-sub { font-size: 0.85rem; font-weight: 700; color: #475569; }
+    .teacher-badge {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #d97706; color: #78350f;
+      padding: 6px 12px; border-radius: 12px;
+      font-size: 0.85rem; font-weight: 800;
+    }
+
+    .btn-3d {
+      border: none; border-radius: 14px; padding: 11px 20px;
+      font-size: 0.96rem; font-weight: 800; cursor: pointer; color: #fff;
+      transition: transform 0.1s ease, filter 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-family: inherit;
+    }
+    .btn-3d:active:not(:disabled) { transform: translateY(3px); }
+    .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-xmas-red { background: linear-gradient(180deg, #e11d48, #be123c); box-shadow: 0 4px 0 #881337; }
+    .btn-xmas-green { background: linear-gradient(180deg, #16a34a, #165b33); box-shadow: 0 4px 0 #0e3d22; }
+    .btn-gold { background: linear-gradient(180deg, #fbbf24, #d97706); color: #451a03; box-shadow: 0 4px 0 #92400e; }
+    .btn-neutral { background: linear-gradient(180deg, #f8fafc, #e2e8f0); color: #1e293b; box-shadow: 0 4px 0 #94a3b8; }
+    .btn-sm { padding: 7px 12px; font-size: 0.85rem; border-radius: 11px; }
+
+    .screen { display: none; animation: popIn 0.25s ease; }
+    .screen.active { display: block; }
+    @keyframes popIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--card-bg); border-radius: 24px; padding: 22px;
+      box-shadow: var(--shadow-3d); border: 4px solid #fff;
+    }
+
+    .hero-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 20px; align-items: center; margin-bottom: 18px; }
+    @media (max-width: 800px) { .hero-grid { grid-template-columns: 1fr; text-align: center; } }
+    .hero-title { font-size: clamp(1.6rem, 3.2vw, 2.35rem); font-weight: 900; color: #991b1b; line-height: 1.2; margin-bottom: 10px; }
+    .hero-desc { font-size: 1rem; color: #334155; font-weight: 600; line-height: 1.5; margin-bottom: 14px; }
+
+    .input-row { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 10px; margin-bottom: 12px; }
+    @media (max-width: 600px) { .input-row { grid-template-columns: 1fr; } }
+    .field-group label { display: block; font-size: 0.85rem; font-weight: 800; color: #165b33; margin-bottom: 4px; text-align: left; }
+    .field-input {
+      width: 100%; padding: 11px 13px; border-radius: 12px; border: 2.5px solid #cbd5e1;
+      font-size: 1rem; font-weight: 700; outline: none;
+    }
+    .field-input:focus { border-color: #165b33; background: #f0fdf4; }
+
+    .rule-note {
+      background: #fef2f2; border: 2px dashed #dc2626; color: #991b1b;
+      padding: 10px 13px; border-radius: 12px; font-size: 0.88rem; font-weight: 700;
+      margin-bottom: 14px; text-align: left; line-height: 1.45;
+    }
+    .inline-error {
+      display: none; background: #fee2e2; color: #991b1b; border: 2px solid #dc2626;
+      padding: 8px 12px; border-radius: 11px; font-weight: 800; font-size: 0.88rem; margin-bottom: 10px; text-align: left;
+    }
+    .inline-error.show { display: block; }
+
+    .mascot-box {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #fef2f2, #ecfdf5); border-radius: 20px; padding: 16px; border: 3px dashed #dc2626;
+    }
+    .xmas-emoji { font-size: 4.5rem; line-height: 1.1; }
+    .speech-bubble {
+      background: #fff; border: 2.5px solid #165b33; border-radius: 14px; padding: 9px 12px;
+      font-weight: 800; color: #165b33; margin-top: 8px; text-align: center; font-size: 0.9rem;
+    }
+
+    .journey-map { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 12px; }
+    @media (max-width: 700px) { .journey-map { grid-template-columns: 1fr; } }
+    .stage-card { border-radius: 18px; padding: 16px; color: #fff; border: 3px solid rgba(255,255,255,0.85); }
+    .stage-1 { background: linear-gradient(135deg, #dc2626, #991b1b); box-shadow: 0 5px 0 #7f1d1d; }
+    .stage-2 { background: linear-gradient(135deg, #16a34a, #165b33); box-shadow: 0 5px 0 #0e3d22; }
+    .stage-badge { display: inline-block; background: rgba(255,255,255,0.22); padding: 3px 9px; border-radius: 999px; font-weight: 800; font-size: 0.78rem; margin-bottom: 6px; }
+    .stage-title { font-size: 1.12rem; font-weight: 900; margin-bottom: 4px; }
+    .stage-info { font-size: 0.88rem; font-weight: 600; line-height: 1.4; }
+
+    /* HUD */
+    .hud-bar {
+      background: rgba(255, 255, 255, 0.97); border-radius: 18px; padding: 10px 14px;
+      box-shadow: var(--shadow-3d); border: 3px solid #fde68a;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px;
+    }
+    .hud-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px;
+      border-radius: 999px; font-weight: 900; font-size: 0.88rem; border: 2px solid #cbd5e1; background: #f8fafc;
+    }
+    .stat-timer { background: #fef3c7; border-color: #d97706; color: #78350f; min-width: 102px; justify-content: center; }
+    .stat-timer.danger { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+    .stat-done { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+    .stat-cheat { background: #ecfdf5; border-color: #10b981; color: #065f46; }
+    .stat-cheat.warn { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+    .stat-cheat.danger { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+
+    .stage-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 10px; }
+    .stage-tab {
+      border: 2.5px solid #e2e8f0; background: rgba(255,255,255,0.92); color: #334155;
+      border-radius: 12px; padding: 8px 10px; font-weight: 800; font-size: 0.88rem; cursor: pointer; font-family: inherit;
+    }
+    .stage-tab.active { background: linear-gradient(90deg, #b91c1c, #165b33); color: #fff; border-color: #fde68a; }
+
+    .progress-wrap { background: rgba(255,255,255,0.45); border-radius: 999px; height: 12px; overflow: hidden; border: 2px solid #fff; margin-bottom: 12px; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #dc2626, #f59e0b, #16a34a); transition: width 0.25s ease; }
+
+    .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .q-stage-tag { padding: 4px 12px; border-radius: 999px; font-weight: 900; font-size: 0.82rem; color: #fff; background: linear-gradient(90deg, #b91c1c, #165b33); }
+    .q-number { font-weight: 900; color: #475569; font-size: 0.94rem; }
+    .q-text {
+      font-size: clamp(1.05rem, 2vw, 1.28rem); font-weight: 800; color: #0f172a; line-height: 1.5;
+      margin-bottom: 14px; padding: 13px 16px; background: #f8fafc; border-radius: 14px; border-left: 6px solid #165b33;
+    }
+
+    .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+    @media (max-width: 650px) { .options-grid { grid-template-columns: 1fr; } }
+    .opt-btn {
+      background: linear-gradient(180deg, #ffffff, #f8fafc); border: 2.5px solid #cbd5e1;
+      box-shadow: 0 3px 0 #94a3b8; border-radius: 14px; padding: 12px 14px;
+      font-size: 1rem; font-weight: 700; color: #1e293b; cursor: pointer;
+      display: flex; align-items: center; gap: 10px; text-align: left; font-family: inherit;
+    }
+    .opt-btn:hover { border-color: #165b33; background: #f0fdf4; }
+    .opt-btn.selected { background: linear-gradient(180deg, #dcfce7, #bbf7d0); border-color: #165b33; box-shadow: 0 3px 0 #0e3d22; color: #0e3d22; }
+    .opt-letter {
+      width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, #b91c1c, #dc2626);
+      color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0;
+    }
+    .opt-btn.selected .opt-letter { background: #165b33; }
+
+    .nav-panel { margin-top: 14px; padding-top: 12px; border-top: 2px dashed #cbd5e1; }
+    .nav-title { font-size: 0.84rem; font-weight: 800; color: #475569; margin-bottom: 8px; }
+    .nav-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+    .nav-dot {
+      width: 34px; height: 34px; border-radius: 9px; border: 2px solid #cbd5e1; background: #fff;
+      font-weight: 800; font-size: 0.82rem; cursor: pointer; color: #334155; font-family: inherit;
+    }
+    .nav-dot.answered { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+    .nav-dot.current { background: #b91c1c; border-color: #7f1d1d; color: #fff; transform: scale(1.08); }
+
+    .q-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 14px; }
+
+    /* Score Card */
+    .score-card {
+      background: #fff; border-radius: 20px; border: 3px solid #165b33; padding: 22px 20px;
+      max-width: 640px; margin: 0 auto 20px; box-shadow: 0 10px 24px rgba(0,0,0,0.1); text-align: center;
+    }
+    .score-card-head { font-size: 0.84rem; font-weight: 800; color: #b91c1c; text-transform: uppercase; margin-bottom: 4px; }
+    .score-card-title { font-size: 1.35rem; font-weight: 900; color: #165b33; margin-bottom: 3px; }
+    .score-card-time { font-size: 0.84rem; color: #64748b; font-weight: 600; margin-bottom: 14px; }
+    .big-score { font-size: 3.2rem; font-weight: 900; color: #b91c1c; line-height: 1; margin-bottom: 6px; }
+    .big-score span { font-size: 1.3rem; color: #64748b; }
+    .rank-badge {
+      display: inline-block; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b;
+      padding: 4px 13px; border-radius: 999px; font-weight: 800; font-size: 0.88rem; margin-bottom: 14px;
+    }
+    .score-info-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1.5px solid #e2e8f0;
+      border-bottom: 1.5px solid #e2e8f0; text-align: left; margin-bottom: 14px;
+    }
+    .score-info-item { padding: 9px 10px; font-size: 0.9rem; border-bottom: 1px solid #f1f5f9; }
+    .score-info-item strong { color: #475569; display: block; font-size: 0.75rem; text-transform: uppercase; }
+    .score-info-item span { font-weight: 800; color: #0f172a; }
+    .zalo-strip {
+      background: #fffbeb; border: 2px dashed #d97706; color: #92400e;
+      padding: 10px 12px; border-radius: 11px; font-weight: 800; font-size: 0.9rem; line-height: 1.45;
+    }
+
+    .review-controls { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .filter-btn { padding: 6px 13px; border-radius: 999px; border: 2px solid #cbd5e1; background: #fff; font-weight: 800; font-size: 0.85rem; cursor: pointer; font-family: inherit; }
+    .filter-btn.active { background: #165b33; color: #fff; border-color: #165b33; }
+    .review-item { background: #f8fafc; border: 2px solid #e2e8f0; border-left: 5px solid #16a34a; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+    .review-item.wrong { border-left-color: #dc2626; background: #fef2f2; }
+    .review-q { font-weight: 800; color: #0f172a; margin-bottom: 5px; font-size: 0.96rem; line-height: 1.4; }
+    .review-ans { font-size: 0.89rem; font-weight: 700; margin-bottom: 5px; }
+    .review-exp { font-size: 0.87rem; color: #334155; background: rgba(255,255,255,0.85); padding: 7px 10px; border-radius: 8px; line-height: 1.45; }
+
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
+    .modal-overlay.show { display: flex; }
+    .modal-box { background: #fff; border-radius: 20px; max-width: 420px; width: 100%; padding: 22px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.3); border: 4px solid #fde68a; }
+    .modal-title { font-size: 1.25rem; font-weight: 900; color: #991b1b; margin-bottom: 8px; }
+    .modal-desc { font-size: 0.95rem; color: #334155; line-height: 1.5; margin-bottom: 16px; font-weight: 600; }
+    .modal-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+    .footer-credit { text-align: center; color: #fef3c7; font-weight: 800; margin-top: 18px; font-size: 0.88rem; text-shadow: 0 2px 4px rgba(0,0,0,0.35); }
+  </style>
+</head>
+<body>
+  <canvas id="snowCanvas"></canvas>
+  <canvas id="fireworksCanvas"></canvas>
+
+  <div class="app-container">
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-icon">🎄</div>
+        <div>
+          <div class="brand-title">ÔN TẬP TỪ VỰNG 175 – 234</div>
+          <div class="brand-sub">50 câu trắc nghiệm • Nghĩa &amp; Áp dụng vào câu</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+        <div class="teacher-badge">👩‍🏫 Cô Nguyễn Thị Chung • Zalo: 0967087749</div>
+        <button type="button" id="soundBtn" class="btn-3d btn-neutral btn-sm" onclick="toggleSound()">🔊 Âm thanh: BẬT</button>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section id="homeScreen" class="screen active">
+      <div class="card">
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">🎅 Thử Thách 50 Câu Từ Vựng!</h1>
+            <p class="hero-desc">
+              Ôn tập toàn bộ từ vựng trọng tâm từ <strong>175 đến 234</strong> gồm <strong>50 câu hỏi</strong> trong thời gian <strong>45 phút</strong>.
+              Hệ thống tự động chấm điểm và giải thích chi tiết sau khi nộp bài.
+            </p>
+            <div class="input-row">
+              <div class="field-group">
+                <label for="studentName">👤 Họ và tên học sinh *</label>
+                <input type="text" id="studentName" class="field-input" placeholder="Ví dụ: Nguyễn Minh Anh" />
+              </div>
+              <div class="field-group">
+                <label for="studentClass">🏫 Lớp *</label>
+                <input type="text" id="studentClass" class="field-input" placeholder="Ví dụ: 9A1" />
+              </div>
+            </div>
+            <div id="homeError" class="inline-error">⚠️ Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi bắt đầu!</div>
+            <div class="rule-note">
+              ⚠️ <strong>Quy định làm bài:</strong> Thời gian <strong>45 phút</strong> • Không hiện đáp án ngay khi chọn •
+              <strong>Chống gian lận:</strong> Thoát màn hình/chuyển tab tối đa <strong>3 lần</strong> (lần thứ 3 hệ thống tự động thu bài).
+            </div>
+            <button type="button" class="btn-3d btn-xmas-red" style="font-size:1.1rem; padding:13px 26px;" onclick="startExam()">
+              🎁 BẮT ĐẦU LÀM BÀI
+            </button>
+          </div>
+          <div class="mascot-box">
+            <div class="xmas-emoji">⛄</div>
+            <div class="speech-bubble">Chúc các em ôn tập thật tốt và đạt 10/10 nhé! ✨</div>
+          </div>
+        </div>
+        <div class="journey-map">
+          <div class="stage-card stage-1">
+            <div class="stage-badge">PHẦN 1 • 25 CÂU</div>
+            <div class="stage-title">📘 Kiểm tra nghĩa (Meaning)</div>
+            <div class="stage-info">Câu 1 – Câu 25: Chọn nghĩa tiếng Việt / từ đồng nghĩa chính xác.</div>
+          </div>
+          <div class="stage-card stage-2">
+            <div class="stage-badge">PHẦN 2 • 25 CÂU</div>
+            <div class="stage-title">✍️ Áp dụng vào câu</div>
+            <div class="stage-info">Câu 26 – Câu 50: Điền từ thích hợp vào ngữ cảnh câu trắc nghiệm 4 lựa chọn.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXAM -->
+    <section id="gameScreen" class="screen">
+      <div class="hud-bar">
+        <div class="hud-stats">
+          <div class="stat-pill stat-timer" id="timerPill">⏱️ <span id="timerVal">45:00</span></div>
+          <div class="stat-pill stat-done">✅ Đã làm: <span id="doneCount">0</span>/50</div>
+          <div class="stat-pill stat-cheat" id="cheatPill">⚠️ Thoát: <span id="cheatCount">0</span>/3</div>
+        </div>
+        <button type="button" class="btn-3d btn-xmas-red btn-sm" onclick="openSubmitModal()">🏁 Nộp bài</button>
+      </div>
+
+      <div class="stage-tabs">
+        <button type="button" class="stage-tab" id="tab-0" onclick="jumpToStage(0)">📘 Phần 1: Nghĩa từ vựng (1–25)</button>
+        <button type="button" class="stage-tab" id="tab-1" onclick="jumpToStage(1)">✍️ Phần 2: Áp dụng vào câu (26–50)</button>
+      </div>
+
+      <div class="progress-wrap"><div class="progress-fill" id="progressFill"></div></div>
+
+      <div class="card">
+        <div class="q-header">
+          <div class="q-stage-tag" id="qStageTag">PHẦN 1</div>
+          <div class="q-number" id="qNumber">Câu 1 / 50</div>
+        </div>
+        <div class="q-text" id="qText"></div>
+        <div class="options-grid" id="optionsGrid"></div>
+        <div class="q-footer">
+          <button type="button" class="btn-3d btn-neutral" id="prevBtn" onclick="prevQuestion()">⬅️ Câu trước</button>
+          <span style="font-weight:700; color:#64748b; font-size:0.86rem;">Có thể đổi đáp án trước khi nộp bài</span>
+          <button type="button" class="btn-3d btn-xmas-green" id="nextBtn" onclick="nextQuestion()">Câu tiếp ➡️</button>
+        </div>
+        <div class="nav-panel">
+          <div class="nav-title">🗺️ Chọn nhanh câu hỏi (1 – 50):</div>
+          <div class="nav-grid" id="navGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="resultScreen" class="screen">
+      <div class="score-card">
+        <div class="score-card-head">🎄 Phiếu Báo Điểm – Ôn Tập Từ Vựng (175–234)</div>
+        <div class="score-card-title" id="resTitle">Hoàn thành bài làm</div>
+        <div class="score-card-time" id="resTimestamp">--/--/---- --:--</div>
+        <div class="big-score"><span id="resScore10" style="font-size:3.2rem; color:#b91c1c;">0</span><span> / 10</span></div>
+        <div class="rank-badge" id="resRank">Hoàn thành</div>
+        <div class="score-info-grid">
+          <div class="score-info-item"><strong>Họ và tên</strong><span id="resName">--</span></div>
+          <div class="score-info-item"><strong>Lớp</strong><span id="resClass">--</span></div>
+          <div class="score-info-item"><strong>Số câu đúng</strong><span id="resCorrect">0 / 50</span></div>
+          <div class="score-info-item"><strong>Thời gian làm bài</strong><span id="resDuration">00:00</span></div>
+          <div class="score-info-item" style="grid-column: span 2;"><strong>Số lần thoát màn hình</strong><span id="resViolations">0 / 3 lần</span></div>
+        </div>
+        <div class="zalo-strip">
+          📸 Vui lòng <strong>chụp ảnh màn hình phiếu này</strong> và gửi Zalo <strong>cô Nguyễn Thị Chung (SĐT: 0967087749)</strong> để ghi nhận điểm!
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:18px;">
+        <button type="button" class="btn-3d btn-xmas-green" onclick="restartExam()">🔄 Làm lại bài</button>
+        <button type="button" class="btn-3d btn-gold" onclick="launchFireworks(4)">🎆 Bắn pháo hoa</button>
+      </div>
+
+      <div class="card">
+        <h2 style="font-size:1.25rem; font-weight:900; color:#165b33; margin-bottom:10px;">📘 Giải thích chi tiết đáp án</h2>
+        <div class="review-controls">
+          <button type="button" class="filter-btn active" id="flt-all" onclick="filterReview('all')">Tất cả (50)</button>
+          <button type="button" class="filter-btn" id="flt-wrong" onclick="filterReview('wrong')">Câu sai / Bỏ trống</button>
+          <button type="button" class="filter-btn" id="flt-correct" onclick="filterReview('correct')">Câu đúng</button>
+        </div>
+        <div id="reviewContainer"></div>
+      </div>
+    </section>
+
+    <div class="footer-credit">🎄 Ôn tập từ vựng tiếng Anh • GV phụ trách: Cô Nguyễn Thị Chung (Zalo: 0967087749)</div>
+  </div>
+
+  <!-- MODALS -->
+  <div class="modal-overlay" id="submitModal">
+    <div class="modal-box">
+      <div class="modal-title">🎁 Xác nhận nộp bài?</div>
+      <div class="modal-desc" id="submitModalDesc"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-3d btn-neutral" onclick="closeSubmitModal()">Làm tiếp</button>
+        <button type="button" class="btn-3d btn-xmas-green" onclick="finalizeExam('manual')">Nộp bài ngay</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-overlay" id="cheatModal">
+    <div class="modal-box">
+      <div class="modal-title">⚠️ Cảnh báo thoát màn hình!</div>
+      <div class="modal-desc" id="cheatModalDesc"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-3d btn-xmas-red" onclick="closeCheatModal()">Tôi đã hiểu &amp; Tiếp tục</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const QUESTIONS = [
+      // ===== PHẦN 1: NGHĨA TỪ VỰNG (25 câu) =====
+      { num: 1, stage: 0, q: "1. What does “relic” mean?", options: ["di tích, cổ vật", "lễ kỷ niệm", "vật liệu", "thiết bị"], answer: 0, exp: "<b>relic</b> (n): di tích, cổ vật." },
+      { num: 2, stage: 0, q: "2. What does “takeaway” mean?", options: ["bữa ăn tại quán", "đồ ăn mang đi", "công thức nấu ăn", "lòng biết ơn"], answer: 1, exp: "<b>takeaway</b> (n): đồ ăn mua mang đi." },
+      { num: 3, stage: 0, q: "3. What does “deep-rooted” mean?", options: ["mới mẻ", "đơn giản", "ăn sâu, lâu đời", "nhỏ bé"], answer: 2, exp: "<b>deep-rooted</b> (adj): ăn sâu, bám rễ lâu đời." },
+      { num: 4, stage: 0, q: "4. What does “associated with” mean?", options: ["khác với", "gắn liền với, liên quan đến", "thiếu vắng", "lớn lên"], answer: 1, exp: "<b>associated with</b>: gắn liền với, có liên quan đến." },
+      { num: 5, stage: 0, q: "5. What does “communal house” mean?", options: ["ngôi đình, nhà cộng đồng", "vùng ngoại ô", "nhà thờ", "cửa hàng"], answer: 0, exp: "<b>communal house</b> (n): đình làng, nhà sinh hoạt cộng đồng." },
+      { num: 6, stage: 0, q: "6. What does “anniversary” mean?", options: ["chuyến tham quan", "lễ kỷ niệm", "ký ức", "sự tự do"], answer: 1, exp: "<b>anniversary</b> (n): lễ/ngày kỷ niệm." },
+      { num: 7, stage: 0, q: "7. What does “barefoot” mean?", options: ["cưỡi ngựa", "chân trần", "bất lực", "kiệt sức"], answer: 1, exp: "<b>barefoot</b> (adj/adv): đi chân trần, không mang giày dép." },
+      { num: 8, stage: 0, q: "8. What does “gratitude” mean?", options: ["sự tức giận", "lòng biết ơn", "nỗi sợ hãi", "sự ích kỷ"], answer: 1, exp: "<b>gratitude</b> (n): lòng biết ơn." },
+      { num: 9, stage: 0, q: "9. What does “head” (in leadership) mean?", options: ["người lãnh đạo, người đứng đầu", "người lính", "hoàng đế", "bạn học"], answer: 0, exp: "<b>head</b> (n): người lãnh đạo, người đứng đầu (ví dụ: head of the village)." },
+      { num: 10, stage: 0, q: "10. What does “cuisine” mean?", options: ["phong cảnh", "ẩm thực", "giá trị", "loài vật"], answer: 1, exp: "<b>cuisine</b> (n): nền ẩm thực." },
+      { num: 11, stage: 0, q: "11. What does “emperor” mean?", options: ["hoàng đế, vua", "nhà khoa học", "kẻ bắt nạt", "người biểu diễn"], answer: 0, exp: "<b>emperor</b> (n): hoàng đế." },
+      { num: 12, stage: 0, q: "12. What does “learn by rote” mean?", options: ["học hiểu sâu", "học vẹt", "học qua trò chơi", "ôn tập lại"], answer: 1, exp: "<b>learn by rote</b>: học vẹt, học thuộc máy móc." },
+      { num: 13, stage: 0, q: "13. What does “touched” mean?", options: ["xúc động", "hữu ích", "dễ chịu", "tích cực"], answer: 0, exp: "<b>touched</b> (adj): cảm động, xúc động (chỉ cảm xúc của người)." },
+      { num: 14, stage: 0, q: "14. What does “pleasant” mean?", options: ["tiêu cực", "bất lực", "dễ chịu, thú vị", "khó khăn"], answer: 2, exp: "<b>pleasant</b> (adj): dễ chịu, hài lòng." },
+      { num: 15, stage: 0, q: "15. What does “put up” (a tent) mean?", options: ["phá bỏ", "dựng lên", "mua mới", "giấu đi"], answer: 1, exp: "<b>put up</b>: dựng lên (lều), treo lên, dán lên." },
+      { num: 16, stage: 0, q: "16. What does “by chance” mean?", options: ["cố ý", "tình cờ, ngẫu nhiên", "do nhầm lẫn", "ngay lập tức"], answer: 1, exp: "<b>by chance</b> = accidentally: tình cờ, ngẫu nhiên." },
+      { num: 17, stage: 0, q: "17. What does “on purpose” mean?", options: ["tình cờ", "do nhầm lẫn", "cố ý, có chủ đích", "bất lực"], answer: 2, exp: "<b>on purpose</b>: cố ý, có chủ đích." },
+      { num: 18, stage: 0, q: "18. What does “by mistake” mean?", options: ["do nhầm lẫn, vô tình", "cố ý", "giàu có", "nhanh chóng"], answer: 0, exp: "<b>by mistake</b>: do nhầm lẫn, vô tình." },
+      { num: 19, stage: 0, q: "19. Which word has the same meaning as “suburb”?", options: ["center", "outskirt", "scenery", "material"], answer: 1, exp: "<b>suburb</b> = <b>outskirt</b>: vùng ngoại ô." },
+      { num: 20, stage: 0, q: "20. Which phrase means “exhausted”?", options: ["tired out", "rich in", "deep-rooted", "pleasant"], answer: 0, exp: "<b>exhausted</b> = <b>tired out</b>: kiệt sức, mệt lả." },
+      { num: 21, stage: 0, q: "21. Which phrase means “revise”?", options: ["grow up", "go over", "put up", "go on"], answer: 1, exp: "<b>revise</b> = <b>go over</b>: ôn tập, xem lại bài." },
+      { num: 22, stage: 0, q: "22. Which word has the same meaning as “whole”?", options: ["basic", "simple", "entire", "public"], answer: 2, exp: "<b>whole</b> = <b>entire</b>: toàn bộ, tất cả." },
+      { num: 23, stage: 0, q: "23. Which word has the same meaning as “opportunity”?", options: ["chance", "condition", "interest", "freedom"], answer: 0, exp: "<b>opportunity</b> = <b>chance</b>: cơ hội." },
+      { num: 24, stage: 0, q: "24. What does “bully” mean?", options: ["người giúp đỡ", "kẻ bắt nạt / hành động bắt nạt", "người lính", "người du lịch"], answer: 1, exp: "<b>bully</b> (n/v): kẻ bắt nạt, bắt nạt." },
+      { num: 25, stage: 0, q: "25. What does “species” mean?", options: ["loài (động/thực vật)", "điều kiện", "giá trị", "kỷ niệm"], answer: 0, exp: "<b>species</b> (n): loài." },
+
+      // ===== PHẦN 2: ÁP DỤNG VÀO CÂU (25 câu) =====
+      { num: 26, stage: 1, q: "26. That old temple is a historical ______ that attracts thousands of tourists every year.", options: ["relic", "takeaway", "device", "bully"], answer: 0, exp: "Ngôi đền cổ là một di tích lịch sử → <b>relic</b>." },
+      { num: 27, stage: 1, q: "27. We didn’t have time to cook, so we ordered some ______ on the way home.", options: ["cuisine", "takeaway", "scenery", "soldier"], answer: 1, exp: "Không có thời gian nấu ăn nên đặt đồ ăn mang đi → <b>takeaway</b>." },
+      { num: 28, stage: 1, q: "28. Tet is a ______ tradition in Vietnamese culture.", options: ["deep-rooted", "helpless", "exhausted", "barefoot"], answer: 0, exp: "Tết là truyền thống ăn sâu, lâu đời → <b>deep-rooted</b>." },
+      { num: 29, stage: 1, q: "29. Ao Dai is closely ______ Vietnamese culture and history.", options: ["lacked of", "associated with", "rich in", "by chance"], answer: 1, exp: "Cấu trúc <b>be associated with</b>: gắn liền với." },
+      { num: 30, stage: 1, q: "30. In the past, villagers often gathered at the ______ for important meetings.", options: ["communal house", "board game", "fish and chips", "device"], answer: 0, exp: "Dân làng họp tại đình làng → <b>communal house</b>." },
+      { num: 31, stage: 1, q: "31. My parents are celebrating their 20th wedding ______ tonight.", options: ["anniversary", "memory", "freedom", "interest"], answer: 0, exp: "Lễ kỷ niệm 20 năm ngày cưới → <b>anniversary</b>." },
+      { num: 32, stage: 1, q: "32. Children in the village used to walk ______ to school because they didn’t have shoes.", options: ["whole", "barefoot", "positive", "negative"], answer: 1, exp: "Không có giày nên đi chân trần → <b>barefoot</b>." },
+      { num: 33, stage: 1, q: "33. ______ is a very famous traditional dish in the UK.", options: ["Fish and chips", "Horseback", "Condition", "Suburb"], answer: 0, exp: "Món ăn truyền thống nổi tiếng của Anh là <b>fish and chips</b>." },
+      { num: 34, stage: 1, q: "34. We should always show our ______ to our parents and teachers.", options: ["gratitude", "lack", "species", "guess"], answer: 0, exp: "Bày tỏ lòng biết ơn → <b>gratitude</b>." },
+      { num: 35, stage: 1, q: "35. Vietnamese ______ such as pho and bun cha is loved worldwide.", options: ["cuisine", "material", "emperor", "device"], answer: 0, exp: "Ẩm thực Việt Nam → <b>cuisine</b>." },
+      { num: 36, stage: 1, q: "36. Scientists hope to ______ new planets in the future.", options: ["discover", "appear", "bully", "revise"], answer: 0, exp: "Khám phá ra các hành tinh mới → <b>discover</b>." },
+      { num: 37, stage: 1, q: "37. He tried to ______ every new word, so he forgot them quickly.", options: ["learn by rote", "go on", "put up", "grow up"], answer: 0, exp: "Học vẹt nên nhanh quên → <b>learn by rote</b>." },
+      { num: 38, stage: 1, q: "38. There is a ______ of clean water in some mountainous areas.", options: ["lack", "tour", "value", "public"], answer: 0, exp: "Cụm từ <b>a lack of + N</b>: sự thiếu hụt." },
+      { num: 39, stage: 1, q: "39. I was deeply ______ by the story about his childhood.", options: ["touched", "touching", "basic", "simple"], answer: 0, exp: "Tính từ đuôi <b>-ed</b> chỉ cảm xúc của người: <b>touched</b> (xúc động)." },
+      { num: 40, stage: 1, q: "40. It was a very ______ evening talking with old friends.", options: ["pleasant", "helpless", "exhausted", "negative"], answer: 0, exp: "Một buổi tối rất dễ chịu → <b>pleasant</b>." },
+      { num: 41, stage: 1, q: "41. The students worked together to ______ the tents before dark.", options: ["put up", "go over", "grow up", "appear"], answer: 0, exp: "Dựng lều trước khi trời tối → <b>put up</b>." },
+      { num: 42, stage: 1, q: "42. Despite feeling tired, she decided to ______ working until midnight.", options: ["go on", "learn by heart", "put up", "give"], answer: 0, exp: "<b>go on + V-ing</b>: tiếp tục làm gì." },
+      { num: 43, stage: 1, q: "43. The school choir will ______ on stage this Friday night.", options: ["give a performance", "go on a tour", "learn by heart", "make a guess"], answer: 0, exp: "Trình diễn/biểu diễn → <b>give a performance</b>." },
+      { num: 44, stage: 1, q: "44. Thank you so much! You are very ______.", options: ["helpful", "helpless", "whole", "barefoot"], answer: 0, exp: "Hay giúp đỡ, hữu ích → <b>helpful</b>." },
+      { num: 45, stage: 1, q: "45. I met my old teacher ______ at the supermarket yesterday.", options: ["by chance", "on purpose", "by mistake", "in public"], answer: 0, exp: "Gặp tình cờ ở siêu thị → <b>by chance</b>." },
+      { num: 46, stage: 1, q: "46. I didn’t break the glass ______; it slipped from my hand.", options: ["on purpose", "by chance", "helpful", "barefoot"], answer: 0, exp: "Không cố ý làm vỡ → <b>on purpose</b>." },
+      { num: 47, stage: 1, q: "47. She tried ______ the heavy box, but she couldn’t lift it.", options: ["to move", "moving", "moved", "moves"], answer: 0, exp: "<b>try to V</b>: cố gắng làm gì." },
+      { num: 48, stage: 1, q: "48. If your laptop freezes, try ______ it to see if it works.", options: ["restarting", "to restart", "restart", "restarted"], answer: 0, exp: "<b>try V-ing</b>: thử làm gì (để xem kết quả)." },
+      { num: 49, stage: 1, q: "49. Fresh vegetables are ______ vitamins and minerals.", options: ["rich in", "lack of", "associated with", "touched by"], answer: 0, exp: "<b>be rich in</b>: giàu chất gì." },
+      { num: 50, stage: 1, q: "50. Studying abroad is a great ______ to improve your English.", options: ["opportunity", "scenery", "soldier", "device"], answer: 0, exp: "Cơ hội tuyệt vời → <b>opportunity</b>." }
+    ];
+
+    let currentIdx = 0;
+    let userAnswers = new Array(QUESTIONS.length).fill(null);
+    let totalSeconds = 45 * 60;
+    let remainingSeconds = totalSeconds;
+    let timerInterval = null;
+    let examActive = false;
+    let violationCount = 0;
+    let lastViolationTime = 0;
+    let soundOn = true;
+    let audioCtx = null;
+
+    function toggleSound() {
+      soundOn = !soundOn;
+      document.getElementById("soundBtn").textContent = soundOn ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
+    }
+    function playBeep(freq = 560, dur = 0.06) {
+      if (!soundOn) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.frequency.value = freq;
+        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(); o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function startExam() {
+      const name = document.getElementById("studentName").value.trim();
+      const cls = document.getElementById("studentClass").value.trim();
+      const errBox = document.getElementById("homeError");
+      if (!name || !cls) { errBox.classList.add("show"); playBeep(260, 0.15); return; }
+      errBox.classList.remove("show");
+      userAnswers = new Array(QUESTIONS.length).fill(null);
+      currentIdx = 0;
+      remainingSeconds = totalSeconds;
+      violationCount = 0;
+      examActive = true;
+      updateCheatHUD();
+      buildNavGrid();
+      startGlobalTimer();
+      showScreen("gameScreen");
+      renderQuestion();
+    }
+
+    function restartExam() {
+      if (timerInterval) clearInterval(timerInterval);
+      examActive = false;
+      showScreen("homeScreen");
+    }
+
+    function startGlobalTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      updateTimerUI();
+      timerInterval = setInterval(() => {
+        if (remainingSeconds > 0) { remainingSeconds--; updateTimerUI(); }
+        else { clearInterval(timerInterval); finalizeExam("timeout"); }
+      }, 1000);
+    }
+
+    function formatMMSS(sec) {
+      const m = Math.floor(sec / 60), s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+    function updateTimerUI() {
+      document.getElementById("timerVal").textContent = formatMMSS(remainingSeconds);
+      document.getElementById("timerPill").classList.toggle("danger", remainingSeconds <= 300);
+    }
+
+    function registerViolation() {
+      if (!examActive) return;
+      const now = Date.now();
+      if (now - lastViolationTime < 1500) return;
+      lastViolationTime = now;
+      violationCount++;
+      updateCheatHUD();
+      playBeep(260, 0.2);
+      if (violationCount >= 3) {
+        document.getElementById("cheatModal").classList.remove("show");
+        finalizeExam("cheat");
+      } else {
+        document.getElementById("cheatModalDesc").innerHTML =
+          `Hệ thống phát hiện bạn vừa rời màn hình làm bài (<strong>Lần ${violationCount}/3</strong>).<br>Nếu thoát thêm <strong>${3 - violationCount} lần</strong> nữa, bài thi sẽ tự động thu!`;
+        document.getElementById("cheatModal").classList.add("show");
+      }
+    }
+    function updateCheatHUD() {
+      document.getElementById("cheatCount").textContent = violationCount;
+      const pill = document.getElementById("cheatPill");
+      pill.className = "stat-pill stat-cheat";
+      if (violationCount === 1 || violationCount === 2) pill.classList.add("warn");
+      if (violationCount >= 3) pill.classList.add("danger");
+    }
+    function closeCheatModal() { document.getElementById("cheatModal").classList.remove("show"); }
+    document.addEventListener("visibilitychange", () => { if (document.hidden && examActive) registerViolation(); });
+    window.addEventListener("blur", () => { if (examActive) registerViolation(); });
+
+    function buildNavGrid() {
+      const grid = document.getElementById("navGrid");
+      grid.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "nav-dot"; b.id = `nav-${idx}`; b.textContent = q.num;
+        b.onclick = () => { currentIdx = idx; renderQuestion(); };
+        grid.appendChild(b);
+      });
+    }
+
+    function updateProgressAndNav() {
+      const done = userAnswers.filter(a => a !== null).length;
+      document.getElementById("doneCount").textContent = done;
+      document.getElementById("progressFill").style.width = `${Math.round((done / QUESTIONS.length) * 100)}%`;
+      QUESTIONS.forEach((_, idx) => {
+        const el = document.getElementById(`nav-${idx}`);
+        if (!el) return;
+        el.className = "nav-dot";
+        if (userAnswers[idx] !== null) el.classList.add("answered");
+        if (idx === currentIdx) el.classList.add("current");
+      });
+      const st = QUESTIONS[currentIdx].stage;
+      [0, 1].forEach(s => document.getElementById(`tab-${s}`).classList.toggle("active", s === st));
+    }
+
+    function renderQuestion() {
+      const q = QUESTIONS[currentIdx];
+      document.getElementById("qStageTag").textContent = q.stage === 0 ? "📘 PHẦN 1: NGHĨA TỪ VỰNG" : "✍️ PHẦN 2: ÁP DỤNG VÀO CÂU";
+      document.getElementById("qNumber").textContent = `Câu ${q.num} / 50`;
+      document.getElementById("qText").innerHTML = q.q;
+      const grid = document.getElementById("optionsGrid");
+      grid.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      q.options.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt-btn" + (userAnswers[currentIdx] === i ? " selected" : "");
+        btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>`;
+        btn.onclick = () => { playBeep(620, 0.04); userAnswers[currentIdx] = i; renderQuestion(); };
+        grid.appendChild(btn);
+      });
+      document.getElementById("prevBtn").disabled = currentIdx === 0;
+      document.getElementById("nextBtn").textContent = currentIdx === QUESTIONS.length - 1 ? "🏁 Nộp bài" : "Câu tiếp ➡️";
+      updateProgressAndNav();
+    }
+
+    function prevQuestion() { if (currentIdx > 0) { currentIdx--; renderQuestion(); } }
+    function nextQuestion() { if (currentIdx < QUESTIONS.length - 1) { currentIdx++; renderQuestion(); } else { openSubmitModal(); } }
+    function jumpToStage(st) { const idx = QUESTIONS.findIndex(q => q.stage === st); if (idx >= 0) { currentIdx = idx; renderQuestion(); } }
+
+    function openSubmitModal() {
+      const unanswered = userAnswers.filter(a => a === null).length;
+      document.getElementById("submitModalDesc").innerHTML = unanswered > 0
+        ? `Bạn còn <strong>${unanswered} câu chưa chọn</strong>. Bạn có chắc muốn nộp bài không?`
+        : `Bạn đã trả lời đủ <strong>50/50 câu</strong>. Nộp bài để xem điểm nhé!`;
+      document.getElementById("submitModal").classList.add("show");
+    }
+    function closeSubmitModal() { document.getElementById("submitModal").classList.remove("show"); }
+
+    function finalizeExam(reason) {
+      examActive = false;
+      if (timerInterval) clearInterval(timerInterval);
+      closeSubmitModal(); closeCheatModal();
+      let correct = 0;
+      QUESTIONS.forEach((q, idx) => { if (userAnswers[idx] === q.answer) correct++; });
+      const score10 = ((correct / QUESTIONS.length) * 10).toFixed(2).replace(/\.00$/, "");
+      const usedSec = totalSeconds - remainingSeconds;
+      let title = "Hoàn thành bài thi";
+      if (reason === "timeout") title = "Hết thời gian – Tự động nộp bài";
+      if (reason === "cheat") title = "Vi phạm thoát màn hình (3/3) – Thu bài";
+      let rank = "Cố gắng thêm nhé! 💪";
+      const r = correct / QUESTIONS.length;
+      if (r >= 0.9) rank = "Xuất sắc! 🏆";
+      else if (r >= 0.75) rank = "Giỏi! 🥇";
+      else if (r >= 0.5) rank = "Khá! 🥈";
+
+      document.getElementById("resTitle").textContent = title;
+      document.getElementById("resTimestamp").textContent = `Nộp lúc: ${new Date().toLocaleString("vi-VN")}`;
+      document.getElementById("resScore10").textContent = score10;
+      document.getElementById("resRank").textContent = rank;
+      document.getElementById("resName").textContent = document.getElementById("studentName").value.trim() || "Học sinh";
+      document.getElementById("resClass").textContent = document.getElementById("studentClass").value.trim() || "--";
+      document.getElementById("resCorrect").textContent = `${correct} / 50`;
+      document.getElementById("resDuration").textContent = formatMMSS(usedSec);
+      document.getElementById("resViolations").textContent = `${violationCount} / 3 lần`;
+
+      renderReview("all");
+      showScreen("resultScreen");
+      launchFireworks(4);
+    }
+
+    function filterReview(mode) {
+      ["all", "wrong", "correct"].forEach(m => document.getElementById(`flt-${m}`).classList.toggle("active", m === mode));
+      renderReview(mode);
+    }
+    function renderReview(mode) {
+      const box = document.getElementById("reviewContainer");
+      box.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      let count = 0;
+      QUESTIONS.forEach((q, idx) => {
+        const picked = userAnswers[idx];
+        const isOk = picked === q.answer;
+        if (mode === "wrong" && isOk) return;
+        if (mode === "correct" && !isOk) return;
+        count++;
+        const div = document.createElement("div");
+        div.className = "review-item" + (isOk ? "" : " wrong");
+        const pickedText = picked === null ? "Chưa chọn" : `${letters[picked]}. ${q.options[picked]}`;
+        div.innerHTML = `
+          <div class="review-q">${q.q}</div>
+          <div class="review-ans">Bạn chọn: <span style="color:${isOk ? '#15803d' : '#b91c1c'}">${pickedText}</span> | Đáp án đúng: <span style="color:#15803d">${letters[q.answer]}. ${q.options[q.answer]}</span></div>
+          <div class="review-exp">💡 ${q.exp}</div>`;
+        box.appendChild(div);
+      });
+      if (count === 0) box.innerHTML = `<div style="padding:12px; text-align:center; font-weight:700; color:#64748b;">Không có câu nào trong mục này.</div>`;
+    }
+
+    // Snowfall & Fireworks
+    const snowCanvas = document.getElementById("snowCanvas");
+    const sCtx = snowCanvas.getContext("2d");
+    let flakes = [];
+    function initSnow() {
+      snowCanvas.width = window.innerWidth; snowCanvas.height = window.innerHeight;
+      flakes = Array.from({ length: 45 }, () => ({ x: Math.random() * snowCanvas.width, y: Math.random() * snowCanvas.height, r: Math.random() * 3 + 1.2, s: Math.random() * 1 + 0.4, d: Math.random() * 0.7 - 0.35 }));
+    }
+    function drawSnow() {
+      sCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+      sCtx.fillStyle = "rgba(255,255,255,0.8)";
+      sCtx.beginPath();
+      flakes.forEach(f => {
+        sCtx.moveTo(f.x, f.y); sCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        f.y += f.s; f.x += f.d;
+        if (f.y > snowCanvas.height) { f.y = -5; f.x = Math.random() * snowCanvas.width; }
+      });
+      sCtx.fill(); requestAnimationFrame(drawSnow);
+    }
+
+    const fwCanvas = document.getElementById("fireworksCanvas");
+    const fwCtx = fwCanvas.getContext("2d");
+    let particles = [], fwAnim = false;
+    function resizeFw() { fwCanvas.width = window.innerWidth; fwCanvas.height = window.innerHeight; }
+    function launchFireworks(bursts = 3) {
+      const colors = ["#ef4444", "#22c55e", "#facc15", "#ffffff", "#fb923c"];
+      for (let b = 0; b < bursts; b++) {
+        setTimeout(() => {
+          const cx = Math.random() * fwCanvas.width * 0.7 + fwCanvas.width * 0.15;
+          const cy = Math.random() * fwCanvas.height * 0.4 + fwCanvas.height * 0.1;
+          for (let i = 0; i < 30; i++) {
+            const ang = (Math.PI * 2 * i) / 30, spd = Math.random() * 4 + 2;
+            particles.push({ x: cx, y: cy, vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd, a: 1, c: colors[i % colors.length], r: Math.random() * 3.5 + 2 });
+          }
+          if (!fwAnim) { fwAnim = true; requestAnimationFrame(updateFw); }
+        }, b * 220);
+      }
+    }
+    function updateFw() {
+      fwCtx.clearRect(0, 0, fwCanvas.width, fwCanvas.height);
+      particles = particles.filter(p => p.a > 0.02);
+      particles.forEach(p => {
+        p.x += p.vx; p.y += p.vy; p.vy += 0.07; p.a -= 0.02;
+        fwCtx.globalAlpha = p.a; fwCtx.fillStyle = p.c;
+        fwCtx.beginPath(); fwCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2); fwCtx.fill();
+      });
+      fwCtx.globalAlpha = 1;
+      if (particles.length) requestAnimationFrame(updateFw); else fwAnim = false;
+    }
+    window.addEventListener("resize", () => { initSnow(); resizeFw(); });
+    window.onload = () => { initSnow(); resizeFw(); drawSnow(); };
+  </script>
+</body>
+</html>
+On_tap_tu_vung_175_234_Ms_Chung.html
+Đang hiển thị On_tap_tu_vung_175_234_Ms_Chung.html.
