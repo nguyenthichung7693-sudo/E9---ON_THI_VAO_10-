@@ -3,321 +3,98 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>📚 KHO ĐỀ ÔN THI VÀO 10 – MS. CHUNG ENGLISH</title>
+  <title>📚 KHO ĐỀ ÔN THI VÀO 10 – MS. CHUNG</title>
   <style>
-    :root {
-      --primary: #165b33;
-      --red: #c41e3a;
-      --gold: #d97706;
-      --bg: linear-gradient(135deg, #0f2027 0%, #165b33 50%, #8f1d2c 100%);
-      --card: rgba(255, 255, 255, 0.97);
-      --text: #1e293b;
-      --muted: #64748b;
-    }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
-      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
-      background: var(--bg);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #0f2027 0%, #165b33 50%, #8f1d2c 100%);
       background-attachment: fixed;
-      color: var(--text);
+      color: #1e293b;
       min-height: 100vh;
       padding: 20px 14px 40px;
     }
-
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
+    .container { max-width: 820px; margin: 0 auto; }
     .header {
-      background: var(--card);
-      border-radius: 22px;
-      padding: 22px 24px;
+      background: rgba(255,255,255,0.97);
+      border-radius: 20px;
+      padding: 20px;
       text-align: center;
       border: 3px solid #fde68a;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
-
-    .brand-badge {
-      display: inline-block;
-      background: #fef3c7;
-      color: #92400e;
-      border: 2px solid #d97706;
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-
-    h1 {
-      font-size: clamp(1.35rem, 3vw, 1.9rem);
-      font-weight: 900;
-      color: #991b1b;
-      margin-bottom: 6px;
-    }
-
-    .subtitle {
-      font-size: 0.96rem;
-      color: #475569;
-      font-weight: 600;
-    }
-
-    .search-box {
-      margin-bottom: 14px;
-    }
-
-    .search-input {
-      width: 100%;
-      padding: 12px 16px;
-      border-radius: 14px;
-      border: 3px solid #fde68a;
-      font-size: 1rem;
-      font-weight: 600;
-      outline: none;
-      background: rgba(255, 255, 255, 0.96);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    }
-
-    .search-input:focus {
-      border-color: #16a34a;
-      background: #fff;
-    }
-
-    .exam-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .exam-card {
-      background: var(--card);
-      border-radius: 18px;
-      padding: 16px 18px;
-      border: 3px solid #fff;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    h1 { font-size: 1.5rem; color: #991b1b; margin-bottom: 6px; }
+    .sub { color: #475569; font-weight: 600; font-size: 0.95rem; }
+    .card {
+      background: rgba(255,255,255,0.97);
+      border-radius: 16px;
+      padding: 15px 18px;
+      margin-bottom: 12px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
-
-    .exam-info {
-      flex: 1 1 320px;
-    }
-
-    .exam-tag {
-      display: inline-block;
-      background: #dcfce7;
-      color: #165b33;
-      font-size: 0.78rem;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 999px;
-      margin-bottom: 5px;
-    }
-
-    .exam-title {
-      font-size: 1.08rem;
-      font-weight: 800;
-      color: #0f172a;
-      margin-bottom: 4px;
-    }
-
-    .exam-meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 600;
-      word-break: break-all;
-    }
-
-    .exam-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
+    .title { font-weight: 800; font-size: 1.02rem; color: #0f172a; }
+    .url { font-size: 0.82rem; color: #64748b; word-break: break-all; margin-top: 3px; }
+    .actions { display: flex; gap: 8px; }
     .btn {
-      border: none;
-      border-radius: 12px;
-      padding: 9px 15px;
-      font-size: 0.9rem;
-      font-weight: 800;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: inherit;
-      transition: transform 0.1s ease, filter 0.15s ease;
+      border: none; border-radius: 10px; padding: 8px 14px;
+      font-weight: 800; cursor: pointer; text-decoration: none; font-size: 0.88rem;
     }
-
-    .btn:active { transform: translateY(2px); }
-    .btn:hover { filter: brightness(1.06); }
-
-    .btn-open {
-      background: linear-gradient(180deg, #16a34a, #165b33);
-      color: #fff;
-      box-shadow: 0 3px 0 #0e3d22;
-    }
-
-    .btn-copy {
-      background: linear-gradient(180deg, #fbbf24, #d97706);
-      color: #451a03;
-      box-shadow: 0 3px 0 #92400e;
-    }
-
-    .btn-copy.copied {
-      background: #0f172a;
-      color: #fff;
-      box-shadow: 0 3px 0 #000;
-    }
-
-    .footer {
-      text-align: center;
-      color: #fef3c7;
-      font-weight: 700;
-      font-size: 0.88rem;
-      margin-top: 22px;
-      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%) translateY(80px);
-      background: #0f172a;
-      color: #fff;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      opacity: 0;
-      transition: all 0.25s ease;
-      z-index: 999;
-      pointer-events: none;
-    }
-
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
-    }
+    .btn-open { background: #165b33; color: #fff; }
+    .btn-copy { background: #f59e0b; color: #451a03; }
+    .status { text-align: center; color: #fff; font-weight: 700; padding: 20px; }
   </style>
 </head>
 <body>
   <div class="container">
-    <header class="header">
-      <div class="brand-badge">👩‍🏫 Ms. Chung English • Zalo: 0967087749</div>
-      <h1>📚 KHO ĐỀ ÔN THI VÀO 10 (TIẾNG ANH 9)</h1>
-      <p class="subtitle">Bấm <strong>Mở đề</strong> để làm bài hoặc bấm <strong>Copy link</strong> để gửi học sinh</p>
-    </header>
-
-    <div class="search-box">
-      <input
-        type="text"
-        id="searchInput"
-        class="search-input"
-        placeholder="🔎 Tìm nhanh tên bài ôn tập..."
-        oninput="renderList()"
-      />
+    <div class="header">
+      <h1>📚 KHO ĐỀ ÔN THI VÀO 10 – MS. CHUNG</h1>
+      <div class="sub">Tự động cập nhật mọi file .html trong kho chứa</div>
     </div>
-
-    <div class="exam-list" id="examList"></div>
-
-    <footer class="footer">
-      🎄 Biên soạn bởi Cô Nguyễn Thị Chung • Chúc các em ôn tập thật tốt!
-    </footer>
+    <div id="list"><div class="status">⏳ Đang tải danh sách bài...</div></div>
   </div>
 
-  <div class="toast" id="toast">✅ Đã copy đường link!</div>
-
   <script>
-    // Đường link gốc của kho chứa trên GitHub Pages
-    const BASE_URL = "https://nguyenthichung7693-sudo.github.io/E9---ON_THI_VAO_10-/";
+    const OWNER = "nguyenthichung7693-sudo";
+    const REPO = "E9---ON_THI_VAO_10-";
+    const BASE_URL = `https://${OWNER}.github.io/${REPO}/`;
 
-    // DANH SÁCH CÁC ĐỀ ÔN TẬP
-    // Khi thêm file HTML mới vào GitHub, chỉ cần thêm 1 dòng { tag, title, file, note } vào đây
-    const EXAMS = [
-     const EXAMS = [
-  {
-    tag: "UNIT 4",
-    title: "Ôn tập từ vựng Unit 4 (50 câu – 45 phút)",
-    file: "E9-on-tap-tu-vung-unit-4.html",
-    note: "25 câu kiểm tra nghĩa + 25 câu áp dụng vào câu • Có chống gian lận"
-  }
-];
-      // Ví dụ khi bạn thêm đề mới:
-      // ,{
-      //   tag: "TỪ VỰNG 175–234",
-      //   title: "Ôn tập từ vựng 175–234 (50 câu – 45 phút)",
-      //   file: "On_tap_tu_vung_175_234_Ms_Chung.html",
-      //   note: "25 câu nghĩa + 25 câu áp dụng vào câu"
-      // }
-    ];
-
-    function showToast(msg) {
-      const t = document.getElementById("toast");
-      t.textContent = msg;
-      t.classList.add("show");
-      setTimeout(() => t.classList.remove("show"), 2000);
-    }
-
-    function copyLink(url, btn) {
-      navigator.clipboard.writeText(url).then(() => {
-        const old = btn.innerHTML;
-        btn.innerHTML = "✅ Đã copy!";
-        btn.classList.add("copied");
-        showToast("✅ Đã copy link bài thi!");
-        setTimeout(() => {
-          btn.innerHTML = old;
-          btn.classList.remove("copied");
-        }, 1800);
-      }).catch(() => {
-        prompt("Bạn hãy copy đường link dưới đây:", url);
+    fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/`)
+      .then(res => res.json())
+      .then(files => {
+        const list = document.getElementById("list");
+        const htmlFiles = files.filter(f =>
+          f.type === "file" &&
+          f.name.endsWith(".html") &&
+          f.name.toLowerCase() !== "index.html"
+        );
+        if (!htmlFiles.length) {
+          list.innerHTML = `<div class="status">Chưa có file bài tập .html nào.</div>`;
+          return;
+        }
+        list.innerHTML = htmlFiles.map(f => {
+          const fullUrl = BASE_URL + f.name;
+          const displayName = f.name.replace(/\.html$/i, "").replace(/[-_]+/g, " ");
+          return `
+            <div class="card">
+              <div>
+                <div class="title">📝 ${displayName}</div>
+                <div class="url">${fullUrl}</div>
+              </div>
+              <div class="actions">
+                <a class="btn btn-open" href="${f.name}" target="_blank">🚀 Mở đề</a>
+                <button class="btn btn-copy" onclick="navigator.clipboard.writeText('${fullUrl}').then(() => { this.textContent = '✅ Đã copy'; setTimeout(() => this.textContent = '📋 Copy link', 1500); })">📋 Copy link</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+      })
+      .catch(() => {
+        document.getElementById("list").innerHTML = `<div class="status">Không tải được danh sách file. Hãy kiểm tra kho chứa đang ở chế độ Public.</div>`;
       });
-    }
-
-    function renderList() {
-      const kw = document.getElementById("searchInput").value.trim().toLowerCase();
-      const box = document.getElementById("examList");
-      box.innerHTML = "";
-
-      const filtered = EXAMS.filter(e =>
-        e.title.toLowerCase().includes(kw) ||
-        e.tag.toLowerCase().includes(kw) ||
-        e.file.toLowerCase().includes(kw)
-      );
-
-      if (filtered.length === 0) {
-        box.innerHTML = `<div style="background:rgba(255,255,255,0.92); padding:20px; border-radius:16px; text-align:center; font-weight:700; color:#64748b;">Không tìm thấy bài ôn tập phù hợp.</div>`;
-        return;
-      }
-
-      filtered.forEach(item => {
-        const fullUrl = BASE_URL + item.file;
-        const card = document.createElement("div");
-        card.className = "exam-card";
-        card.innerHTML = `
-          <div class="exam-info">
-            <span class="exam-tag">${item.tag}</span>
-            <div class="exam-title">${item.title}</div>
-            <div class="exam-meta">${item.note}</div>
-          </div>
-          <div class="exam-actions">
-            <a class="btn btn-open" href="${item.file}" target="_blank">🚀 Mở đề</a>
-            <button type="button" class="btn btn-copy" onclick="copyLink('${fullUrl}', this)">📋 Copy link</button>
-          </div>
-        `;
-        box.appendChild(card);
-      });
-    }
-
-    renderList();
   </script>
 </body>
 </html>
