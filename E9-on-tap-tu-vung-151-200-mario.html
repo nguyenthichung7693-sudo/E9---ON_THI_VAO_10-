@@ -6,12 +6,9 @@
   <title>🍄 MARIO TỪ VỰNG 151–200 (50 CÂU) – MS. CHUNG</title>
   <style>
     :root {
-      --sky-1: #2563eb;
-      --sky-2: #60a5fa;
       --mario-red: #e11d48;
       --coin-gold: #facc15;
       --pipe-green: #16a34a;
-      --brick-brown: #b45309;
       --card: rgba(255, 255, 255, 0.97);
       --text: #0f172a;
       --shadow: 0 12px 28px rgba(15, 23, 42, 0.25);
@@ -68,11 +65,10 @@
     .btn-3d:active:not(:disabled) { transform: translateY(3px); }
     .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
     .btn-red { background: linear-gradient(180deg, #f43f5e, #e11d48); box-shadow: 0 4px 0 #881337; }
-    .btn-gold { background: linear-gradient(180deg, #facc15, #eab308); color: #422006; box-shadow: 0 4px 0 #a16207; }
     .btn-green { background: linear-gradient(180deg, #22c55e, #15803d); box-shadow: 0 4px 0 #14532d; }
     .btn-blue { background: linear-gradient(180deg, #3b82f6, #1d4ed8); box-shadow: 0 4px 0 #1e3a8a; }
     .btn-neutral { background: linear-gradient(180deg, #f8fafc, #cbd5e1); color: #0f172a; box-shadow: 0 4px 0 #64748b; }
-    .btn-sm { padding: 7px 12px; font-size: 0.85rem; border-radius: 11px; }
+    .btn-sm { padding: 7px 12px; font-size: 0.84rem; border-radius: 11px; }
 
     .screen { display: none; animation: popIn 0.25s ease; }
     .screen.active { display: block; }
@@ -110,23 +106,27 @@
     .inline-error.show { display: block; }
 
     .mario-box {
-      background: linear-gradient(180deg, #3b82f6 0%, #93c5fd 62%, #22c55e 62%, #15803d 84%, #b45309 84%, #78350f 100%);
-      border-radius: 20px; padding: 20px; border: 4px solid #facc15; text-align: center;
+      background: linear-gradient(180deg, #3b82f6 0%, #93c5fd 65%, #22c55e 65%, #15803d 85%, #b45309 85%, #78350f 100%);
+      border-radius: 20px; padding: 18px; border: 4px solid #facc15; text-align: center;
       box-shadow: var(--shadow);
     }
-    .mario-emoji { font-size: 4.2rem; display: inline-block; animation: marioJump 1.4s infinite ease-in-out; }
-    @keyframes marioJump { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-16px) scale(1.06); } }
+    .mario-svg-big {
+      width: 116px; height: 116px; display: inline-block;
+      animation: marioJump 1.3s infinite ease-in-out;
+      filter: drop-shadow(0 6px 6px rgba(0,0,0,0.28));
+    }
+    @keyframes marioJump { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-16px) scale(1.05); } }
     .mario-caption {
       background: rgba(255,255,255,0.95); color: #7f1d1d; border-radius: 12px;
-      padding: 8px 10px; font-size: 0.88rem; font-weight: 900; margin-top: 8px;
+      padding: 8px 10px; font-size: 0.88rem; font-weight: 900; margin-top: 6px;
       border: 2px solid #facc15;
     }
 
     /* MARIO WORLD ARENA */
     .mario-arena {
       position: relative;
-      height: 132px;
-      background: linear-gradient(180deg, #2563eb 0%, #60a5fa 66%, #22c55e 66%, #16a34a 82%, #b45309 82%, #92400e 100%);
+      height: 142px;
+      background: linear-gradient(180deg, #2563eb 0%, #60a5fa 68%, #22c55e 68%, #16a34a 83%, #b45309 83%, #92400e 100%);
       border-radius: 20px;
       border: 4px solid #facc15;
       box-shadow: var(--shadow);
@@ -135,9 +135,7 @@
     }
     .m-cloud { position: absolute; top: 10px; font-size: 1.7rem; opacity: 0.9; animation: cloudMove 18s linear infinite; }
     @keyframes cloudMove { from { transform: translateX(0); } to { transform: translateX(-160px); } }
-    .m-brick-row {
-      position: absolute; top: 34px; left: 32%; display: flex; gap: 4px;
-    }
+    .m-brick-row { position: absolute; top: 34px; left: 32%; display: flex; gap: 4px; }
     .q-block {
       width: 28px; height: 28px; background: linear-gradient(180deg, #facc15, #d97706);
       border: 2.5px solid #451a03; border-radius: 5px;
@@ -155,15 +153,24 @@
       background: linear-gradient(90deg, #4ade80, #22c55e, #15803d);
       border: 2.5px solid #052e16; border-radius: 3px;
     }
-    .m-castle { position: absolute; bottom: 23px; right: 12px; font-size: 2.5rem; }
+    .m-castle { position: absolute; bottom: 22px; right: 12px; font-size: 2.7rem; }
     .m-hero {
-      position: absolute; bottom: 23px; left: 3%; font-size: 2.25rem;
-      transition: left 0.35s ease, bottom 0.2s ease, transform 0.2s ease;
-      filter: drop-shadow(0 3px 2px rgba(0,0,0,0.25));
+      position: absolute; bottom: 22px; left: 3%; width: 58px; height: 58px;
+      transition: left 0.35s ease, bottom 0.22s ease, transform 0.2s ease;
+      filter: drop-shadow(0 4px 3px rgba(0,0,0,0.3));
       z-index: 3;
     }
-    .m-hero.jump { bottom: 58px; transform: scale(1.15); }
-    .m-hero.hit { transform: rotate(-20deg) scale(0.92); filter: grayscale(0.4); }
+    .m-hero.jump { bottom: 64px; transform: scale(1.16) rotate(-6deg); }
+    .m-hero.hit { transform: rotate(-22deg) scale(0.9); filter: grayscale(0.5); }
+    .coin-pop {
+      position: absolute; font-size: 1.5rem; font-weight: 900; color: #fde047;
+      text-shadow: 0 2px 3px rgba(0,0,0,0.5); pointer-events: none; z-index: 5;
+      animation: popUp 0.7s ease forwards;
+    }
+    @keyframes popUp {
+      0% { opacity: 1; transform: translateY(0) scale(1); }
+      100% { opacity: 0; transform: translateY(-46px) scale(1.4); }
+    }
     .arena-info {
       position: absolute; top: 8px; left: 12px; right: 12px;
       display: flex; justify-content: space-between; font-size: 0.84rem; font-weight: 900; color: #fff;
@@ -297,12 +304,13 @@
         <div class="brand-icon">🍄</div>
         <div>
           <div class="brand-title">Mario Từ Vựng 151 – 200</div>
-          <div class="brand-sub">50 câu áp dụng thực tế • Đảo đề &amp; ABCD • Tự gửi điểm</div>
+          <div class="brand-sub">50 câu áp dụng • Nhạc nền 8-bit vui nhộn • Tự gửi điểm</div>
         </div>
       </div>
-      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:7px;">
         <div class="teacher-badge">👩‍🏫 Cô Nguyễn Thị Chung • Zalo: 0967087749</div>
-        <button type="button" id="soundBtn" class="btn-3d btn-neutral btn-sm" onclick="toggleSound()">🔊 Âm thanh: BẬT</button>
+        <button type="button" id="bgmBtn" class="btn-3d btn-blue btn-sm" onclick="toggleBGM()">🎵 Nhạc nền: TẮT</button>
+        <button type="button" id="soundBtn" class="btn-3d btn-neutral btn-sm" onclick="toggleSound()">🔊 SFX: BẬT</button>
       </div>
     </header>
 
@@ -313,7 +321,7 @@
           <div>
             <h1 class="hero-title">🍄 Giải Cứu Công Chúa Từ Vựng (151–200)!</h1>
             <p class="hero-desc">
-              Chinh phục <strong>50 câu hỏi áp dụng thực tế</strong> (di sản, lịch sử, du lịch &amp; đời sống) với cả <strong>thứ tự câu và đáp án A, B, C, D đều được xáo trộn ngẫu nhiên</strong> kèm giải thích chi tiết!
+              Chinh phục <strong>50 câu hỏi áp dụng thực tế</strong> với giao diện Mario mới siêu dễ thương, <strong>nhạc nền 8-bit vui nhộn</strong> và cả <strong>thứ tự câu + đáp án A, B, C, D đều được đảo ngẫu nhiên</strong>!
             </p>
             <div class="input-row">
               <div class="field-group">
@@ -333,11 +341,45 @@
               🛡️ <strong>Chống gian lận:</strong> Thoát màn hình/chuyển tab tối đa <strong>3 lần</strong> (lần 3 tự thu bài).
             </div>
             <button type="button" class="btn-3d btn-red" style="font-size:1.1rem; padding:13px 26px;" onclick="startExam()">
-              🍄 BẮT ĐẦU PHIÊU LƯU
+              🍄 BẮT ĐẦU PHIÊU LƯU (CÓ NHẠC)
             </button>
           </div>
           <div class="mario-box">
-            <div class="mario-emoji">🏃‍♂️</div>
+            <!-- Mario SVG Dễ Thương -->
+            <svg class="mario-svg-big" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <!-- Mũ đỏ -->
+              <path d="M22 34 C22 14, 78 14, 78 34 Z" fill="#e11d48" stroke="#7f1d1d" stroke-width="3"/>
+              <path d="M18 32 L84 32 C88 32 88 39 80 39 L18 39 Z" fill="#be123c" stroke="#7f1d1d" stroke-width="2.5"/>
+              <circle cx="50" cy="24" r="9" fill="#fff"/>
+              <text x="50" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#e11d48" font-family="Arial">M</text>
+              <!-- Tóc & Tai -->
+              <rect x="20" y="39" width="10" height="14" rx="4" fill="#78350f"/>
+              <rect x="70" y="39" width="10" height="14" rx="4" fill="#78350f"/>
+              <circle cx="20" cy="49" r="6" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+              <circle cx="80" cy="49" r="6" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+              <!-- Khuôn mặt -->
+              <ellipse cx="50" cy="49" rx="24" ry="20" fill="#fed7aa" stroke="#9a3412" stroke-width="2.5"/>
+              <!-- Mắt -->
+              <ellipse cx="42" cy="44" rx="3.5" ry="5" fill="#1e293b"/>
+              <ellipse cx="58" cy="44" rx="3.5" ry="5" fill="#1e293b"/>
+              <circle cx="43" cy="42.5" r="1.4" fill="#fff"/>
+              <circle cx="59" cy="42.5" r="1.4" fill="#fff"/>
+              <!-- Ria mép -->
+              <path d="M35 55 Q42 50 50 55 Q58 50 65 55 Q60 61 50 58 Q40 61 35 55 Z" fill="#451a03"/>
+              <!-- Mũi to dễ thương -->
+              <ellipse cx="50" cy="51" rx="8" ry="6" fill="#fdba74" stroke="#9a3412" stroke-width="2"/>
+              <!-- Áo đỏ & Yếm xanh -->
+              <rect x="28" y="67" width="44" height="22" rx="8" fill="#e11d48" stroke="#7f1d1d" stroke-width="2.5"/>
+              <path d="M34 68 H66 V90 H34 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+              <circle cx="40" cy="74" r="3.5" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+              <circle cx="60" cy="74" r="3.5" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+              <!-- Găng tay trắng -->
+              <circle cx="24" cy="74" r="7" fill="#fff" stroke="#475569" stroke-width="2"/>
+              <circle cx="76" cy="74" r="7" fill="#fff" stroke="#475569" stroke-width="2"/>
+              <!-- Giày nâu -->
+              <ellipse cx="38" cy="92" rx="10" ry="6" fill="#78350f"/>
+              <ellipse cx="62" cy="92" rx="10" ry="6" fill="#78350f"/>
+            </svg>
             <div class="mario-caption">Ăn đủ 50 đồng xu vàng để về lâu đài điểm 10! 🏰⭐</div>
           </div>
         </div>
@@ -346,7 +388,7 @@
 
     <!-- GAME -->
     <section id="gameScreen" class="screen">
-      <div class="mario-arena">
+      <div class="mario-arena" id="marioArena">
         <div class="m-cloud" style="left:12%;">☁️</div>
         <div class="m-cloud" style="left:60%; top:18px; animation-duration:22s;">☁️</div>
         <div class="m-brick-row">
@@ -356,7 +398,28 @@
         </div>
         <div class="m-pipe"></div>
         <div class="m-castle">🏰</div>
-        <div class="m-hero" id="marioHero">🏃‍♂️</div>
+        <!-- Mario SVG chạy trên đường -->
+        <div class="m-hero" id="marioHero">
+          <svg viewBox="0 0 100 100" width="58" height="58" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 34 C22 14, 78 14, 78 34 Z" fill="#e11d48" stroke="#7f1d1d" stroke-width="3.5"/>
+            <path d="M18 32 L84 32 C88 32 88 39 80 39 L18 39 Z" fill="#be123c" stroke="#7f1d1d" stroke-width="2.5"/>
+            <circle cx="50" cy="24" r="9" fill="#fff"/>
+            <text x="50" y="28" text-anchor="middle" font-size="11" font-weight="900" fill="#e11d48" font-family="Arial">M</text>
+            <ellipse cx="50" cy="49" rx="24" ry="20" fill="#fed7aa" stroke="#9a3412" stroke-width="3"/>
+            <ellipse cx="42" cy="44" rx="3.5" ry="5" fill="#1e293b"/>
+            <ellipse cx="58" cy="44" rx="3.5" ry="5" fill="#1e293b"/>
+            <path d="M35 55 Q42 50 50 55 Q58 50 65 55 Q60 61 50 58 Q40 61 35 55 Z" fill="#451a03"/>
+            <ellipse cx="50" cy="51" rx="8" ry="6" fill="#fdba74" stroke="#9a3412" stroke-width="2.2"/>
+            <rect x="28" y="67" width="44" height="22" rx="8" fill="#e11d48" stroke="#7f1d1d" stroke-width="3"/>
+            <path d="M34 68 H66 V90 H34 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+            <circle cx="40" cy="74" r="3.5" fill="#facc15"/>
+            <circle cx="60" cy="74" r="3.5" fill="#facc15"/>
+            <circle cx="24" cy="74" r="7" fill="#fff" stroke="#475569" stroke-width="2"/>
+            <circle cx="76" cy="74" r="7" fill="#fff" stroke="#475569" stroke-width="2"/>
+            <ellipse cx="38" cy="92" rx="10" ry="6" fill="#78350f"/>
+            <ellipse cx="62" cy="92" rx="10" ry="6" fill="#78350f"/>
+          </svg>
+        </div>
         <div class="arena-info">
           <span>WORLD 151-200 (<span id="doneTop">0</span>/50)</span>
           <span>🪙 Xu vàng: <strong id="coinTop">0</strong></span>
@@ -521,7 +584,6 @@
       return copy;
     }
 
-    // Đảo cả câu hỏi VÀ vị trí đáp án A, B, C, D
     function prepareShuffledQuestions(list) {
       return shuffleArray(list).map((item, idx) => {
         const correctText = item.options[item.answer];
@@ -546,6 +608,106 @@
       }).catch(() => {});
     }
 
+    // ===== HỆ THỐNG ÂM THANH & NHẠC NỀN 8-BIT MARIO =====
+    let soundOn = true;
+    let bgmOn = false;
+    let bgmTimer = null;
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playTone(freq, start, dur, type = "square", vol = 0.06) {
+      const ctx = getAudioCtx();
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = type;
+      o.frequency.setValueAtTime(freq, ctx.currentTime + start);
+      g.gain.setValueAtTime(vol, ctx.currentTime + start);
+      g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + start + dur);
+      o.connect(g);
+      g.connect(ctx.destination);
+      o.start(ctx.currentTime + start);
+      o.stop(ctx.currentTime + start + dur);
+    }
+
+    // Tiếng ăn xu Mario (B5 -> E6)
+    function playCoinSound() {
+      if (!soundOn) return;
+      try {
+        playTone(988, 0, 0.08, "square", 0.08);
+        playTone(1319, 0.08, 0.22, "square", 0.08);
+      } catch (e) {}
+    }
+
+    // Tiếng trượt / đụng nấm
+    function playWrongSound() {
+      if (!soundOn) return;
+      try {
+        playTone(300, 0, 0.12, "sawtooth", 0.08);
+        playTone(220, 0.12, 0.18, "sawtooth", 0.08);
+      } catch (e) {}
+    }
+
+    // Tiếng thắng màn (Fanfare)
+    function playWinFanfare() {
+      if (!soundOn) return;
+      try {
+        const notes = [523, 659, 784, 1046];
+        notes.forEach((f, idx) => playTone(f, idx * 0.11, 0.22, "square", 0.08));
+      } catch (e) {}
+    }
+
+    // Nhạc nền 8-bit vui nhộn lặp lại
+    const MELODY = [
+      [659, 0.14], [659, 0.14], [0, 0.14], [659, 0.14],
+      [0, 0.14], [523, 0.14], [659, 0.14], [0, 0.14],
+      [784, 0.26], [0, 0.26], [392, 0.26], [0, 0.26]
+    ];
+    let melodyIdx = 0;
+
+    function runBGMLoop() {
+      if (!bgmOn) return;
+      const [freq, dur] = MELODY[melodyIdx];
+      if (freq > 0) {
+        try { playTone(freq, 0, dur * 0.85, "triangle", 0.04); } catch (e) {}
+      }
+      melodyIdx = (melodyIdx + 1) % MELODY.length;
+      bgmTimer = setTimeout(runBGMLoop, dur * 1000);
+    }
+
+    function toggleBGM() {
+      bgmOn = !bgmOn;
+      document.getElementById("bgmBtn").textContent = bgmOn ? "🎵 Nhạc nền: BẬT" : "🎵 Nhạc nền: TẮT";
+      if (bgmOn) {
+        melodyIdx = 0;
+        runBGMLoop();
+      } else {
+        if (bgmTimer) clearTimeout(bgmTimer);
+      }
+    }
+
+    function toggleSound() {
+      soundOn = !soundOn;
+      document.getElementById("soundBtn").textContent = soundOn ? "🔊 SFX: BẬT" : "🔇 SFX: TẮT";
+    }
+
+    function showCoinPop() {
+      const arena = document.getElementById("marioArena");
+      const hero = document.getElementById("marioHero");
+      const pop = document.createElement("div");
+      pop.className = "coin-pop";
+      pop.textContent = "+1 🪙";
+      pop.style.left = hero.style.left || "3%";
+      pop.style.bottom = "70px";
+      arena.appendChild(pop);
+      setTimeout(() => pop.remove(), 700);
+    }
+
+    // ===== LOGIC BÀI THI =====
     let QUESTIONS = [];
     let currentIdx = 0;
     let userAnswers = [];
@@ -556,26 +718,6 @@
     let examActive = false;
     let violationCount = 0;
     let lastViolationTime = 0;
-    let soundOn = true;
-    let audioCtx = null;
-
-    function toggleSound() {
-      soundOn = !soundOn;
-      document.getElementById("soundBtn").textContent = soundOn ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
-    }
-    function playBeep(freq = 600, dur = 0.06) {
-      if (!soundOn) return;
-      try {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === "suspended") audioCtx.resume();
-        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
-        o.frequency.value = freq;
-        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
-        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
-        o.connect(g); g.connect(audioCtx.destination);
-        o.start(); o.stop(audioCtx.currentTime + dur);
-      } catch (e) {}
-    }
 
     function showScreen(id) {
       document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
@@ -588,13 +730,14 @@
       const cls = document.getElementById("studentClass").value.trim();
       if (!name || !cls) {
         document.getElementById("homeError").classList.add("show");
-        playBeep(260, 0.14);
+        playWrongSound();
         return;
       }
       document.getElementById("homeError").classList.remove("show");
 
-      QUESTIONS = prepareShuffledQuestions(ORIGINAL_QUESTIONS);
+      if (!bgmOn) toggleBGM(); // Tự bật nhạc vui khi bắt đầu
 
+      QUESTIONS = prepareShuffledQuestions(ORIGINAL_QUESTIONS);
       currentIdx = 0;
       userAnswers = new Array(QUESTIONS.length).fill(null);
       coins = 0;
@@ -639,7 +782,7 @@
       lastViolationTime = now;
       violationCount++;
       updateCheatHUD();
-      playBeep(260, 0.2);
+      playWrongSound();
       if (violationCount >= 3) {
         document.getElementById("cheatModal").classList.remove("show");
         finalizeExam("cheat");
@@ -695,6 +838,7 @@
       hero.classList.remove("jump", "hit");
       void hero.offsetWidth;
       hero.classList.add(isOk ? "jump" : "hit");
+      if (isOk) showCoinPop();
       setTimeout(() => hero.classList.remove("jump", "hit"), 550);
     }
 
@@ -705,11 +849,10 @@
 
       if (choiceIdx === q.answer) {
         coins++;
-        playBeep(880, 0.08);
-        setTimeout(() => playBeep(1180, 0.09), 70);
+        playCoinSound();
         animateMario(true);
       } else {
-        playBeep(220, 0.2);
+        playWrongSound();
         animateMario(false);
       }
       renderQuestion();
@@ -777,6 +920,8 @@
     function finalizeExam(reason) {
       examActive = false;
       if (timerInterval) clearInterval(timerInterval);
+      if (bgmOn) toggleBGM();
+      playWinFanfare();
       closeSubmitModal(); closeCheatModal();
 
       const score10 = ((coins / QUESTIONS.length) * 10).toFixed(1).replace(/\.0$/, "");
