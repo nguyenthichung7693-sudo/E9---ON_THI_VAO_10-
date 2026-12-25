@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐴 CỜ CÁ NGỰA TỪ VỰNG 100–150 (51 CÂU) – MS. CHUNG</title>
+  <style>
+    :root {
+      --board-bg: #fef9c3;
+      --red: #dc2626;
+      --blue: #2563eb;
+      --green: #16a34a;
+      --yellow: #eab308;
+      --card: rgba(255, 255, 255, 0.97);
+      --text: #0f172a;
+      --shadow: 0 12px 28px rgba(15, 23, 42, 0.2);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: linear-gradient(135deg, #fee2e2 0%, #fef9c3 33%, #dcfce7 66%, #dbeafe 100%);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 40px;
+      overflow-x: hidden;
+    }
+
+    .app-container { position: relative; z-index: 2; max-width: 1020px; margin: 0 auto; padding: 14px; }
+
+    .top-header {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 12px 18px;
+      box-shadow: var(--shadow);
+      border: 3px solid #f59e0b;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 48px; height: 48px; flex-shrink: 0; border-radius: 14px;
+      background: linear-gradient(135deg, #ef4444, #f59e0b);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; box-shadow: 0 3px 0 #991b1b;
+    }
+    .brand-title { font-size: clamp(1.05rem, 2.2vw, 1.42rem); font-weight: 900; color: #b91c1c; line-height: 1.2; }
+    .brand-sub { font-size: 0.85rem; font-weight: 700; color: #475569; }
+    .teacher-badge {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      border: 2px solid #d97706; color: #78350f;
+      padding: 6px 12px; border-radius: 12px; font-size: 0.85rem; font-weight: 800;
+    }
+
+    .btn-3d {
+      border: none; border-radius: 14px; padding: 11px 20px;
+      font-size: 0.96rem; font-weight: 800; cursor: pointer; color: #fff;
+      transition: transform 0.1s ease, filter 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-family: inherit;
+    }
+    .btn-3d:active:not(:disabled) { transform: translateY(3px); }
+    .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-red { background: linear-gradient(180deg, #ef4444, #dc2626); box-shadow: 0 4px 0 #991b1b; }
+    .btn-blue { background: linear-gradient(180deg, #3b82f6, #1d4ed8); box-shadow: 0 4px 0 #1e3a8a; }
+    .btn-green { background: linear-gradient(180deg, #22c55e, #15803d); box-shadow: 0 4px 0 #14532d; }
+    .btn-neutral { background: linear-gradient(180deg, #f8fafc, #cbd5e1); color: #0f172a; box-shadow: 0 4px 0 #64748b; }
+    .btn-sm { padding: 7px 12px; font-size: 0.85rem; border-radius: 11px; }
+
+    .screen { display: none; animation: popIn 0.25s ease; }
+    .screen.active { display: block; }
+    @keyframes popIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--card); border-radius: 22px; padding: 22px;
+      box-shadow: var(--shadow); border: 3px solid #fde68a;
+    }
+
+    /* HOME */
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 20px; align-items: center; }
+    @media (max-width: 780px) { .hero-grid { grid-template-columns: 1fr; text-align: center; } }
+    .hero-title { font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-weight: 900; color: #b91c1c; line-height: 1.2; margin-bottom: 10px; }
+    .hero-desc { font-size: 1rem; color: #334155; font-weight: 600; line-height: 1.5; margin-bottom: 14px; }
+
+    .input-row { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 10px; margin-bottom: 12px; }
+    @media (max-width: 600px) { .input-row { grid-template-columns: 1fr; } }
+    .field-group label { display: block; font-size: 0.85rem; font-weight: 800; color: #b91c1c; margin-bottom: 4px; text-align: left; }
+    .field-input {
+      width: 100%; padding: 11px 13px; border-radius: 12px; border: 2.5px solid #fcd34d;
+      font-size: 1rem; font-weight: 700; outline: none;
+    }
+    .field-input:focus { border-color: #dc2626; background: #fffbeb; }
+
+    .rule-note {
+      background: #fef2f2; border: 2px dashed #dc2626; color: #991b1b;
+      padding: 10px 13px; border-radius: 12px; font-size: 0.88rem; font-weight: 700;
+      margin-bottom: 14px; text-align: left; line-height: 1.5;
+    }
+    .inline-error {
+      display: none; background: #fee2e2; color: #991b1b; border: 2px solid #dc2626;
+      padding: 8px 12px; border-radius: 11px; font-weight: 800; font-size: 0.88rem; margin-bottom: 10px; text-align: left;
+    }
+    .inline-error.show { display: block; }
+
+    .horse-box {
+      background: linear-gradient(135deg, #fee2e2, #fef3c7, #dcfce7, #dbeafe);
+      border-radius: 20px; padding: 20px; border: 3px solid #f59e0b; text-align: center;
+      box-shadow: inset 0 -8px 18px rgba(185, 28, 28, 0.12);
+    }
+    .horse-emoji { font-size: 4.5rem; display: inline-block; animation: gallop 1.2s infinite ease-in-out; }
+    @keyframes gallop { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
+    .horse-caption {
+      background: rgba(255,255,255,0.94); color: #78350f; border-radius: 12px;
+      padding: 8px 10px; font-size: 0.88rem; font-weight: 800; margin-top: 8px;
+    }
+
+    /* LUDO BOARD TRACK */
+    .track-wrap {
+      background: linear-gradient(90deg, #ef4444 0%, #f59e0b 33%, #22c55e 66%, #3b82f6 100%);
+      border-radius: 18px; padding: 12px 16px; border: 3px solid #fff;
+      box-shadow: var(--shadow); margin-bottom: 12px; color: #fff;
+    }
+    .track-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      font-size: 0.88rem; font-weight: 900; margin-bottom: 8px; gap: 8px;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.35);
+    }
+    .track-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .track-badge {
+      background: rgba(255,255,255,0.22); border: 1.5px solid #fff;
+      padding: 4px 12px; border-radius: 999px; font-size: 0.86rem;
+    }
+    .track-lane {
+      position: relative; height: 34px; background: rgba(255,255,255,0.92);
+      border-radius: 999px; border: 2px solid #78350f; overflow: hidden;
+      display: flex; align-items: center; padding: 0 12px;
+    }
+    .track-fill {
+      position: absolute; left: 0; top: 0; bottom: 0; width: 0%;
+      background: repeating-linear-gradient(45deg, #fde047, #fde047 10px, #f59e0b 10px, #f59e0b 20px);
+      border-radius: 999px; transition: width 0.35s ease;
+    }
+    .track-horse {
+      position: absolute; top: 50%; left: 1%; transform: translateY(-50%) scaleX(-1);
+      font-size: 1.55rem; transition: left 0.35s ease; z-index: 3;
+    }
+    .track-finish {
+      position: absolute; right: 10px; font-size: 1.25rem; z-index: 2;
+    }
+
+    /* HUD */
+    .hud-bar {
+      background: var(--card); border-radius: 16px; padding: 10px 14px;
+      box-shadow: var(--shadow); border: 2px solid #fcd34d;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px;
+    }
+    .hud-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 5px; padding: 6px 11px;
+      border-radius: 999px; font-weight: 900; font-size: 0.86rem; border: 2px solid #cbd5e1; background: #f8fafc;
+    }
+    .stat-timer { background: #fef3c7; border-color: #d97706; color: #78350f; min-width: 100px; justify-content: center; }
+    .stat-timer.danger { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+    .stat-step { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+    .stat-done { background: #dbeafe; border-color: #2563eb; color: #1e3a8a; }
+    .stat-cheat { background: #ecfdf5; border-color: #10b981; color: #065f46; }
+    .stat-cheat.warn { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+    .stat-cheat.danger { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+
+    /* QUESTION CARD */
+    .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .q-stage-tag { padding: 4px 12px; border-radius: 999px; font-weight: 900; font-size: 0.82rem; color: #fff; background: linear-gradient(90deg, #dc2626, #ea580c); }
+    .q-number { font-weight: 900; color: #475569; font-size: 0.94rem; }
+    .q-text {
+      font-size: clamp(1.06rem, 2vw, 1.28rem); font-weight: 800; color: #0f172a; line-height: 1.5;
+      margin-bottom: 14px; padding: 14px 16px; background: #fffbeb; border-radius: 14px; border-left: 6px solid #dc2626;
+    }
+
+    .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+    @media (max-width: 650px) { .options-grid { grid-template-columns: 1fr; } }
+    .opt-btn {
+      background: linear-gradient(180deg, #ffffff, #f8fafc); border: 2.5px solid #cbd5e1;
+      box-shadow: 0 3px 0 #94a3b8; border-radius: 14px; padding: 12px 14px;
+      font-size: 1rem; font-weight: 700; color: #1e293b; cursor: pointer;
+      display: flex; align-items: center; gap: 10px; text-align: left; font-family: inherit;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: #f59e0b; background: #fef9c3; }
+    .opt-btn:disabled { cursor: not-allowed; opacity: 0.95; }
+    .opt-btn.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; box-shadow: 0 3px 0 #15803d; }
+    .opt-btn.wrong { background: #fee2e2; border-color: #dc2626; color: #991b1b; box-shadow: 0 3px 0 #b91c1c; }
+    .opt-letter {
+      width: 34px; height: 34px; border-radius: 10px; background: #dc2626;
+      color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0;
+    }
+    .opt-btn:nth-child(2) .opt-letter { background: #2563eb; }
+    .opt-btn:nth-child(3) .opt-letter { background: #16a34a; }
+    .opt-btn:nth-child(4) .opt-letter { background: #d97706; }
+    .opt-btn.correct .opt-letter { background: #16a34a; }
+    .opt-btn.wrong .opt-letter { background: #dc2626; }
+
+    .feedback-banner {
+      display: none; border-radius: 13px; padding: 14px 16px; font-weight: 700; font-size: 0.95rem;
+      margin-bottom: 12px; line-height: 1.55;
+    }
+    .feedback-banner.show { display: block; animation: popIn 0.2s ease; }
+    .feedback-banner.ok { background: #dcfce7; border: 2px solid #16a34a; color: #14532d; }
+    .feedback-banner.no { background: #fee2e2; border: 2px solid #dc2626; color: #991b1b; }
+    .exp-box {
+      margin-top: 8px; padding: 9px 12px; background: rgba(255,255,255,0.88);
+      border-radius: 10px; font-size: 0.91rem; color: #1e293b; border-left: 4px solid #0284c7;
+    }
+
+    .q-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+
+    .nav-panel { margin-top: 14px; padding-top: 12px; border-top: 2px dashed #fcd34d; }
+    .nav-title { font-size: 0.84rem; font-weight: 800; color: #475569; margin-bottom: 8px; }
+    .nav-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+    .nav-dot {
+      width: 34px; height: 34px; border-radius: 9px; border: 2px solid #cbd5e1; background: #fff;
+      font-weight: 800; font-size: 0.82rem; cursor: pointer; color: #334155; font-family: inherit;
+    }
+    .nav-dot.ok { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+    .nav-dot.no { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+    .nav-dot.current { outline: 3px solid #2563eb; transform: scale(1.08); }
+
+    /* RESULT CARD */
+    .score-card {
+      background: #fff; border-radius: 20px; border: 3px solid #dc2626; padding: 22px 20px;
+      max-width: 640px; margin: 0 auto 20px; box-shadow: var(--shadow); text-align: center;
+    }
+    .score-card-head { font-size: 0.84rem; font-weight: 800; color: #b91c1c; text-transform: uppercase; margin-bottom: 4px; }
+    .score-card-title { font-size: 1.35rem; font-weight: 900; color: #0f172a; margin-bottom: 3px; }
+    .score-card-time { font-size: 0.84rem; color: #64748b; font-weight: 600; margin-bottom: 14px; }
+    .big-score { font-size: 3.2rem; font-weight: 900; color: #dc2626; line-height: 1; margin-bottom: 6px; }
+    .big-score span { font-size: 1.3rem; color: #64748b; }
+    .rank-badge {
+      display: inline-block; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b;
+      padding: 4px 13px; border-radius: 999px; font-weight: 800; font-size: 0.88rem; margin-bottom: 14px;
+    }
+    .score-info-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1.5px solid #e2e8f0;
+      border-bottom: 1.5px solid #e2e8f0; text-align: left; margin-bottom: 14px;
+    }
+    .score-info-item { padding: 9px 10px; font-size: 0.9rem; border-bottom: 1px solid #f1f5f9; }
+    .score-info-item strong { color: #475569; display: block; font-size: 0.75rem; text-transform: uppercase; }
+    .score-info-item span { font-weight: 800; color: #0f172a; }
+    .sheet-status {
+      background: #dcfce7; border: 2px solid #16a34a; color: #14532d;
+      padding: 10px 12px; border-radius: 11px; font-weight: 800; font-size: 0.92rem; line-height: 1.45;
+    }
+
+    .review-controls { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .filter-btn { padding: 6px 13px; border-radius: 999px; border: 2px solid #cbd5e1; background: #fff; font-weight: 800; font-size: 0.85rem; cursor: pointer; font-family: inherit; }
+    .filter-btn.active { background: #dc2626; color: #fff; border-color: #dc2626; }
+    .review-item { background: #f8fafc; border: 2px solid #e2e8f0; border-left: 5px solid #16a34a; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+    .review-item.wrong { border-left-color: #dc2626; background: #fef2f2; }
+    .review-q { font-weight: 800; color: #0f172a; margin-bottom: 5px; font-size: 0.96rem; line-height: 1.4; }
+    .review-ans { font-size: 0.89rem; font-weight: 700; margin-bottom: 5px; }
+    .review-exp { font-size: 0.88rem; color: #1e293b; background: rgba(255,255,255,0.9); padding: 8px 11px; border-radius: 8px; line-height: 1.5; border-left: 3px solid #0284c7; }
+
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.72); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
+    .modal-overlay.show { display: flex; }
+    .modal-box { background: #fff; border-radius: 20px; max-width: 420px; width: 100%; padding: 22px; text-align: center; box-shadow: var(--shadow); border: 4px solid #f59e0b; }
+    .modal-title { font-size: 1.25rem; font-weight: 900; color: #b91c1c; margin-bottom: 8px; }
+    .modal-desc { font-size: 0.95rem; color: #334155; line-height: 1.5; margin-bottom: 16px; font-weight: 600; }
+    .modal-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+    .footer-credit { text-align: center; color: #78350f; font-weight: 800; margin-top: 18px; font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-icon">🐴</div>
+        <div>
+          <div class="brand-title">CỜ CÁ NGỰA TỪ VỰNG 100 – 150</div>
+          <div class="brand-sub">51 câu ngẫu nhiên • Giải thích chi tiết • Tự gửi điểm</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+        <div class="teacher-badge">👩‍🏫 Cô Nguyễn Thị Chung • Zalo: 0967087749</div>
+        <button type="button" id="soundBtn" class="btn-3d btn-neutral btn-sm" onclick="toggleSound()">🔊 Âm thanh: BẬT</button>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section id="homeScreen" class="screen active">
+      <div class="card">
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">🎲 Phi Ngựa Về Đích (100–150)!</h1>
+            <p class="hero-desc">
+              Ôn tập trọn bộ <strong>51 từ vựng (từ 100 đến 150)</strong> gồm cả kiểm tra <strong>nghĩa tiếng Việt</strong> và <strong>áp dụng vào câu</strong>, kèm <strong>giải thích chi tiết</strong> (từ loại, cấu trúc, đồng nghĩa/trái nghĩa, ví dụ).
+            </p>
+            <div class="input-row">
+              <div class="field-group">
+                <label for="studentName">👤 Họ và tên học sinh *</label>
+                <input type="text" id="studentName" class="field-input" placeholder="Ví dụ: Nguyễn Minh Anh" />
+              </div>
+              <div class="field-group">
+                <label for="studentClass">🏫 Lớp *</label>
+                <input type="text" id="studentClass" class="field-input" placeholder="Ví dụ: 9A1" />
+              </div>
+            </div>
+            <div id="homeError" class="inline-error">⚠️ Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi xuất chuồng!</div>
+            <div class="rule-note">
+              ⚠️ <strong>Luật Cờ Cá Ngựa:</strong> Thời gian <strong>45 phút</strong> • Mỗi câu chỉ chọn <strong>1 lần duy nhất</strong> (không sửa lại).<br>
+              ✅ Trả lời <strong>ĐÚNG: Ngựa tiến +1 ô về đích</strong> • ❌ Trả lời <strong>SAI: Đứng im tại chỗ</strong> (hiện đáp án &amp; giải thích chi tiết).<br>
+              📊 <strong>Tự động nộp điểm:</strong> Kết quả tự động gửi thẳng về Google Sheets của cô Chung.<br>
+              🛡️ <strong>Chống gian lận:</strong> Thoát màn hình/chuyển tab tối đa <strong>3 lần</strong> (lần 3 tự thu bài).
+            </div>
+            <button type="button" class="btn-3d btn-red" style="font-size:1.1rem; padding:13px 26px;" onclick="startExam()">
+              🎲 XUẤT CHUỒNG &amp; BẮT ĐẦU
+            </button>
+          </div>
+          <div class="horse-box">
+            <div class="horse-emoji">🐎</div>
+            <div class="horse-caption">Tung xúc xắc – Phi nhanh 51 ô về chuồng đích điểm 10! 🏆</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="gameScreen" class="screen">
+      <div class="track-wrap">
+        <div class="track-header">
+          <span>🎲 BÀN CỜ CÁ NGỰA (Đã đi: <span id="doneTop">0</span>/51 ô)</span>
+          <div class="track-badges">
+            <span class="track-badge">🐎 Tiến được: <strong id="stepTop">0</strong> ô</span>
+          </div>
+        </div>
+        <div class="track-lane">
+          <div class="track-fill" id="trackFill"></div>
+          <div class="track-horse" id="trackHorse">🐎</div>
+          <div class="track-finish">🏁</div>
+        </div>
+      </div>
+
+      <div class="hud-bar">
+        <div class="hud-stats">
+          <div class="stat-pill stat-timer" id="timerPill">⏱️ <span id="timerVal">45:00</span></div>
+          <div class="stat-pill stat-step">🐎 Tiến ô: <span id="stepCount">0</span></div>
+          <div class="stat-pill stat-done">✅ Đã làm: <span id="doneCount">0</span>/51</div>
+          <div class="stat-pill stat-cheat" id="cheatPill">⚠️ Thoát: <span id="cheatCount">0</span>/3</div>
+        </div>
+        <button type="button" class="btn-3d btn-red btn-sm" onclick="openSubmitModal()">🏁 Về chuồng &amp; Nộp điểm</button>
+      </div>
+
+      <div class="card">
+        <div class="q-header">
+          <div class="q-stage-tag" id="qTag">🎲 CỜ CÁ NGỰA</div>
+          <div class="q-number" id="qNumber">Câu 1 / 51</div>
+        </div>
+        <div class="q-text" id="qText"></div>
+        <div class="options-grid" id="optionsGrid"></div>
+        <div class="feedback-banner" id="feedbackBanner"></div>
+
+        <div class="q-footer">
+          <button type="button" class="btn-3d btn-neutral" id="prevBtn" onclick="prevQuestion()">⬅️ Câu trước</button>
+          <span style="font-weight:700; color:#64748b; font-size:0.86rem;">Mỗi câu chỉ chọn 1 lần (không sửa lại)</span>
+          <button type="button" class="btn-3d btn-green" id="nextBtn" onclick="nextQuestion()">Câu tiếp ➡️</button>
+        </div>
+
+        <div class="nav-panel">
+          <div class="nav-title">🗺️ Danh sách câu hỏi (Xanh: Tiến +1 ô • Đỏ: Đứng im):</div>
+          <div class="nav-grid" id="navGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="resultScreen" class="screen">
+      <div class="score-card">
+        <div class="score-card-head">🐴 Phiếu Thành Tích – Cờ Cá Ngựa Từ Vựng (100 – 150)</div>
+        <div class="score-card-title" id="resTitle">Hoàn thành chặng đua</div>
+        <div class="score-card-time" id="resTimestamp">--/--/---- --:--</div>
+        <div class="big-score"><span id="resScore10" style="font-size:3.2rem; color:#dc2626;">0</span><span> / 10</span></div>
+        <div class="rank-badge" id="resRank">Hoàn thành</div>
+        <div class="score-info-grid">
+          <div class="score-info-item"><strong>Họ và tên</strong><span id="resName">--</span></div>
+          <div class="score-info-item"><strong>Lớp</strong><span id="resClass">--</span></div>
+          <div class="score-info-item"><strong>🐎 Số ô tiến được (Đúng)</strong><span id="resSteps">0 / 51 ô</span></div>
+          <div class="score-info-item"><strong>Thời gian làm bài</strong><span id="resDuration">00:00</span></div>
+          <div class="score-info-item"><strong>Số lần thoát màn hình</strong><span id="resViolations">0 / 3 lần</span></div>
+          <div class="score-info-item"><strong>Trạng thái nộp điểm</strong><span>Đã gửi Google Sheets</span></div>
+        </div>
+        <div class="sheet-status">
+          ✅ Điểm của em đã được <strong>tự động gửi về bảng điểm của cô Nguyễn Thị Chung</strong>! Không cần chụp ảnh gửi Zalo nữa.
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:18px;">
+        <button type="button" class="btn-3d btn-blue" onclick="restartExam()">🔄 Đua lại (Đảo đề mới)</button>
+      </div>
+
+      <div class="card">
+        <h2 style="font-size:1.25rem; font-weight:900; color:#b91c1c; margin-bottom:10px;">📘 Tổng hợp đáp án &amp; Giải thích chi tiết</h2>
+        <div class="review-controls">
+          <button type="button" class="filter-btn active" id="flt-all" onclick="filterReview('all')">Tất cả (51)</button>
+          <button type="button" class="filter-btn" id="flt-wrong" onclick="filterReview('wrong')">Câu sai / Bỏ trống</button>
+          <button type="button" class="filter-btn" id="flt-correct" onclick="filterReview('correct')">Câu đúng (+1 ô)</button>
+        </div>
+        <div id="reviewContainer"></div>
+      </div>
+    </section>
+
+    <div class="footer-credit">🐴 Cờ Cá Ngựa Từ Vựng 100–150 • GV phụ trách: Cô Nguyễn Thị Chung (Zalo: 0967087749)</div>
+  </div>
+
+  <!-- MODALS -->
+  <div class="modal-overlay" id="submitModal">
+    <div class="modal-box">
+      <div class="modal-title">🐴 Xác nhận về chuồng &amp; nộp điểm?</div>
+      <div class="modal-desc" id="submitModalDesc"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-3d btn-neutral" onclick="closeSubmitModal()">Đua tiếp</button>
+        <button type="button" class="btn-3d btn-green" onclick="finalizeExam('manual')">Nộp bài ngay</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-overlay" id="cheatModal">
+    <div class="modal-box">
+      <div class="modal-title">⚠️ Cảnh báo thoát màn hình!</div>
+      <div class="modal-desc" id="cheatModalDesc"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-3d btn-red" onclick="closeCheatModal()">Tôi đã hiểu &amp; Quay lại</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbz-o2OnhNRY3__3IHZIZTpP8ZaKav9W0JkBgyhePxwgzT2p2ZFiPjpwc1eNYfzlCSpOmw/exec";
+    const EXAM_NAME = "E9 - Cờ cá ngựa từ vựng 100-150";
+
+    const ORIGINAL_QUESTIONS = [
+      { tag: "ÁP DỤNG", q: "Please pay ______ to the teacher's instructions.", options: ["attention", "distraction", "priority", "calendar"], answer: 0, exp: "<b>pay attention to sth/sb</b>: chú ý, tập trung vào cái gì/ai. Danh từ <i>attention</i> (n): sự chú ý. <br><i>VD:</i> Pay attention to road signs. (Hãy chú ý biển báo giao thông.)" },
+      { tag: "NGHĨA", q: "What does “balance” mean?", options: ["sự cân bằng", "sự xao nhãng", "người nổi tiếng", "kế hoạch"], answer: 0, exp: "<b>balance</b> (n/v): sự cân bằng / làm cân bằng. <br><i>Cụm hay gặp:</i> keep a balance between study and rest (giữ cân bằng giữa học và nghỉ)." },
+      { tag: "ÁP DỤNG", q: "Getting enough sleep helps your ______ work better.", options: ["brain", "temple", "monument", "duty"], answer: 0, exp: "<b>brain</b> (n): bộ não. <br><i>VD:</i> Exercise is good for both your body and your brain. (Tập thể dục tốt cho cả cơ thể lẫn não bộ.)" },
+      { tag: "ÁP DỤNG", q: "New technology can ______ big changes in education.", options: ["bring about", "sign out", "get rid of", "hand in"], answer: 0, exp: "<b>bring about</b> (phr.v) = cause: mang lại, gây ra (sự thay đổi, kết quả). <br><i>VD:</i> Good habits bring about success. (Thói quen tốt mang lại thành công.)" },
+      { tag: "NGHĨA", q: "What does “calendar” mean?", options: ["lịch (bảng ngày tháng)", "tượng đài", "di sản", "não bộ"], answer: 0, exp: "<b>calendar</b> (n): lịch (ghi ngày tháng, kế hoạch). <br><i>VD:</i> Mark the exam date on your calendar. (Đánh dấu ngày thi trên lịch của bạn.)" },
+      { tag: "ÁP DỤNG", q: "Many teenagers admire that famous pop singer as a ______.", options: ["celebrity", "priority", "complex", "duty"], answer: 0, exp: "<b>celebrity</b> (n): người nổi tiếng (ca sĩ, diễn viên...). <br><i>Số nhiều:</i> celebrities." },
+      { tag: "ÁP DỤNG", q: "Turn off your phone so you can ______ your homework.", options: ["concentrate on", "sign up", "bring about", "make up for"], answer: 0, exp: "<b>concentrate on sth/V-ing</b> = focus on: tập trung vào. <br><i>VD:</i> I can't concentrate on reading with this noise." },
+      { tag: "NGHĨA", q: "“Consistent” is the OPPOSITE of ______.", options: ["varying", "physical", "national", "optimistic"], answer: 0, exp: "<b>consistent</b> (adj): kiên định, nhất quán, ổn định ≠ <b>varying</b> (adj): thay đổi, biến đổi khác nhau." },
+      { tag: "NGHĨA", q: "What is the NOUN form of “consistent”, meaning “tính nhất quán, kiên trì”?", options: ["consistency", "concentrate", "celebrity", "complexity"], answer: 0, exp: "<b>consistency</b> (n): tính nhất quán, sự kiên trì đều đặn. <br><i>Ghi nhớ:</i> consistent (adj) → consistency (n)." },
+      { tag: "ÁP DỤNG", q: "If you feel sick for days, you should ______ a doctor.", options: ["consult", "contain", "divide", "pray"], answer: 0, exp: "<b>consult</b> (v): hỏi ý kiến, tham khảo (bác sĩ, chuyên gia, từ điển). <br><i>VD:</i> Consult a dictionary if you don't know the word." },
+      { tag: "ÁP DỤNG", q: "Fresh vegetables ______ lots of vitamins and minerals.", options: ["contain", "overcome", "praise", "improve"], answer: 0, exp: "<b>contain</b> (v): chứa đựng, bao gồm bên trong. <br><i>VD:</i> Junk food contains too much fat and sugar." },
+      { tag: "ÁP DỤNG", q: "She learned how to ______ stress before important exams.", options: ["deal with", "hand in", "sign in", "divide into"], answer: 0, exp: "<b>deal with</b> = cope with / solve: đối phó với, giải quyết (vấn đề, căng thẳng)." },
+      { tag: "ÁP DỤNG", q: "Loud music is a big ______ when I am trying to study.", options: ["distraction", "priority", "heritage", "rest"], answer: 0, exp: "<b>distraction</b> (n): điều gây xao nhãng, mất tập trung. <br><i>Động từ:</i> distract (v)." },
+      { tag: "NGHĨA", q: "“Divide into” has the same meaning as ______.", options: ["separate into / split into", "bring about", "make up for", "succeed in"], answer: 0, exp: "<b>divide into = separate into = split into</b>: chia ra, tách thành (nhiều phần/nhóm)." },
+      { tag: "ÁP DỤNG", q: "Making a to-do list helps you work more ______.", options: ["efficiently", "religious", "mental", "national"], answer: 0, exp: "<b>efficiently</b> (adv): một cách hiệu quả, năng suất (bổ nghĩa cho động từ <i>work</i>)." },
+      { tag: "NGHĨA", q: "What does “function” mean?", options: ["chức năng / hoạt động", "sự chú ý", "ngôi đền", "đồ ăn vặt"], answer: 0, exp: "<b>function</b> (n): chức năng, công dụng; (v): hoạt động. <br><i>VD:</i> What is the function of this button?" },
+      { tag: "ÁP DỤNG", q: "It is hard to ______ bad habits like staying up late.", options: ["get rid of", "concentrate on", "give priority to", "plan to"], answer: 0, exp: "<b>get rid of</b> (phr.v): loại bỏ, từ bỏ (thói quen xấu, rác thải, vấn đề)." },
+      { tag: "ÁP DỤNG", q: "With your help, I finally ______ the difficult exam.", options: ["got through", "signed out", "handed in", "divided into"], answer: 0, exp: "<b>get through</b> (phr.v): vượt qua (kỳ thi, giai đoạn khó khăn) hoặc liên lạc qua điện thoại." },
+      { tag: "ÁP DỤNG", q: "Students must ______ their essays by Friday morning.", options: ["hand in", "get rid of", "bring about", "sign up"], answer: 0, exp: "<b>hand in</b> = submit: nộp (bài tập, báo cáo). <br><i>Phân biệt:</i> hand out (phát ra)." },
+      { tag: "NGHĨA", q: "What does “improve” mean?", options: ["cải thiện, nâng cao", "chia nhỏ", "cầu nguyện", "đăng xuất"], answer: 0, exp: "<b>improve</b> (v): cải thiện, tiến bộ. <br><i>Danh từ:</i> improvement (n): sự cải thiện." },
+      { tag: "ÁP DỤNG", q: "Eating too much ______ like chips and soda is bad for your health.", options: ["junk food", "well-balanced", "heritage", "productivity"], answer: 0, exp: "<b>junk food</b> (n): đồ ăn vặt, thức ăn nhanh kém lành mạnh." },
+      { tag: "ÁP DỤNG", q: "You should exercise daily to ______ a healthy weight.", options: ["maintain", "consult", "pray", "split"], answer: 0, exp: "<b>maintain</b> (v): duy trì, giữ vững. <br><i>VD:</i> maintain good health (duy trì sức khỏe tốt)." },
+      { tag: "ÁP DỤNG", q: "He worked extra hours to ______ the time he missed yesterday.", options: ["make up for", "get rid of", "sign in", "bring about"], answer: 0, exp: "<b>make up for</b> (phr.v): đền bù, bù đắp cho (lỗi lầm, thời gian bị mất)." },
+      { tag: "ÁP DỤNG", q: "Relaxing music is good for your ______ health.", options: ["mental", "religious", "dusty", "national"], answer: 0, exp: "<b>mental</b> (adj): thuộc về tinh thần, trí óc. <br><i>Cặp từ hay đi cùng:</i> mental and physical health (sức khỏe tinh thần và thể chất)." },
+      { tag: "ÁP DỤNG", q: "She stays ______ even when facing big challenges.", options: ["optimistic", "religious", "national", "dusty"], answer: 0, exp: "<b>optimistic</b> (adj): lạc quan, tích cực. <br><i>Trái nghĩa:</i> pessimistic (bi quan)." },
+      { tag: "ÁP DỤNG", q: "Never give up; you can ______ all difficulties if you try hard.", options: ["overcome", "contain", "sign out", "praise"], answer: 0, exp: "<b>overcome</b> (v): vượt qua (khó khăn, nỗi sợ, trở ngại). <br><i>BQT:</i> overcome - overcame - overcome." },
+      { tag: "ÁP DỤNG", q: "Playing sports regularly improves your ______ strength.", options: ["physical", "mental", "religious", "annual"], answer: 0, exp: "<b>physical</b> (adj): thuộc về thể chất, cơ thể. <br><i>VD:</i> physical exercise (bài tập thể dục thể chất)." },
+      { tag: "ÁP DỤNG", q: "We plan ______ Da Nang next summer holiday.", options: ["to visit", "visiting", "visit", "visited"], answer: 0, exp: "Cấu trúc: <b>plan to V</b>: lên kế hoạch, dự định làm gì." },
+      { tag: "NGHĨA", q: "What does “praise” mean?", options: ["khen ngợi, ca ngợi", "cầu nguyện", "đăng ký", "từ bỏ"], answer: 0, exp: "<b>praise</b> (v/n): khen ngợi / lời khen. <br><i>Cấu trúc:</i> praise sb for sth (khen ai vì điều gì)." },
+      { tag: "ÁP DỤNG", q: "People go to temples to ______ for good health and peace.", options: ["pray", "praise", "sign out", "divide"], answer: 0, exp: "<b>pray</b> (v): cầu nguyện (<i>pray for sth</i>). <br><i>Tránh nhầm:</i> praise (khen ngợi) ≠ pray (cầu nguyện)." },
+      { tag: "ÁP DỤNG", q: "You need to ______ the most important tasks first.", options: ["prioritise", "contain", "distract", "split"], answer: 0, exp: "<b>prioritise</b> (v): ưu tiên, sắp xếp thứ tự ưu tiên (Anh-Mỹ: prioritize)." },
+      { tag: "NGHĨA", q: "What does “priority” mean?", options: ["sự ưu tiên, việc ưu tiên hàng đầu", "sự xao nhãng", "năng suất", "di sản"], answer: 0, exp: "<b>priority</b> (n): sự ưu tiên. <br><i>VD:</i> Safety is our top priority. (An toàn là ưu tiên hàng đầu của chúng tôi.)" },
+      { tag: "ÁP DỤNG", q: "She always gives priority ______ studying before exams.", options: ["to", "on", "in", "at"], answer: 0, exp: "Cấu trúc: <b>give priority to V-ing / sth</b>: dành sự ưu tiên cho việc gì/cái gì." },
+      { tag: "NGHĨA", q: "What does “productivity” mean?", options: ["năng suất, hiệu suất làm việc", "trách nhiệm", "khu phức hợp", "tôn giáo"], answer: 0, exp: "<b>productivity</b> (n): năng suất. <br><i>Tính từ:</i> productive (năng suất, hiệu quả)." },
+      { tag: "ÁP DỤNG", q: "Today was very ______; I finished all my homework before dinner.", options: ["productive", "varying", "religious", "itchy"], answer: 0, exp: "<b>productive</b> (adj): có năng suất cao, làm được nhiều việc hiệu quả." },
+      { tag: "ÁP DỤNG", q: "Remember to ______ of your account when using a public computer.", options: ["sign out", "sign up", "hand in", "bring about"], answer: 0, exp: "<b>sign out</b> = log out: đăng xuất (thoát khỏi tài khoản)." },
+      { tag: "NGHĨA", q: "“Sign up” is closest in meaning to ______.", options: ["register", "sign out", "get rid of", "make up for"], answer: 0, exp: "<b>sign up = register</b>: đăng ký (khóa học, câu lạc bộ, tài khoản)." },
+      { tag: "ÁP DỤNG", q: "Enter your username and password to ______ to the website.", options: ["sign in", "sign out", "hand in", "get through"], answer: 0, exp: "<b>sign in</b> = log in: đăng nhập vào hệ thống/tài khoản." },
+      { tag: "ÁP DỤNG", q: "He succeeded ______ winning the first prize in the English contest.", options: ["in", "on", "at", "with"], answer: 0, exp: "Cấu trúc: <b>succeed in + V-ing / N</b>: thành công trong việc gì." },
+      { tag: "ÁP DỤNG", q: "A ______ diet includes vegetables, fruits, protein, and grains.", options: ["well-balanced", "national", "religious", "varying"], answer: 0, exp: "<b>well-balanced</b> (adj): cân bằng tốt (thường dùng cho chế độ ăn/cuộc sống)." },
+      { tag: "ÁP DỤNG", q: "You need to ______ to speak English fluently every day.", options: ["make an effort", "sign out", "get rid of", "hand in"], answer: 0, exp: "Cụm từ cố định: <b>make an effort (to V)</b>: nỗ lực, cố gắng làm gì." },
+      { tag: "NGHĨA", q: "What does “duty” mean?", options: ["nghĩa vụ, trách nhiệm", "sự nghỉ ngơi", "khu phức hợp", "ngôi đền"], answer: 0, exp: "<b>duty</b> (n): bổn phận, nghĩa vụ, trách nhiệm. <br><i>VD:</i> It is our duty to protect the environment." },
+      { tag: "ÁP DỤNG", q: "We completed every ______ on the list before noon.", options: ["task", "temple", "heritage", "celebrity"], answer: 0, exp: "<b>task</b> (n): nhiệm vụ, công việc được giao." },
+      { tag: "ÁP DỤNG", q: "After two hours of studying, take a short ______.", options: ["rest", "duty", "complex", "monument"], answer: 0, exp: "<b>take a rest</b>: nghỉ ngơi. <i>rest</i> (n/v): sự nghỉ ngơi / nghỉ ngơi." },
+      { tag: "NGHĨA", q: "What does “project” mean?", options: ["dự án, đề án", "lịch", "đồ ăn vặt", "tượng đài"], answer: 0, exp: "<b>project</b> (n): dự án, bài tập lớn theo nhóm." },
+      { tag: "ÁP DỤNG", q: "Tourists visited an ancient ______ on top of the mountain.", options: ["temple", "calendar", "brain", "distraction"], answer: 0, exp: "<b>temple</b> (n): ngôi đền, miếu thờ." },
+      { tag: "NGHĨA", q: "What does “complex” (noun) mean?", options: ["khu phức hợp, quần thể", "ngôi đền", "sự ưu tiên", "năng suất"], answer: 0, exp: "<b>complex</b> (n): quần thể, khu phức hợp (nhiều tòa nhà/công trình chung 1 khu). <br><i>VD:</i> sports complex (khu liên hợp thể thao)." },
+      { tag: "ÁP DỤNG", q: "Tet and Christmas are important traditional and ______ celebrations in many families.", options: ["religious", "well-balanced", "productive", "varying"], answer: 0, exp: "<b>religious</b> (adj): thuộc về tôn giáo. <br><i>Danh từ:</i> religion (n): tôn giáo." },
+      { tag: "ÁP DỤNG", q: "The city built a stone ______ to honor national heroes.", options: ["monument", "calendar", "junk food", "task"], answer: 0, exp: "<b>monument</b> (n): tượng đài, đài tưởng niệm, công trình lịch sử." },
+      { tag: "ÁP DỤNG", q: "Ha Long Bay is a famous World Natural ______ site.", options: ["Heritage", "Priority", "Distraction", "Balance"], answer: 0, exp: "<b>heritage</b> (n): di sản (văn hóa, thiên nhiên truyền lại từ thế hệ trước)." },
+      { tag: "NGHĨA", q: "What does “national” mean?", options: ["thuộc về quốc gia, dân tộc", "thuộc về tinh thần", "lạc quan", "năng suất"], answer: 0, exp: "<b>national</b> (adj): thuộc quốc gia, dân tộc. <br><i>VD:</i> national holiday (ngày lễ quốc gia), national park (vườn quốc gia)." }
+    ];
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function sendScoreToSheet(payload) {
+      if (!SHEET_WEBHOOK_URL) return;
+      fetch(SHEET_WEBHOOK_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      }).catch(() => {});
+    }
+
+    let QUESTIONS = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+    let horseSteps = 0;
+    let totalSeconds = 45 * 60;
+    let remainingSeconds = totalSeconds;
+    let timerInterval = null;
+    let examActive = false;
+    let violationCount = 0;
+    let lastViolationTime = 0;
+    let soundOn = true;
+    let audioCtx = null;
+
+    function toggleSound() {
+      soundOn = !soundOn;
+      document.getElementById("soundBtn").textContent = soundOn ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
+    }
+    function playBeep(freq = 600, dur = 0.06) {
+      if (!soundOn) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o.frequency.value = freq;
+        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(); o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function startExam() {
+      const name = document.getElementById("studentName").value.trim();
+      const cls = document.getElementById("studentClass").value.trim();
+      if (!name || !cls) {
+        document.getElementById("homeError").classList.add("show");
+        playBeep(260, 0.14);
+        return;
+      }
+      document.getElementById("homeError").classList.remove("show");
+
+      QUESTIONS = shuffleArray(ORIGINAL_QUESTIONS).map((item, idx) => ({
+        ...item,
+        num: idx + 1
+      }));
+
+      currentIdx = 0;
+      userAnswers = new Array(QUESTIONS.length).fill(null);
+      horseSteps = 0;
+      remainingSeconds = totalSeconds;
+      violationCount = 0;
+      examActive = true;
+      updateCheatHUD();
+      buildNavGrid();
+      updateStats();
+      startTimer();
+      showScreen("gameScreen");
+      renderQuestion();
+    }
+
+    function restartExam() {
+      if (timerInterval) clearInterval(timerInterval);
+      examActive = false;
+      showScreen("homeScreen");
+    }
+
+    function startTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      updateTimerUI();
+      timerInterval = setInterval(() => {
+        if (remainingSeconds > 0) { remainingSeconds--; updateTimerUI(); }
+        else { clearInterval(timerInterval); finalizeExam("timeout"); }
+      }, 1000);
+    }
+    function formatMMSS(sec) {
+      const m = Math.floor(sec / 60), s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+    function updateTimerUI() {
+      document.getElementById("timerVal").textContent = formatMMSS(remainingSeconds);
+      document.getElementById("timerPill").classList.toggle("danger", remainingSeconds <= 300);
+    }
+
+    function registerViolation() {
+      if (!examActive) return;
+      const now = Date.now();
+      if (now - lastViolationTime < 1500) return;
+      lastViolationTime = now;
+      violationCount++;
+      updateCheatHUD();
+      playBeep(260, 0.2);
+      if (violationCount >= 3) {
+        document.getElementById("cheatModal").classList.remove("show");
+        finalizeExam("cheat");
+      } else {
+        document.getElementById("cheatModalDesc").innerHTML =
+          `Hệ thống phát hiện bạn vừa rời màn hình làm bài (<strong>Lần ${violationCount}/3</strong>).<br>Nếu thoát thêm <strong>${3 - violationCount} lần</strong> nữa, bài thi sẽ tự động thu!`;
+        document.getElementById("cheatModal").classList.add("show");
+      }
+    }
+    function updateCheatHUD() {
+      document.getElementById("cheatCount").textContent = violationCount;
+      const pill = document.getElementById("cheatPill");
+      pill.className = "stat-pill stat-cheat";
+      if (violationCount === 1 || violationCount === 2) pill.classList.add("warn");
+      if (violationCount >= 3) pill.classList.add("danger");
+    }
+    function closeCheatModal() { document.getElementById("cheatModal").classList.remove("show"); }
+    document.addEventListener("visibilitychange", () => { if (document.hidden && examActive) registerViolation(); });
+    window.addEventListener("blur", () => { if (examActive) registerViolation(); });
+
+    function buildNavGrid() {
+      const grid = document.getElementById("navGrid");
+      grid.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "nav-dot"; b.id = `nav-${idx}`; b.textContent = q.num;
+        b.onclick = () => { currentIdx = idx; renderQuestion(); };
+        grid.appendChild(b);
+      });
+    }
+
+    function updateStats() {
+      const done = userAnswers.filter(a => a !== null).length;
+      const pct = Math.round((horseSteps / QUESTIONS.length) * 100);
+      document.getElementById("doneCount").textContent = done;
+      document.getElementById("doneTop").textContent = done;
+      document.getElementById("stepCount").textContent = horseSteps;
+      document.getElementById("stepTop").textContent = horseSteps;
+
+      document.getElementById("trackFill").style.width = `${pct}%`;
+      document.getElementById("trackHorse").style.left = `${1 + (horseSteps / QUESTIONS.length) * 89}%`;
+
+      QUESTIONS.forEach((q, idx) => {
+        const el = document.getElementById(`nav-${idx}`);
+        if (!el) return;
+        el.className = "nav-dot";
+        if (userAnswers[idx] !== null) el.classList.add(userAnswers[idx] === q.answer ? "ok" : "no");
+        if (idx === currentIdx) el.classList.add("current");
+      });
+    }
+
+    function selectOption(choiceIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      const q = QUESTIONS[currentIdx];
+      userAnswers[currentIdx] = choiceIdx;
+
+      if (choiceIdx === q.answer) {
+        horseSteps++;
+        playBeep(820, 0.08);
+      } else {
+        playBeep(220, 0.18);
+      }
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const q = QUESTIONS[currentIdx];
+      const picked = userAnswers[currentIdx];
+      const answered = picked !== null;
+
+      document.getElementById("qTag").textContent = q.tag === "NGHĨA" ? "📖 KIỂM TRA NGHĨA" : "✍️ ÁP DỤNG TỪ";
+      document.getElementById("qNumber").textContent = `Câu ${q.num} / ${QUESTIONS.length}`;
+      document.getElementById("qText").innerHTML = `${q.num}. ${q.q}`;
+
+      const grid = document.getElementById("optionsGrid");
+      grid.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+
+      q.options.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "opt-btn";
+        btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>`;
+        if (answered) {
+          btn.disabled = true;
+          if (i === q.answer) btn.classList.add("correct");
+          else if (i === picked && picked !== q.answer) btn.classList.add("wrong");
+        } else {
+          btn.onclick = () => selectOption(i);
+        }
+        grid.appendChild(btn);
+      });
+
+      const fb = document.getElementById("feedbackBanner");
+      if (answered) {
+        if (picked === q.answer) {
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `🎉 Chính xác! Cá ngựa <strong>tiến +1 ô về đích 🐎</strong>!<div class="exp-box">💡 <strong>Giải thích chi tiết:</strong> ${q.exp}</div>`;
+        } else {
+          fb.className = "feedback-banner show no";
+          fb.innerHTML = `❌ Chưa đúng! Ngựa đứng im tại chỗ (không được làm lại câu này). Đáp án đúng là <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong>.<div class="exp-box">💡 <strong>Giải thích chi tiết:</strong> ${q.exp}</div>`;
+        }
+      } else {
+        fb.className = "feedback-banner";
+        fb.innerHTML = "";
+      }
+
+      document.getElementById("prevBtn").disabled = currentIdx === 0;
+      document.getElementById("nextBtn").textContent = currentIdx === QUESTIONS.length - 1 ? "🏁 Về chuồng & Nộp điểm" : "Câu tiếp ➡️";
+      updateStats();
+    }
+
+    function prevQuestion() { if (currentIdx > 0) { currentIdx--; renderQuestion(); } }
+    function nextQuestion() { if (currentIdx < QUESTIONS.length - 1) { currentIdx++; renderQuestion(); } else { openSubmitModal(); } }
+
+    function openSubmitModal() {
+      const unanswered = userAnswers.filter(a => a === null).length;
+      document.getElementById("submitModalDesc").innerHTML = unanswered > 0
+        ? `Bạn còn <strong>${unanswered} câu chưa trả lời</strong>. Bạn có chắc muốn về chuồng và nộp điểm ngay không?`
+        : `Bạn đã trả lời đủ <strong>${QUESTIONS.length}/${QUESTIONS.length} câu</strong>! Nộp bài để gửi điểm cho cô và xem lại giải thích nhé!`;
+      document.getElementById("submitModal").classList.add("show");
+    }
+    function closeSubmitModal() { document.getElementById("submitModal").classList.remove("show"); }
+
+    function finalizeExam(reason) {
+      examActive = false;
+      if (timerInterval) clearInterval(timerInterval);
+      closeSubmitModal(); closeCheatModal();
+
+      const score10 = ((horseSteps / QUESTIONS.length) * 10).toFixed(1).replace(/\.0$/, "");
+      const usedSec = totalSeconds - remainingSeconds;
+      const studentName = document.getElementById("studentName").value.trim() || "Học sinh";
+      const studentClass = document.getElementById("studentClass").value.trim() || "--";
+
+      let title = "🐴 Hoàn thành chặng đua Cờ Cá Ngựa";
+      if (reason === "timeout") title = "Hết 45 phút – Tự động nộp bài";
+      if (reason === "cheat") title = "Vi phạm thoát màn hình (3/3) – Thu bài";
+
+      let rank = "Kỵ sĩ chăm chỉ! 🐴";
+      if (horseSteps >= 46) rank = "Quán quân Cờ Cá Ngựa! 🏆";
+      else if (horseSteps >= 39) rank = "Phi ngựa cực đỉnh! 🥇";
+      else if (horseSteps >= 26) rank = "Hoàn thành tốt! 🥈";
+
+      document.getElementById("resTitle").textContent = title;
+      document.getElementById("resTimestamp").textContent = `Nộp lúc: ${new Date().toLocaleString("vi-VN")}`;
+      document.getElementById("resScore10").textContent = score10;
+      document.getElementById("resRank").textContent = rank;
+      document.getElementById("resName").textContent = studentName;
+      document.getElementById("resClass").textContent = studentClass;
+      document.getElementById("resSteps").textContent = `${horseSteps} / ${QUESTIONS.length} ô`;
+      document.getElementById("resDuration").textContent = formatMMSS(usedSec);
+      document.getElementById("resViolations").textContent = `${violationCount} / 3 lần`;
+
+      sendScoreToSheet({
+        examName: EXAM_NAME,
+        name: studentName,
+        studentClass: studentClass,
+        score: score10,
+        correct: `${horseSteps} / ${QUESTIONS.length}`,
+        duration: formatMMSS(usedSec),
+        violations: `${violationCount} / 3`
+      });
+
+      filterReview("all");
+      showScreen("resultScreen");
+    }
+
+    function filterReview(mode) {
+      ["all", "wrong", "correct"].forEach(m => document.getElementById(`flt-${m}`).classList.toggle("active", m === mode));
+      const box = document.getElementById("reviewContainer");
+      box.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      let count = 0;
+
+      QUESTIONS.forEach((q, idx) => {
+        const picked = userAnswers[idx];
+        const isOk = picked === q.answer;
+        if (mode === "wrong" && isOk) return;
+        if (mode === "correct" && !isOk) return;
+        count++;
+        const d = document.createElement("div");
+        d.className = "review-item" + (isOk ? "" : " wrong");
+        const pickedTxt = picked === null ? "Chưa chọn" : `${letters[picked]}. ${q.options[picked]}`;
+        d.innerHTML = `
+          <div class="review-q">${q.num}. [${q.tag}] ${q.q}</div>
+          <div class="review-ans">Bạn chọn: <span style="color:${isOk ? '#15803d' : '#b91c1c'}">${pickedTxt}</span> | Đáp án đúng: <span style="color:#15803d">${letters[q.answer]}. ${q.options[q.answer]}</span></div>
+          <div class="review-exp">💡 ${q.exp}</div>`;
+        box.appendChild(d);
+      });
+      if (count === 0) box.innerHTML = `<div style="padding:12px; text-align:center; font-weight:700; color:#64748b;">Không có câu nào trong mục này.</div>`;
+    }
+  </script>
+</body>
+</html>
