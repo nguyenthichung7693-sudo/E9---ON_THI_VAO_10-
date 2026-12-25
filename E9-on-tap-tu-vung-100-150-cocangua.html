@@ -280,7 +280,7 @@
         <div class="brand-icon">🐴</div>
         <div>
           <div class="brand-title">CỜ CÁ NGỰA TỪ VỰNG 100 – 150</div>
-          <div class="brand-sub">51 câu ngẫu nhiên • Giải thích chi tiết • Tự gửi điểm</div>
+          <div class="brand-sub">51 câu đảo đề &amp; đáp án • Giải thích chi tiết • Tự gửi điểm</div>
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
@@ -296,7 +296,7 @@
           <div>
             <h1 class="hero-title">🎲 Phi Ngựa Về Đích (100–150)!</h1>
             <p class="hero-desc">
-              Ôn tập trọn bộ <strong>51 từ vựng (từ 100 đến 150)</strong> gồm cả kiểm tra <strong>nghĩa tiếng Việt</strong> và <strong>áp dụng vào câu</strong>, kèm <strong>giải thích chi tiết</strong> (từ loại, cấu trúc, đồng nghĩa/trái nghĩa, ví dụ).
+              Ôn tập trọn bộ <strong>51 từ vựng (từ 100 đến 150)</strong> gồm cả kiểm tra <strong>nghĩa tiếng Việt</strong> và <strong>áp dụng vào câu</strong>. Cả <strong>thứ tự câu hỏi và vị trí đáp án A, B, C, D</strong> đều được đảo ngẫu nhiên!
             </p>
             <div class="input-row">
               <div class="field-group">
@@ -502,6 +502,21 @@
       return copy;
     }
 
+    // Đảo cả câu hỏi VÀ vị trí các đáp án A, B, C, D
+    function prepareShuffledQuestions(list) {
+      return shuffleArray(list).map((item, idx) => {
+        const correctText = item.options[item.answer];
+        const shuffledOptions = shuffleArray(item.options);
+        const newAnswerIdx = shuffledOptions.indexOf(correctText);
+        return {
+          ...item,
+          options: shuffledOptions,
+          answer: newAnswerIdx,
+          num: idx + 1
+        };
+      });
+    }
+
     function sendScoreToSheet(payload) {
       if (!SHEET_WEBHOOK_URL) return;
       fetch(SHEET_WEBHOOK_URL, {
@@ -559,10 +574,7 @@
       }
       document.getElementById("homeError").classList.remove("show");
 
-      QUESTIONS = shuffleArray(ORIGINAL_QUESTIONS).map((item, idx) => ({
-        ...item,
-        num: idx + 1
-      }));
+      QUESTIONS = prepareShuffledQuestions(ORIGINAL_QUESTIONS);
 
       currentIdx = 0;
       userAnswers = new Array(QUESTIONS.length).fill(null);
