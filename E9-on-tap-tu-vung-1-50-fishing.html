@@ -82,6 +82,7 @@
       background: var(--card); border-radius: 22px; padding: 22px;
       box-shadow: var(--shadow); border: 3px solid #e0f2fe;
     }
+    #questionCard { scroll-margin-top: 14px; }
 
     /* HOME */
     .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 20px; align-items: center; }
@@ -239,9 +240,9 @@
     .score-info-item { padding: 9px 10px; font-size: 0.9rem; border-bottom: 1px solid #f1f5f9; }
     .score-info-item strong { color: #475569; display: block; font-size: 0.75rem; text-transform: uppercase; }
     .score-info-item span { font-weight: 800; color: #0f172a; }
-    .zalo-strip {
-      background: #fffbeb; border: 2px dashed #d97706; color: #92400e;
-      padding: 10px 12px; border-radius: 11px; font-weight: 800; font-size: 0.9rem; line-height: 1.45;
+    .sheet-status {
+      background: #dcfce7; border: 2px solid #16a34a; color: #14532d;
+      padding: 10px 12px; border-radius: 11px; font-weight: 800; font-size: 0.92rem; line-height: 1.45;
     }
 
     .review-controls { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
@@ -272,7 +273,7 @@
         <div class="brand-icon">🎣</div>
         <div>
           <div class="brand-title">CÂU CÁ TỪ VỰNG 1 – 50</div>
-          <div class="brand-sub">50 câu ngẫu nhiên • Đúng +1 cá • Sai -1 mồi • Không làm lại</div>
+          <div class="brand-sub">50 câu • Đảo đề &amp; ABCD • Tự động gửi điểm về Google Sheets</div>
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
@@ -288,7 +289,7 @@
           <div>
             <h1 class="hero-title">🐟 Ra Khơi Câu 50 Con Cá!</h1>
             <p class="hero-desc">
-              Ôn tập trọn bộ <strong>50 từ vựng &amp; cụm động từ</strong> (từ <strong>1 đến 50</strong>). Thứ tự câu hỏi sẽ được <strong>tự động đảo ngẫu nhiên</strong> cho mỗi học sinh!
+              Ôn tập trọn bộ <strong>50 từ vựng &amp; cụm động từ</strong> (từ <strong>1 đến 50</strong>). Cả <strong>thứ tự câu hỏi và đáp án A, B, C, D</strong> đều được tự động đảo ngẫu nhiên cho mỗi học sinh!
             </p>
             <div class="input-row">
               <div class="field-group">
@@ -304,7 +305,7 @@
             <div class="rule-note">
               ⚠️ <strong>Luật câu cá:</strong> Thời gian <strong>45 phút</strong> • Bắt đầu với <strong>50 mồi câu</strong>.<br>
               ✅ Trả lời <strong>ĐÚNG: +1 con cá</strong> vào giỏ • ❌ Trả lời <strong>SAI: -1 mồi câu</strong> (khóa câu, không được làm lại).<br>
-              🔀 <strong>Đảo đề tự động:</strong> Mỗi lượt làm bài sẽ có một thứ tự câu khác nhau.<br>
+              📊 <strong>Tự động nộp điểm:</strong> Kết quả tự động gửi thẳng về Google Sheets của cô Chung.<br>
               🛡️ <strong>Chống gian lận:</strong> Thoát màn hình/chuyển tab tối đa <strong>3 lần</strong> (lần 3 tự thu bài).
             </div>
             <button type="button" class="btn-3d btn-coral" style="font-size:1.1rem; padding:13px 26px;" onclick="startExam()">
@@ -345,7 +346,7 @@
         <button type="button" class="btn-3d btn-coral btn-sm" onclick="openSubmitModal()">🏁 Thu cần &amp; Tổng kết</button>
       </div>
 
-      <div class="card">
+      <div class="card" id="questionCard">
         <div class="q-header">
           <div class="q-stage-tag" id="qTag">🎣 CÂU CÁ TỪ VỰNG</div>
           <div class="q-number" id="qNumber">Câu 1 / 50</div>
@@ -383,8 +384,8 @@
           <div class="score-info-item"><strong>Thời gian làm bài</strong><span id="resDuration">00:00</span></div>
           <div class="score-info-item"><strong>Số lần thoát màn hình</strong><span id="resViolations">0 / 3 lần</span></div>
         </div>
-        <div class="zalo-strip">
-          📸 Vui lòng <strong>chụp ảnh màn hình phiếu này</strong> và gửi Zalo <strong>cô Nguyễn Thị Chung (SĐT: 0967087749)</strong> để ghi nhận điểm!
+        <div class="sheet-status">
+          ✅ Điểm của em đã được <strong>tự động gửi về bảng điểm Google Sheets của cô Nguyễn Thị Chung</strong>! Không cần chụp ảnh gửi Zalo nữa.
         </div>
       </div>
 
@@ -428,6 +429,9 @@
   </div>
 
   <script>
+    const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbz-o2OnhNRY3__3IHZIZTpP8ZaKav9W0JkBgyhePxwgzT2p2ZFiPjpwc1eNYfzlCSpOmw/exec";
+    const EXAM_NAME = "E9 - Câu cá từ vựng 1-50";
+
     const ORIGINAL_QUESTIONS = [
       { q: "What does “look around” mean?", options: ["tìm kiếm", "đi dạo/nhìn xung quanh", "quay lại", "chăm sóc"], answer: 1, exp: "<b>look around</b>: nhìn quanh, đi tham quan xung quanh một nơi nào đó." },
       { q: "What does “get on with (sb)” mean?", options: ["hòa hợp với ai", "hết sạch cái gì", "nhắc nhở ai", "gặp phải"], answer: 0, exp: "<b>get on with sb</b>: có mối quan hệ tốt, hòa hợp với ai." },
@@ -481,7 +485,6 @@
       { q: "What is the meaning of “slow”?", options: ["chậm chạp", "nhanh nhẹn", "độc đáo", "chuyên nghiệp"], answer: 0, exp: "<b>slow</b> (adj): chậm, chậm chạp." }
     ];
 
-    // Thuật toán đảo ngẫu nhiên Fisher-Yates
     function shuffleArray(arr) {
       const copy = [...arr];
       for (let i = copy.length - 1; i > 0; i--) {
@@ -489,6 +492,31 @@
         [copy[i], copy[j]] = [copy[j], copy[i]];
       }
       return copy;
+    }
+
+    // Đảo cả thứ tự câu hỏi VÀ vị trí đáp án A, B, C, D
+    function prepareShuffledQuestions(list) {
+      return shuffleArray(list).map((item, idx) => {
+        const correctText = item.options[item.answer];
+        const shuffledOptions = shuffleArray(item.options);
+        const newAnswerIdx = shuffledOptions.indexOf(correctText);
+        return {
+          ...item,
+          options: shuffledOptions,
+          answer: newAnswerIdx,
+          num: idx + 1
+        };
+      });
+    }
+
+    function sendScoreToSheet(payload) {
+      if (!SHEET_WEBHOOK_URL) return;
+      fetch(SHEET_WEBHOOK_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      }).catch(() => {});
     }
 
     let QUESTIONS = [];
@@ -529,6 +557,11 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function scrollToCurrentQuestion() {
+      const card = document.getElementById("questionCard");
+      if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
     function startExam() {
       const name = document.getElementById("studentName").value.trim();
       const cls = document.getElementById("studentClass").value.trim();
@@ -539,11 +572,7 @@
       }
       document.getElementById("homeError").classList.remove("show");
 
-      // Đảo thứ tự câu hỏi ngẫu nhiên cho mỗi lượt làm bài
-      QUESTIONS = shuffleArray(ORIGINAL_QUESTIONS).map((item, idx) => ({
-        ...item,
-        num: idx + 1
-      }));
+      QUESTIONS = prepareShuffledQuestions(ORIGINAL_QUESTIONS);
 
       currentIdx = 0;
       userAnswers = new Array(QUESTIONS.length).fill(null);
@@ -557,7 +586,7 @@
       updateStats();
       startTimer();
       showScreen("gameScreen");
-      renderQuestion();
+      renderQuestion(false);
     }
 
     function restartExam() {
@@ -617,7 +646,7 @@
       QUESTIONS.forEach((q, idx) => {
         const b = document.createElement("button");
         b.type = "button"; b.className = "nav-dot"; b.id = `nav-${idx}`; b.textContent = q.num;
-        b.onclick = () => { currentIdx = idx; renderQuestion(); };
+        b.onclick = () => { currentIdx = idx; renderQuestion(true); };
         grid.appendChild(b);
       });
     }
@@ -656,10 +685,10 @@
         baitCount = Math.max(0, baitCount - 1);
         playBeep(240, 0.16);
       }
-      renderQuestion();
+      renderQuestion(false);
     }
 
-    function renderQuestion() {
+    function renderQuestion(shouldScroll = false) {
       const q = QUESTIONS[currentIdx];
       const picked = userAnswers[currentIdx];
       const answered = picked !== null;
@@ -703,10 +732,11 @@
       document.getElementById("prevBtn").disabled = currentIdx === 0;
       document.getElementById("nextBtn").textContent = currentIdx === QUESTIONS.length - 1 ? "🏁 Thu cần & Tổng kết" : "Câu tiếp ➡️";
       updateStats();
+      if (shouldScroll) scrollToCurrentQuestion();
     }
 
-    function prevQuestion() { if (currentIdx > 0) { currentIdx--; renderQuestion(); } }
-    function nextQuestion() { if (currentIdx < QUESTIONS.length - 1) { currentIdx++; renderQuestion(); } else { openSubmitModal(); } }
+    function prevQuestion() { if (currentIdx > 0) { currentIdx--; renderQuestion(true); } }
+    function nextQuestion() { if (currentIdx < QUESTIONS.length - 1) { currentIdx++; renderQuestion(true); } else { openSubmitModal(); } }
 
     function openSubmitModal() {
       const unanswered = userAnswers.filter(a => a === null).length;
@@ -724,6 +754,8 @@
 
       const score10 = ((fishCount / QUESTIONS.length) * 10).toFixed(1).replace(/\.0$/, "");
       const usedSec = totalSeconds - remainingSeconds;
+      const studentName = document.getElementById("studentName").value.trim() || "Học sinh";
+      const studentClass = document.getElementById("studentClass").value.trim() || "--";
 
       let title = "🎣 Hoàn thành chuyến câu";
       if (reason === "timeout") title = "Hết 45 phút – Tự động thu bài";
@@ -738,12 +770,22 @@
       document.getElementById("resTimestamp").textContent = `Nộp lúc: ${new Date().toLocaleString("vi-VN")}`;
       document.getElementById("resScore10").textContent = score10;
       document.getElementById("resRank").textContent = rank;
-      document.getElementById("resName").textContent = document.getElementById("studentName").value.trim() || "Học sinh";
-      document.getElementById("resClass").textContent = document.getElementById("studentClass").value.trim() || "--";
+      document.getElementById("resName").textContent = studentName;
+      document.getElementById("resClass").textContent = studentClass;
       document.getElementById("resFish").textContent = `${fishCount} / 50 con`;
       document.getElementById("resBait").textContent = `${baitCount} / 50 mồi`;
       document.getElementById("resDuration").textContent = formatMMSS(usedSec);
       document.getElementById("resViolations").textContent = `${violationCount} / 3 lần`;
+
+      sendScoreToSheet({
+        examName: EXAM_NAME,
+        name: studentName,
+        studentClass: studentClass,
+        score: score10,
+        correct: `${fishCount} / ${QUESTIONS.length}`,
+        duration: formatMMSS(usedSec),
+        violations: `${violationCount} / 3`
+      });
 
       filterReview("all");
       showScreen("resultScreen");
