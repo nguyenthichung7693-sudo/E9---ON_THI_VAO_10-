@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌻 PVZ – CHUYÊN ĐỀ CÂU ƯỚC (WISH) 50 CÂU – MS. CHUNG</title>
+  <style>
+    :root {
+      --lawn-1: #4ade80;
+      --lawn-2: #22c55e;
+      --lawn-dark: #15803d;
+      --wood: #78350f;
+      --sun: #facc15;
+      --danger: #dc2626;
+      --card: rgba(255, 253, 244, 0.97);
+      --text: #0f172a;
+      --shadow: 0 12px 28px rgba(20, 83, 45, 0.28);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #166534 0%, #22c55e 45%, #4ade80 78%, #78350f 100%);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 40px;
+      overflow-x: hidden;
+    }
+
+    .app-container { max-width: 1020px; margin: 0 auto; padding: 12px; }
+
+    .top-header {
+      background: linear-gradient(180deg, #fef3c7, #fde68a);
+      border-radius: 18px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow);
+      border: 4px solid #78350f;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-icon {
+      width: 48px; height: 48px; flex-shrink: 0; border-radius: 14px;
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      border: 3px solid #78350f;
+      display: flex; align-items: center; justify-content: center; font-size: 1.8rem;
+    }
+    .brand-title { font-size: clamp(1.02rem, 2.2vw, 1.38rem); font-weight: 900; color: #14532d; line-height: 1.2; }
+    .brand-sub { font-size: 0.82rem; font-weight: 700; color: #78350f; }
+    .teacher-badge {
+      background: #14532d; color: #fef08a; padding: 6px 12px; border-radius: 10px;
+      font-size: 0.82rem; font-weight: 800; border: 2px solid #78350f;
+    }
+
+    .btn-3d {
+      border: 2.5px solid #451a03; border-radius: 12px; padding: 10px 18px;
+      font-size: 0.94rem; font-weight: 900; cursor: pointer; color: #fff;
+      transition: transform 0.1s ease, filter 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-family: inherit;
+    }
+    .btn-3d:active:not(:disabled) { transform: translateY(2px); }
+    .btn-3d:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-green { background: linear-gradient(180deg, #4ade80, #16a34a); box-shadow: 0 3px 0 #14532d; color: #052e16; }
+    .btn-sun { background: linear-gradient(180deg, #fde047, #eab308); box-shadow: 0 3px 0 #854d0e; color: #422006; }
+    .btn-red { background: linear-gradient(180deg, #f87171, #dc2626); box-shadow: 0 3px 0 #7f1d1d; }
+    .btn-wood { background: linear-gradient(180deg, #b45309, #78350f); box-shadow: 0 3px 0 #451a03; }
+    .btn-sm { padding: 6px 12px; font-size: 0.82rem; border-radius: 10px; }
+
+    .screen { display: none; animation: popIn 0.22s ease; }
+    .screen.active { display: block; }
+    @keyframes popIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--card); border-radius: 20px; padding: 20px;
+      box-shadow: var(--shadow); border: 4px solid #78350f;
+    }
+
+    /* HOME */
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 18px; align-items: center; }
+    @media (max-width: 780px) { .hero-grid { grid-template-columns: 1fr; text-align: center; } }
+    .hero-title { font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; color: #14532d; margin-bottom: 8px; }
+    .hero-desc { font-size: 0.96rem; color: #334155; font-weight: 600; line-height: 1.5; margin-bottom: 12px; }
+    .input-row { display: grid; grid-template-columns: 1.4fr 0.8fr; gap: 10px; margin-bottom: 12px; }
+    @media (max-width: 600px) { .input-row { grid-template-columns: 1fr; } }
+    .field-group label { display: block; font-size: 0.84rem; font-weight: 800; color: #14532d; margin-bottom: 4px; text-align: left; }
+    .field-input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 2.5px solid #16a34a; font-size: 1rem; font-weight: 700; outline: none; }
+    .field-input:focus { border-color: #78350f; background: #fefce8; }
+
+    .formula-box {
+      background: #ecfdf5; border: 2px solid #16a34a; border-radius: 12px;
+      padding: 12px 14px; margin-bottom: 12px; text-align: left; font-size: 0.88rem; line-height: 1.55;
+    }
+    .formula-box h3 { color: #14532d; font-size: 0.94rem; margin-bottom: 6px; }
+    .formula-box ul { padding-left: 18px; }
+    .formula-box li { margin-bottom: 4px; }
+
+    .rule-note {
+      background: #fefce8; border: 2px dashed #b45309; color: #713f12;
+      padding: 10px 12px; border-radius: 12px; font-size: 0.86rem; font-weight: 700;
+      margin-bottom: 14px; text-align: left; line-height: 1.5;
+    }
+    .inline-error { display: none; background: #fee2e2; color: #991b1b; border: 2px solid #dc2626; padding: 8px 12px; border-radius: 10px; font-weight: 800; font-size: 0.86rem; margin-bottom: 10px; text-align: left; }
+    .inline-error.show { display: block; }
+    .pvz-box {
+      background: repeating-linear-gradient(90deg, #4ade80, #4ade80 28px, #22c55e 28px, #22c55e 56px);
+      border-radius: 18px; padding: 18px; border: 4px solid #78350f; text-align: center;
+    }
+    .pvz-emojis { font-size: 3.1rem; letter-spacing: 6px; margin-bottom: 6px; }
+
+    /* LAWN BATTLEFIELD */
+    .lawn-arena {
+      position: relative; height: 96px;
+      background: repeating-linear-gradient(90deg, #4ade80 0px, #4ade80 48px, #22c55e 48px, #22c55e 96px);
+      border-radius: 16px; border: 4px solid #78350f;
+      box-shadow: var(--shadow); margin-bottom: 10px; overflow: hidden;
+      display: flex; align-items: center;
+    }
+    .lawn-house { position: absolute; left: 8px; font-size: 2.3rem; z-index: 2; }
+    .lawn-plant { position: absolute; left: 60px; font-size: 2.1rem; z-index: 2; transition: transform 0.2s; }
+    .lawn-plant.shoot { transform: scale(1.22) rotate(-8deg); }
+    .lawn-pea {
+      position: absolute; left: 95px; width: 14px; height: 14px; border-radius: 50%;
+      background: #bef264; border: 2px solid #14532d; opacity: 0; z-index: 3;
+    }
+    .lawn-pea.fire { animation: peaFly 0.45s linear forwards; }
+    @keyframes peaFly { 0% { opacity: 1; left: 95px; } 100% { opacity: 1; left: 88%; } }
+    .lawn-zombie {
+      position: absolute; right: 6%; font-size: 2.35rem; z-index: 2;
+      transition: right 0.4s ease, transform 0.2s ease;
+    }
+    .lawn-zombie.hit { transform: rotate(22deg) scale(0.85); filter: brightness(1.6); }
+    .lawn-status {
+      position: absolute; top: 6px; left: 50%; transform: translateX(-50%);
+      background: rgba(20, 83, 45, 0.85); color: #fef08a; padding: 3px 12px;
+      border-radius: 999px; font-size: 0.78rem; font-weight: 900; white-space: nowrap;
+    }
+
+    /* HUD */
+    .hud-bar {
+      background: #fef3c7; border-radius: 14px; padding: 8px 12px;
+      border: 3px solid #78350f; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px;
+    }
+    .hud-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px;
+      border-radius: 999px; font-weight: 900; font-size: 0.82rem; border: 2px solid #78350f; background: #fff;
+    }
+    .stat-sun { background: #fef08a; color: #422006; }
+    .stat-hp { background: #fee2e2; color: #991b1b; }
+    .stat-timer { background: #e0f2fe; color: #0c4a6e; min-width: 88px; justify-content: center; }
+    .stat-timer.danger { background: #fee2e2; color: #991b1b; }
+    .stat-cheat { background: #dcfce7; color: #14532d; }
+    .stat-cheat.warn { background: #fef3c7; color: #92400e; }
+    .stat-cheat.danger { background: #fee2e2; color: #991b1b; }
+
+    /* QUESTION AREA */
+    #questionCard { scroll-margin-top: 14px; }
+    .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .q-stage-tag { padding: 4px 12px; border-radius: 999px; font-weight: 900; font-size: 0.78rem; color: #fef08a; background: #14532d; border: 2px solid #78350f; }
+    .q-number { font-weight: 900; color: #78350f; font-size: 0.94rem; }
+
+    .q-text {
+      font-size: clamp(1.04rem, 2vw, 1.24rem); font-weight: 800; color: #0f172a; line-height: 1.5;
+      margin-bottom: 12px; padding: 13px 15px; background: #ecfdf5; border-radius: 12px; border-left: 6px solid #16a34a;
+    }
+    .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-bottom: 10px; }
+    @media (max-width: 650px) { .options-grid { grid-template-columns: 1fr; } }
+    .opt-btn {
+      background: #fff; border: 2.5px solid #94a3b8; border-radius: 12px; padding: 11px 13px;
+      font-size: 0.98rem; font-weight: 700; color: #0f172a; cursor: pointer;
+      display: flex; align-items: center; gap: 10px; text-align: left; font-family: inherit;
+      box-shadow: 0 3px 0 #cbd5e1;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: #16a34a; background: #f0fdf4; }
+    .opt-btn:disabled { cursor: not-allowed; opacity: 0.95; }
+    .opt-btn.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; box-shadow: 0 3px 0 #15803d; }
+    .opt-btn.wrong { background: #fee2e2; border-color: #dc2626; color: #991b1b; box-shadow: 0 3px 0 #b91c1c; }
+    .opt-letter {
+      width: 32px; height: 32px; border-radius: 8px; background: #14532d; color: #fef08a;
+      display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0;
+    }
+    .opt-btn.correct .opt-letter { background: #16a34a; color: #fff; }
+    .opt-btn.wrong .opt-letter { background: #dc2626; color: #fff; }
+
+    .feedback-banner {
+      display: none; border-radius: 12px; padding: 12px 14px; font-weight: 700; font-size: 0.93rem;
+      margin-bottom: 10px; line-height: 1.5;
+    }
+    .feedback-banner.show { display: block; animation: popIn 0.2s ease; }
+    .feedback-banner.ok { background: #dcfce7; border: 2px solid #16a34a; color: #14532d; }
+    .feedback-banner.no { background: #fee2e2; border: 2px solid #dc2626; color: #991b1b; }
+    .exp-box {
+      margin-top: 7px; padding: 9px 11px; background: rgba(255,255,255,0.92);
+      border-radius: 8px; font-size: 0.9rem; color: #1e293b; border-left: 4px solid #0284c7;
+      line-height: 1.55;
+    }
+
+    .q-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
+    .nav-panel { margin-top: 12px; padding-top: 10px; border-top: 2px dashed #b45309; }
+    .nav-title { font-size: 0.82rem; font-weight: 800; color: #78350f; margin-bottom: 6px; }
+    .nav-grid { display: flex; flex-wrap: wrap; gap: 5px; }
+    .nav-dot {
+      width: 32px; height: 32px; border-radius: 8px; border: 2px solid #94a3b8; background: #fff;
+      font-weight: 800; font-size: 0.8rem; cursor: pointer; font-family: inherit;
+    }
+    .nav-dot.ok { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+    .nav-dot.no { background: #fee2e2; border-color: #dc2626; color: #991b1b; }
+    .nav-dot.current { outline: 3px solid #eab308; transform: scale(1.08); }
+
+    /* RESULT */
+    .score-card {
+      background: #fefce8; border-radius: 20px; border: 4px solid #78350f; padding: 22px;
+      max-width: 620px; margin: 0 auto 18px; text-align: center; box-shadow: var(--shadow);
+    }
+    .big-score { font-size: 3.2rem; font-weight: 900; color: #15803d; line-height: 1; margin: 8px 0; }
+    .score-info-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); border-top: 2px solid #d97706;
+      border-bottom: 2px solid #d97706; text-align: left; margin: 12px 0;
+    }
+    .score-info-item { padding: 8px 10px; font-size: 0.88rem; border-bottom: 1px solid #fde68a; }
+    .score-info-item strong { color: #78350f; display: block; font-size: 0.72rem; text-transform: uppercase; }
+    .sheet-status { background: #dcfce7; border: 2px solid #16a34a; color: #14532d; padding: 10px; border-radius: 10px; font-weight: 800; font-size: 0.9rem; }
+
+    .review-controls { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .filter-btn { padding: 6px 12px; border-radius: 999px; border: 2px solid #78350f; background: #fff; font-weight: 800; font-size: 0.82rem; cursor: pointer; font-family: inherit; }
+    .filter-btn.active { background: #14532d; color: #fef08a; }
+    .review-item { background: #f8fafc; border: 2px solid #e2e8f0; border-left: 5px solid #16a34a; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+    .review-item.wrong { border-left-color: #dc2626; background: #fef2f2; }
+    .review-q { font-weight: 800; color: #0f172a; margin-bottom: 4px; font-size: 0.94rem; }
+    .review-exp { font-size: 0.86rem; color: #334155; background: #fff; padding: 7px 10px; border-radius: 6px; margin-top: 5px; border-left: 3px solid #16a34a; line-height: 1.5; }
+
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(20, 83, 45, 0.72); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
+    .modal-overlay.show { display: flex; }
+    .modal-box { background: #fefce8; border-radius: 18px; max-width: 480px; width: 100%; padding: 20px; text-align: center; border: 4px solid #78350f; }
+
+    .footer-credit { text-align: center; color: #fef08a; font-weight: 800; margin-top: 16px; font-size: 0.84rem; text-shadow: 0 1px 3px rgba(0,0,0,0.6); }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-icon">🌻</div>
+        <div>
+          <div class="brand-title">PLANTS VS. ZOMBIES – CÂU ƯỚC (WISH)</div>
+          <div class="brand-sub">50 câu ôn thi vào 10 • Đảo đề &amp; ABCD • Giải thích &amp; Từ vựng</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+        <div class="teacher-badge">👩‍🏫 Cô Nguyễn Thị Chung • Zalo: 0967087749</div>
+        <button type="button" class="btn-3d btn-sun btn-sm" onclick="document.getElementById('formulaModal').classList.add('show')">📖 Công thức</button>
+        <button type="button" id="soundBtn" class="btn-3d btn-wood btn-sm" onclick="toggleSound()">🔊 SFX: BẬT</button>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section id="homeScreen" class="screen active">
+      <div class="card">
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">🌻 Chuyên Đề Câu Ước (Wish) – 50 Câu</h1>
+            <p class="hero-desc">
+              Ôn thi vào 10 (đại trà). Cả <strong>thứ tự câu hỏi và đáp án A, B, C, D</strong> đều được đảo ngẫu nhiên. Sau mỗi câu đều có <strong>giải thích dấu hiệu, dịch nghĩa &amp; từ vựng</strong>!
+            </p>
+            <div class="input-row">
+              <div class="field-group">
+                <label for="studentName">👤 Họ và tên học sinh *</label>
+                <input type="text" id="studentName" class="field-input" placeholder="Ví dụ: Nguyễn Minh Anh" />
+              </div>
+              <div class="field-group">
+                <label for="studentClass">🏫 Lớp *</label>
+                <input type="text" id="studentClass" class="field-input" placeholder="Ví dụ: 9A1" />
+              </div>
+            </div>
+            <div id="homeError" class="inline-error">⚠️ Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi bắt đầu!</div>
+
+            <div class="formula-box">
+              <h3>📌 Nhắc lại công thức nhanh:</h3>
+              <ul>
+                <li><strong>Hiện tại (Wish 2):</strong> S + wish(es) + S + <b>V2/ed (be → were) / could + V</b> <em>(now, right now, at present, today, every day...)</em></li>
+                <li><strong>Tương lai (Wish 3):</strong> S + wish(es) + S + <b>would / could + V</b> <em>(tomorrow, next..., soon, in the future, someday, anymore...)</em></li>
+                <li><strong>Quá khứ (Wish 4):</strong> S + wish(es) + S + <b>had + V3/ed / hadn’t + V3/ed</b> <em>(yesterday, last..., this morning, ago, earlier...)</em></li>
+              </ul>
+            </div>
+
+            <div class="rule-note">
+              🌱 <strong>Luật chơi PvZ:</strong> Thời gian <strong>45 phút</strong> • Mỗi câu chọn <strong>1 lần duy nhất</strong>.<br>
+              ✅ <strong>ĐÚNG:</strong> Cây bắn đậu hạ Zombie (+50 ☀️ Mặt Trời, +1 điểm) • ❌ <strong>SAI:</strong> Zombie tiến sát ăn mất <strong>1 🧠 Não</strong>.<br>
+              📊 <strong>Tự động gửi điểm</strong> về Google Sheets của cô Chung • Chống thoát tab tối đa <strong>3 lần</strong>.
+            </div>
+            <button type="button" class="btn-3d btn-green" style="font-size:1.05rem; padding:12px 26px;" onclick="startExam()">
+              🌻 TRỒNG CÂY &amp; BẮT ĐẦU (50 CÂU)
+            </button>
+          </div>
+          <div class="pvz-box">
+            <div class="pvz-emojis">🌻🌱⚡🧟</div>
+            <div style="background:rgba(255,255,255,0.92); padding:8px; border-radius:10px; font-weight:900; color:#14532d; font-size:0.86rem;">
+              CHUYÊN ĐỀ WISH • 50 CÂU MCQs
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="gameScreen" class="screen">
+      <div class="lawn-arena">
+        <div class="lawn-house">🏠</div>
+        <div class="lawn-plant" id="lawnPlant">🌱</div>
+        <div class="lawn-pea" id="lawnPea"></div>
+        <div class="lawn-zombie" id="lawnZombie">🧟</div>
+        <div class="lawn-status" id="lawnStatus">Sẵn sàng bảo vệ ngôi nhà!</div>
+      </div>
+
+      <div class="hud-bar">
+        <div class="hud-stats">
+          <div class="stat-pill stat-timer" id="timerPill">⏱️ <span id="timerVal">45:00</span></div>
+          <div class="stat-pill stat-sun">☀️ <span id="sunCount">0</span></div>
+          <div class="stat-pill stat-hp">🧠 <span id="brainCount">5</span>/5</div>
+          <div class="stat-pill">✅ <span id="doneCount">0</span>/50</div>
+          <div class="stat-pill stat-cheat" id="cheatPill">⚠️ Thoát: <span id="cheatCount">0</span>/3</div>
+        </div>
+        <button type="button" class="btn-3d btn-red btn-sm" onclick="openSubmitModal()">🏁 Nộp bài</button>
+      </div>
+
+      <div class="card" id="questionCard">
+        <div class="q-header">
+          <div class="q-stage-tag" id="qTag">🌻 CÂU ƯỚC (WISH)</div>
+          <div class="q-number" id="qNumber">Câu 1 / 50</div>
+        </div>
+        <div class="q-text" id="qText"></div>
+        <div class="options-grid" id="optionsGrid"></div>
+        <div class="feedback-banner" id="feedbackBanner"></div>
+
+        <div class="q-footer">
+          <button type="button" class="btn-3d btn-wood btn-sm" id="prevBtn" onclick="prevQuestion()">⬅️ Câu trước</button>
+          <span style="font-weight:700; color:#64748b; font-size:0.84rem;">Mỗi câu chỉ chọn 1 lần</span>
+          <button type="button" class="btn-3d btn-green" id="nextBtn" onclick="nextQuestion()">Câu tiếp theo ➡️</button>
+        </div>
+
+        <div class="nav-panel">
+          <div class="nav-title">🗺️ Danh sách 50 câu hỏi (Xanh: Đúng • Đỏ: Sai):</div>
+          <div class="nav-grid" id="navGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULT -->
+    <section id="resultScreen" class="screen">
+      <div class="score-card">
+        <div style="font-size:0.84rem; font-weight:900; color:#15803d; text-transform:uppercase;">🌻 KẾT QUẢ – CHUYÊN ĐỀ CÂU ƯỚC (WISH)</div>
+        <div style="font-size:1.3rem; font-weight:900; color:#0f172a; margin-top:4px;" id="resTitle">Hoàn thành</div>
+        <div style="font-size:0.82rem; color:#64748b;" id="resTimestamp">--/--/----</div>
+        <div class="big-score"><span id="resScore10">0</span><span style="font-size:1.25rem; color:#64748b;"> / 10</span></div>
+        <div class="score-info-grid">
+          <div class="score-info-item"><strong>Họ và tên</strong><span id="resName">--</span></div>
+          <div class="score-info-item"><strong>Lớp</strong><span id="resClass">--</span></div>
+          <div class="score-info-item"><strong>✅ Số câu đúng</strong><span id="resCorrect">0 / 50</span></div>
+          <div class="score-info-item"><strong>☀️ Điểm Mặt Trời</strong><span id="resSun">0</span></div>
+          <div class="score-info-item"><strong>Thời gian</strong><span id="resDuration">00:00</span></div>
+          <div class="score-info-item"><strong>Thoát màn hình</strong><span id="resViolations">0 / 3</span></div>
+        </div>
+        <div class="sheet-status">
+          ✅ Điểm đã được <strong>tự động gửi về Google Sheets của cô Nguyễn Thị Chung</strong>!
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-bottom:16px;">
+        <button type="button" class="btn-3d btn-sun" onclick="restartExam()">🔄 Làm lại (Đảo đề &amp; ABCD mới)</button>
+      </div>
+
+      <div class="card">
+        <h2 style="font-size:1.15rem; font-weight:900; color:#14532d; margin-bottom:10px;">📘 Đáp án, Giải thích chi tiết &amp; Từ vựng</h2>
+        <div class="review-controls">
+          <button type="button" class="filter-btn active" id="flt-all" onclick="filterReview('all')">Tất cả (50)</button>
+          <button type="button" class="filter-btn" id="flt-wrong" onclick="filterReview('wrong')">Câu sai / Bỏ trống</button>
+          <button type="button" class="filter-btn" id="flt-correct" onclick="filterReview('correct')">Câu đúng</button>
+        </div>
+        <div id="reviewContainer"></div>
+      </div>
+    </section>
+
+    <div class="footer-credit">🌻 Plants vs. Zombies – Chuyên đề Câu Ước (Wish) • Cô Nguyễn Thị Chung (Zalo: 0967087749)</div>
+  </div>
+
+  <!-- MODALS -->
+  <div class="modal-overlay" id="formulaModal">
+    <div class="modal-box" style="text-align:left;">
+      <div style="font-size:1.15rem; font-weight:900; color:#14532d; margin-bottom:8px; text-align:center;">📖 CÔNG THỨC &amp; DẤU HIỆU WISH</div>
+      <div style="font-size:0.9rem; line-height:1.6; color:#1e293b; margin-bottom:14px;">
+        <p><strong>1. Hiện tại (Wish 2):</strong> S + wish(es) + S + <b>V2/ed (be → were) / could + V</b><br><em>Dấu hiệu:</em> now, right now, at present, at the moment, today, every day, hoặc vế sau ở hiện tại đơn.</p><br>
+        <p><strong>2. Tương lai (Wish 3):</strong> S + wish(es) + S + <b>would / could + V</b><br><em>Dấu hiệu:</em> tomorrow, next week/month/Monday/June, soon, in the future, someday, anymore (phàn nàn).</p><br>
+        <p><strong>3. Quá khứ (Wish 4):</strong> S + wish(es) + S + <b>had + V3/ed / hadn’t + V3/ed</b><br><em>Dấu hiệu:</em> yesterday, last..., this morning, two days ago, earlier, hoặc vế sau ở quá khứ đơn.</p>
+      </div>
+      <div style="text-align:center;">
+        <button type="button" class="btn-3d btn-green btn-sm" onclick="document.getElementById('formulaModal').classList.remove('show')">Đã nhớ, đóng lại</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="submitModal">
+    <div class="modal-box">
+      <div style="font-size:1.2rem; font-weight:900; color:#14532d; margin-bottom:8px;">🌻 Xác nhận nộp bài?</div>
+      <div id="submitModalDesc" style="color:#334155; font-weight:600; margin-bottom:14px;"></div>
+      <div style="display:flex; gap:10px; justify-content:center;">
+        <button type="button" class="btn-3d btn-wood btn-sm" onclick="document.getElementById('submitModal').classList.remove('show')">Làm tiếp</button>
+        <button type="button" class="btn-3d btn-green btn-sm" onclick="finalizeExam('manual')">Nộp bài ngay</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-overlay" id="cheatModal">
+    <div class="modal-box">
+      <div style="font-size:1.2rem; font-weight:900; color:#dc2626; margin-bottom:8px;">⚠️ Cảnh báo thoát màn hình!</div>
+      <div id="cheatModalDesc" style="color:#334155; font-weight:600; margin-bottom:14px;"></div>
+      <button type="button" class="btn-3d btn-red btn-sm" onclick="document.getElementById('cheatModal').classList.remove('show')">Quay lại làm bài</button>
+    </div>
+  </div>
+
+  <script>
+    const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbz-o2OnhNRY3__3IHZIZTpP8ZaKav9W0JkBgyhePxwgzT2p2ZFiPjpwc1eNYfzlCSpOmw/exec";
+    const EXAM_NAME = "E9 - Chuyên đề Câu ước (Wish) 50 câu";
+
+    const ORIGINAL_QUESTIONS = [
+      { q: "I wish I ______ taller so that I could play basketball better now.", options: ["am", "was/were", "will be", "have been"], answer: 1, exp: "<b>Dấu hiệu:</b> now & could play → Ước ở hiện tại. Với <i>to be</i> dùng <b>were</b> (hoặc <i>was</i>).<br><b>Dịch:</b> Tôi ước mình cao hơn để bây giờ có thể chơi bóng rổ giỏi hơn.<br><b>Từ vựng:</b> taller (cao hơn), basketball (bóng rổ)." },
+      { q: "Nam wishes he ______ a new laptop at present to study online.", options: ["has", "will have", "had", "is having"], answer: 2, exp: "<b>Dấu hiệu:</b> at present (hiện tại) → Lùi thì has → <b>had</b>.<br><b>Dịch:</b> Nam ước hiện tại cậu ấy có một chiếc laptop mới để học trực tuyến.<br><b>Từ vựng:</b> at present (hiện tại), study online (học trực tuyến)." },
+      { q: "She wishes she ______ swim well, but she is afraid of water.", options: ["can", "could", "will", "may"], answer: 1, exp: "<b>Dấu hiệu:</b> is afraid of (hiện tại đơn) → Lùi thì can → <b>could</b>.<br><b>Dịch:</b> Cô ấy ước mình có thể bơi giỏi, nhưng cô ấy sợ nước.<br><b>Từ vựng:</b> swim well (bơi giỏi), be afraid of (sợ)." },
+      { q: "They wish they ______ near the sea right now so they could go swimming every day.", options: ["live", "lived", "are living", "will live"], answer: 1, exp: "<b>Dấu hiệu:</b> right now → Lùi thì live → <b>lived</b>.<br><b>Dịch:</b> Họ ước ngay lúc này họ sống gần biển để có thể đi bơi mỗi ngày.<br><b>Từ vựng:</b> near the sea (gần biển), go swimming (đi bơi)." },
+      { q: "I wish it ______ raining now because we want to go for a walk.", options: ["stops", "stopped", "will stop", "has stopped"], answer: 1, exp: "<b>Dấu hiệu:</b> now & want → Ước ở hiện tại, dùng <b>stopped</b>.<br><b>Dịch:</b> Tôi ước bây giờ trời tạnh mưa vì chúng tôi muốn đi dạo.<br><b>Từ vựng:</b> stop raining (tạnh mưa), go for a walk (đi dạo)." },
+      { q: "Hoa wishes her parents ______ her go to the concert tomorrow night.", options: ["let", "will let", "would let", "are letting"], answer: 2, exp: "<b>Dấu hiệu:</b> tomorrow night (tối mai) → Ước ở tương lai, dùng <b>would + V</b>.<br><b>Dịch:</b> Hoa ước bố mẹ sẽ cho phép cô ấy đi xem hòa nhạc tối mai.<br><b>Từ vựng:</b> let sb do sth (cho phép ai làm gì), concert (buổi hòa nhạc)." },
+      { q: "I wish I ______ that expensive shirt yesterday; it doesn’t fit me.", options: ["didn’t buy", "hadn’t bought", "wouldn’t buy", "haven’t bought"], answer: 1, exp: "<b>Dấu hiệu:</b> yesterday → Ước trái quá khứ, dùng <b>hadn’t + V3/ed</b>.<br><b>Dịch:</b> Tôi ước hôm qua mình đã không mua chiếc áo đắt tiền đó; nó không vừa với tôi.<br><b>Từ vựng:</b> expensive (đắt tiền), fit (vừa vặn)." },
+      { q: "Minh wishes he ______ speak English fluently at the moment.", options: ["can", "could", "will", "must"], answer: 1, exp: "<b>Dấu hiệu:</b> at the moment → Ước khả năng ở hiện tại, dùng <b>could</b>.<br><b>Dịch:</b> Minh ước lúc này cậu ấy có thể nói tiếng Anh trôi chảy.<br><b>Từ vựng:</b> speak fluently (nói trôi chảy)." },
+      { q: "We wish our school ______ a bigger playground now.", options: ["has", "had", "have", "will have"], answer: 1, exp: "<b>Dấu hiệu:</b> now → Ước ở hiện tại, dùng <b>had</b>.<br><b>Dịch:</b> Chúng tôi ước bây giờ trường mình có sân chơi lớn hơn.<br><b>Từ vựng:</b> playground (sân chơi)." },
+      { q: "Lan wishes she ______ to bed so late last night because she feels tired today.", options: ["didn’t go", "hadn’t gone", "doesn’t go", "won’t go"], answer: 1, exp: "<b>Dấu hiệu:</b> last night → Ước trái quá khứ, dùng <b>hadn’t gone</b>.<br><b>Dịch:</b> Lan ước tối qua mình đã không đi ngủ muộn như vậy.<br><b>Từ vựng:</b> go to bed late (đi ngủ muộn), feel tired (thấy mệt)." },
+      { q: "I wish my brother ______ making noise while I am studying now.", options: ["stops", "would stop", "will stop", "has stopped"], answer: 1, exp: "<b>Dấu hiệu:</b> phàn nàn, mong ai đó ngừng hành động gây khó chịu → <b>would + V</b>.<br><b>Dịch:</b> Tôi ước anh trai ngừng làm ồn khi tôi đang học bài.<br><b>Từ vựng:</b> make noise (làm ồn)." },
+      { q: "Tom wishes he ______ more free time this weekend to visit his grandparents.", options: ["has", "had", "will have", "is having"], answer: 1, exp: "<b>Dấu hiệu:</b> this weekend (ngữ cảnh hiện tại/gần) → Ước ở hiện tại, dùng <b>had</b>.<br><b>Dịch:</b> Tom ước cuối tuần này có nhiều thời gian rảnh hơn để thăm ông bà.<br><b>Từ vựng:</b> free time (thời gian rảnh), grandparents (ông bà)." },
+      { q: "I wish I ______ you the truth earlier, before everything went wrong.", options: ["told", "had told", "tell", "would tell"], answer: 1, exp: "<b>Dấu hiệu:</b> earlier, before everything went wrong → Ước ở quá khứ, dùng <b>had told</b>.<br><b>Dịch:</b> Tôi ước mình đã nói sự thật cho bạn sớm hơn.<br><b>Từ vựng:</b> truth (sự thật), go wrong (trở nên tồi tệ)." },
+      { q: "Mai wishes she ______ so much homework to do tonight.", options: ["doesn’t have", "didn’t have", "won’t have", "hadn’t had"], answer: 1, exp: "<b>Dấu hiệu:</b> tonight (thực tế hiện tại đang có nhiều bài) → phủ định dùng <b>didn’t have</b>.<br><b>Dịch:</b> Mai ước tối nay không phải làm nhiều bài tập về nhà như vậy.<br><b>Từ vựng:</b> homework (bài tập về nhà)." },
+      { q: "The students wish the exam next Monday ______ too difficult.", options: ["isn’t", "won’t be", "wouldn’t be", "wasn’t"], answer: 2, exp: "<b>Dấu hiệu:</b> next Monday → Ước ở tương lai, phủ định dùng <b>wouldn’t be</b>.<br><b>Dịch:</b> Học sinh ước bài kiểm tra thứ Hai tới sẽ không quá khó.<br><b>Từ vựng:</b> difficult (khó)." },
+      { q: "I wish I ______ a bird so I could fly anywhere right now.", options: ["am", "were", "will be", "have been"], answer: 1, exp: "<b>Dấu hiệu:</b> right now & could fly → Với <i>to be</i> dùng <b>were</b>.<br><b>Dịch:</b> Tôi ước mình là một con chim để có thể bay đi bất cứ đâu.<br><b>Từ vựng:</b> bird (con chim), anywhere (bất cứ đâu)." },
+      { q: "Peter wishes he ______ his umbrella yesterday; he got completely wet.", options: ["brought", "had brought", "brings", "would bring"], answer: 1, exp: "<b>Dấu hiệu:</b> yesterday → Ước ở quá khứ, dùng <b>had brought</b>.<br><b>Dịch:</b> Peter ước hôm qua đã mang ô; anh ấy bị ướt sũng rồi.<br><b>Từ vựng:</b> umbrella (cái ô), completely wet (ướt sũng)." },
+      { q: "She wishes her best friend ______ in the same city with her now.", options: ["lives", "lived", "will live", "has lived"], answer: 1, exp: "<b>Dấu hiệu:</b> now → Ước ở hiện tại, dùng <b>lived</b>.<br><b>Dịch:</b> Cô ấy ước bây giờ bạn thân sống cùng thành phố với mình.<br><b>Từ vựng:</b> best friend (bạn thân nhất)." },
+      { q: "I wish the weather ______ nice tomorrow so we can have a picnic.", options: ["is", "will be", "would be", "was"], answer: 2, exp: "<b>Dấu hiệu:</b> tomorrow → Ước ở tương lai, dùng <b>would be</b>.<br><b>Dịch:</b> Tôi ước ngày mai trời đẹp để đi dã ngoại.<br><b>Từ vựng:</b> weather (thời tiết), have a picnic (đi dã ngoại)." },
+      { q: "They wish they ______ the football match on TV last night.", options: ["didn’t miss", "hadn’t missed", "wouldn’t miss", "don’t miss"], answer: 1, exp: "<b>Dấu hiệu:</b> last night → Ước ở quá khứ, phủ định dùng <b>hadn’t missed</b>.<br><b>Dịch:</b> Họ ước tối qua đã không bỏ lỡ trận bóng đá trên TV.<br><b>Từ vựng:</b> miss (bỏ lỡ), football match (trận bóng đá)." },
+      { q: "Phong wishes he ______ a bike to ride to school at present.", options: ["has", "had", "will have", "is having"], answer: 1, exp: "<b>Dấu hiệu:</b> at present → Ước ở hiện tại, dùng <b>had</b>.<br><b>Dịch:</b> Phong ước hiện tại có một chiếc xe đạp đi học.<br><b>Từ vựng:</b> ride to school (đạp xe đi học)." },
+      { q: "I wish I ______ how to play the guitar right now.", options: ["know", "knew", "will know", "have known"], answer: 1, exp: "<b>Dấu hiệu:</b> right now → Lùi thì know → <b>knew</b>.<br><b>Dịch:</b> Tôi ước ngay lúc này mình biết chơi đàn ghi-ta.<br><b>Từ vựng:</b> how to play (cách chơi)." },
+      { q: "My mother wishes I ______ more vegetables every day.", options: ["eat", "ate", "will eat", "am eating"], answer: 1, exp: "<b>Dấu hiệu:</b> every day → Ước ở hiện tại, lùi thì eat → <b>ate</b>.<br><b>Dịch:</b> Mẹ ước mỗi ngày tôi ăn nhiều rau hơn.<br><b>Từ vựng:</b> vegetables (rau củ)." },
+      { q: "We wish we ______ Ha Long Bay during our summer holiday next month.", options: ["visit", "could visit", "visited", "have visited"], answer: 1, exp: "<b>Dấu hiệu:</b> next month → Ước khả năng trong tương lai, dùng <b>could visit</b>.<br><b>Dịch:</b> Chúng tôi ước tháng tới có thể thăm Vịnh Hạ Long.<br><b>Từ vựng:</b> summer holiday (kỳ nghỉ hè)." },
+      { q: "I wish I ______ harder for the midterm test last week.", options: ["studied", "had studied", "study", "would study"], answer: 1, exp: "<b>Dấu hiệu:</b> last week → Ước ở quá khứ, dùng <b>had studied</b>.<br><b>Dịch:</b> Tôi ước tuần trước đã học chăm chỉ hơn cho bài kiểm tra giữa kỳ.<br><b>Từ vựng:</b> midterm test (bài kiểm tra giữa kỳ)." },
+      { q: "Linh wishes she ______ afraid of dogs whenever she sees one on the street.", options: ["isn’t", "weren’t", "won’t be", "hasn’t been"], answer: 1, exp: "<b>Dấu hiệu:</b> sees (hiện tại đơn) → Với <i>to be</i> phủ định dùng <b>weren’t</b>.<br><b>Dịch:</b> Linh ước mình không sợ chó mỗi khi thấy trên đường.<br><b>Từ vựng:</b> whenever (bất cứ khi nào)." },
+      { q: "The farmers wish it ______ soon because the crops are very dry.", options: ["rains", "will rain", "would rain", "rained"], answer: 2, exp: "<b>Dấu hiệu:</b> soon → Ước ở tương lai, dùng <b>would rain</b>.<br><b>Dịch:</b> Nông dân ước trời sớm mưa vì mùa màng đang rất khô hạn.<br><b>Từ vựng:</b> crops (mùa màng), dry (khô hạn)." },
+      { q: "I wish I ______ my keys at home this morning; now I can’t get in.", options: ["didn’t leave", "hadn’t left", "don’t leave", "wouldn’t leave"], answer: 1, exp: "<b>Dấu hiệu:</b> this morning (đã qua) → Ước ở quá khứ, dùng <b>hadn’t left</b>.<br><b>Dịch:</b> Tôi ước sáng nay không để quên chìa khóa ở nhà.<br><b>Từ vựng:</b> leave (để quên), get in (vào trong)." },
+      { q: "Tuan wishes his house ______ closer to his school right now.", options: ["is", "were", "will be", "has been"], answer: 1, exp: "<b>Dấu hiệu:</b> right now → Ước ở hiện tại, dùng <b>were</b>.<br><b>Dịch:</b> Tuấn ước bây giờ nhà cậu ấy gần trường hơn.<br><b>Từ vựng:</b> closer to (gần hơn với)." },
+      { q: "She wishes she ______ enough money to buy that dictionary today.", options: ["has", "had", "will have", "is having"], answer: 1, exp: "<b>Dấu hiệu:</b> today → Ước ở hiện tại, dùng <b>had</b>.<br><b>Dịch:</b> Cô ấy ước hôm nay có đủ tiền mua cuốn từ điển đó.<br><b>Từ vựng:</b> enough money (đủ tiền), dictionary (từ điển)." },
+      { q: "I wish my neighbors ______ loud music late at night anymore.", options: ["don’t play", "won’t play", "wouldn’t play", "didn’t play"], answer: 2, exp: "<b>Dấu hiệu:</b> anymore (phàn nàn) → dùng <b>wouldn’t + V</b>.<br><b>Dịch:</b> Tôi ước hàng xóm không bật nhạc to đêm khuya nữa.<br><b>Từ vựng:</b> neighbors (hàng xóm), loud music (nhạc to)." },
+      { q: "Binh wishes he ______ to the birthday party last Sunday, but he was sick.", options: ["went", "had gone", "goes", "would go"], answer: 1, exp: "<b>Dấu hiệu:</b> last Sunday → Ước ở quá khứ, dùng <b>had gone</b>.<br><b>Dịch:</b> Bình ước Chủ nhật trước đã đi dự tiệc sinh nhật.<br><b>Từ vựng:</b> birthday party (tiệc sinh nhật), sick (bị ốm)." },
+      { q: "They wish they ______ Japanese now so they could understand this manga.", options: ["speak", "spoke", "will speak", "are speaking"], answer: 1, exp: "<b>Dấu hiệu:</b> now & could understand → Lùi thì speak → <b>spoke</b>.<br><b>Dịch:</b> Họ ước bây giờ biết nói tiếng Nhật để hiểu bộ truyện tranh này.<br><b>Từ vựng:</b> Japanese (tiếng Nhật), understand (hiểu)." },
+      { q: "I wish I ______ go back in time to see how people lived in the past.", options: ["can", "could", "will", "may"], answer: 1, exp: "<b>Dấu hiệu:</b> ước khả năng không có thật ở hiện tại → <b>could</b>.<br><b>Dịch:</b> Tôi ước mình có thể quay ngược thời gian.<br><b>Từ vựng:</b> go back in time (quay ngược thời gian)." },
+      { q: "Mary wishes she ______ her glasses on the bus yesterday afternoon.", options: ["didn’t forget", "hadn’t forgotten", "doesn’t forget", "won’t forget"], answer: 1, exp: "<b>Dấu hiệu:</b> yesterday afternoon → Ước ở quá khứ, dùng <b>hadn’t forgotten</b>.<br><b>Dịch:</b> Mary ước chiều qua không để quên kính trên xe buýt.<br><b>Từ vựng:</b> forget (quên), glasses (kính mắt)." },
+      { q: "Our teacher wishes we ______ more attention in class every day.", options: ["pay", "paid", "will pay", "are paying"], answer: 1, exp: "<b>Dấu hiệu:</b> every day → Lùi thì pay → <b>paid</b>.<br><b>Dịch:</b> Giáo viên ước mỗi ngày chúng tôi chú ý nghe giảng hơn.<br><b>Từ vựng:</b> pay attention (chú ý)." },
+      { q: "I wish the traffic in Hanoi ______ less crowded during rush hours at present.", options: ["is", "were", "will be", "has been"], answer: 1, exp: "<b>Dấu hiệu:</b> at present → Ước ở hiện tại, dùng <b>were</b>.<br><b>Dịch:</b> Tôi ước giao thông ở Hà Nội hiện tại bớt đông đúc vào giờ cao điểm.<br><b>Từ vựng:</b> traffic (giao thông), rush hours (giờ cao điểm)." },
+      { q: "He wishes he ______ a doctor in the future to help poor patients.", options: ["becomes", "will become", "would become", "became"], answer: 2, exp: "<b>Dấu hiệu:</b> in the future → Ước ở tương lai, dùng <b>would become</b>.<br><b>Dịch:</b> Cậu ấy ước tương lai sẽ trở thành bác sĩ.<br><b>Từ vựng:</b> poor patients (bệnh nhân nghèo)." },
+      { q: "I wish I ______ to my parents’ advice before making that decision last year.", options: ["listened", "had listened", "listen", "would listen"], answer: 1, exp: "<b>Dấu hiệu:</b> last year → Ước ở quá khứ, dùng <b>had listened</b>.<br><b>Dịch:</b> Tôi ước năm ngoái đã nghe lời khuyên của bố mẹ.<br><b>Từ vựng:</b> advice (lời khuyên), make a decision (quyết định)." },
+      { q: "Nga wishes she ______ so shy when talking to foreigners right now.", options: ["isn’t", "weren’t", "won’t be", "hasn’t been"], answer: 1, exp: "<b>Dấu hiệu:</b> right now → Với <i>to be</i> phủ định dùng <b>weren’t</b>.<br><b>Dịch:</b> Nga ước bây giờ mình không quá rụt rè khi nói chuyện với người nước ngoài.<br><b>Từ vựng:</b> shy (rụt rè), foreigners (người nước ngoài)." },
+      { q: "We wish our vacation ______ longer, but we have to go back to school tomorrow.", options: ["is", "were", "will be", "has been"], answer: 1, exp: "<b>Dấu hiệu:</b> have to go back (hiện tại đơn) → Ước ở hiện tại, dùng <b>were</b>.<br><b>Dịch:</b> Chúng tôi ước kỳ nghỉ của mình dài hơn.<br><b>Từ vựng:</b> vacation (kỳ nghỉ)." },
+      { q: "I wish someone ______ me with this heavy box right now.", options: ["helps", "would help", "will help", "has helped"], answer: 1, exp: "<b>Dấu hiệu:</b> mong người khác giúp đỡ → dùng <b>would help</b>.<br><b>Dịch:</b> Tôi ước có ai đó sẽ giúp tôi bê chiếc hộp nặng này.<br><b>Từ vựng:</b> heavy box (chiếc hộp nặng)." },
+      { q: "Quan wishes he ______ his leg while playing football two days ago.", options: ["didn’t break", "hadn’t broken", "doesn’t break", "wouldn’t break"], answer: 1, exp: "<b>Dấu hiệu:</b> two days ago → Ước ở quá khứ, dùng <b>hadn’t broken</b>.<br><b>Dịch:</b> Quân ước 2 ngày trước không bị gãy chân khi đá bóng.<br><b>Từ vựng:</b> break one’s leg (gãy chân)." },
+      { q: "I wish I ______ a famous singer someday.", options: ["am", "were", "could be", "have been"], answer: 2, exp: "<b>Dấu hiệu:</b> someday (một ngày nào đó – tương lai) → <b>could be</b>.<br><b>Dịch:</b> Tôi ước một ngày nào đó có thể trở thành ca sĩ nổi tiếng.<br><b>Từ vựng:</b> famous singer (ca sĩ nổi tiếng)." },
+      { q: "She wishes her brother ______ so messy in the bedroom at present.", options: ["isn’t", "weren’t", "won’t be", "hasn’t been"], answer: 1, exp: "<b>Dấu hiệu:</b> at present → Với <i>to be</i> phủ định dùng <b>weren’t</b>.<br><b>Dịch:</b> Cô ấy ước anh trai không bừa bộn như vậy trong phòng ngủ.<br><b>Từ vựng:</b> messy (bừa bộn)." },
+      { q: "I wish I ______ your phone number yesterday so I could have called you.", options: ["knew", "had known", "know", "would know"], answer: 1, exp: "<b>Dấu hiệu:</b> yesterday → Ước ở quá khứ, dùng <b>had known</b>.<br><b>Dịch:</b> Tôi ước hôm qua mình biết số điện thoại của bạn.<br><b>Từ vựng:</b> phone number (số điện thoại)." },
+      { q: "They wish the air in their neighborhood ______ fresher now.", options: ["is", "were", "will be", "has been"], answer: 1, exp: "<b>Dấu hiệu:</b> now → Ước ở hiện tại, dùng <b>were</b>.<br><b>Dịch:</b> Họ ước không khí khu phố bây giờ trong lành hơn.<br><b>Từ vựng:</b> air (không khí), fresher (trong lành hơn)." },
+      { q: "I wish the sun ______ soon so we can continue our outdoor game.", options: ["comes out", "will come out", "would come out", "came out"], answer: 2, exp: "<b>Dấu hiệu:</b> soon → Ước ở tương lai, dùng <b>would come out</b>.<br><b>Dịch:</b> Tôi ước mặt trời sớm ló dạng để tiếp tục trò chơi.<br><b>Từ vựng:</b> come out (ló ra), outdoor game (trò chơi ngoài trời)." },
+      { q: "My dad wishes he ______ the old motorbike last month.", options: ["didn’t sell", "hadn’t sold", "doesn’t sell", "wouldn’t sell"], answer: 1, exp: "<b>Dấu hiệu:</b> last month → Ước ở quá khứ, dùng <b>hadn’t sold</b>.<br><b>Dịch:</b> Bố tôi ước tháng trước đã không bán chiếc xe máy cũ.<br><b>Từ vựng:</b> sell (bán), motorbike (xe máy)." },
+      { q: "All of us wish we ______ high scores in the entrance exam to Grade 10 next June.", options: ["get", "will get", "could get", "got"], answer: 2, exp: "<b>Dấu hiệu:</b> next June → Ước đạt được kết quả ở tương lai, dùng <b>could get</b>.<br><b>Dịch:</b> Tất cả chúng tôi ước có thể đạt điểm cao trong kỳ thi vào lớp 10 tháng 6 tới.<br><b>Từ vựng:</b> entrance exam (kỳ thi tuyển sinh)." }
+    ];
+
+    function shuffleArray(arr) {
+      const c = [...arr];
+      for (let i = c.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [c[i], c[j]] = [c[j], c[i]];
+      }
+      return c;
+    }
+
+    function prepareShuffledQuestions(list) {
+      return shuffleArray(list).map((item, idx) => {
+        const correctText = item.options[item.answer];
+        const shuffledOptions = shuffleArray(item.options);
+        return { ...item, options: shuffledOptions, answer: shuffledOptions.indexOf(correctText), num: idx + 1 };
+      });
+    }
+
+    function sendScoreToSheet(payload) {
+      if (!SHEET_WEBHOOK_URL) return;
+      fetch(SHEET_WEBHOOK_URL, {
+        method: "POST", mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      }).catch(() => {});
+    }
+
+    let soundOn = true, audioCtx = null;
+    function toggleSound() {
+      soundOn = !soundOn;
+      document.getElementById("soundBtn").textContent = soundOn ? "🔊 SFX: BẬT" : "🔇 SFX: TẮT";
+    }
+    function playBeep(freq = 600, dur = 0.08, type = "triangle") {
+      if (!soundOn) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        o.type = type; o.frequency.value = freq;
+        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(); o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    let QUESTIONS = [], currentIdx = 0, userAnswers = [];
+    let correctCount = 0, sunPoints = 0, brains = 5, maxBrains = 5;
+    let totalSeconds = 45 * 60, remainingSeconds = totalSeconds, timerInterval = null;
+    let examActive = false, violationCount = 0, lastViolationTime = 0;
+
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function scrollToCurrentQuestion() {
+      const card = document.getElementById("questionCard");
+      if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function startExam() {
+      const name = document.getElementById("studentName").value.trim();
+      const cls = document.getElementById("studentClass").value.trim();
+      if (!name || !cls) {
+        document.getElementById("homeError").classList.add("show");
+        playBeep(240, 0.14, "sawtooth");
+        return;
+      }
+      document.getElementById("homeError").classList.remove("show");
+
+      QUESTIONS = prepareShuffledQuestions(ORIGINAL_QUESTIONS);
+      currentIdx = 0;
+      userAnswers = new Array(QUESTIONS.length).fill(null);
+      correctCount = 0; sunPoints = 0; brains = maxBrains;
+      remainingSeconds = totalSeconds; violationCount = 0;
+      examActive = true;
+      document.getElementById("timerVal").textContent = formatMMSS(remainingSeconds);
+      buildNavGrid(); updateStats(); startTimer();
+      showScreen("gameScreen");
+      renderQuestion(false);
+    }
+
+    function restartExam() {
+      if (timerInterval) clearInterval(timerInterval);
+      examActive = false;
+      showScreen("homeScreen");
+    }
+
+    function startTimer() {
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        if (remainingSeconds > 0) {
+          remainingSeconds--;
+          document.getElementById("timerVal").textContent = formatMMSS(remainingSeconds);
+          document.getElementById("timerPill").classList.toggle("danger", remainingSeconds <= 300);
+        } else { finalizeExam("timeout"); }
+      }, 1000);
+    }
+    function formatMMSS(sec) { return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`; }
+
+    function registerViolation() {
+      if (!examActive) return;
+      const now = Date.now(); if (now - lastViolationTime < 1500) return; lastViolationTime = now;
+      violationCount++; updateStats(); playBeep(220, 0.2, "sawtooth");
+      if (violationCount >= 3) { finalizeExam("cheat"); }
+      else {
+        document.getElementById("cheatModalDesc").innerHTML =
+          `Bạn vừa rời màn hình làm bài (<strong>Lần ${violationCount}/3</strong>). Thoát thêm <strong>${3 - violationCount} lần</strong> nữa sẽ tự động thu bài!`;
+        document.getElementById("cheatModal").classList.add("show");
+      }
+    }
+    document.addEventListener("visibilitychange", () => { if (document.hidden && examActive) registerViolation(); });
+    window.addEventListener("blur", () => { if (examActive) registerViolation(); });
+
+    function buildNavGrid() {
+      const grid = document.getElementById("navGrid"); grid.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "nav-dot"; b.id = `nav-${idx}`; b.textContent = q.num;
+        b.onclick = () => { currentIdx = idx; renderQuestion(true); };
+        grid.appendChild(b);
+      });
+    }
+
+    function updateStats() {
+      const done = userAnswers.filter(a => a !== null).length;
+      document.getElementById("sunCount").textContent = sunPoints;
+      document.getElementById("brainCount").textContent = brains;
+      document.getElementById("doneCount").textContent = done;
+      document.getElementById("cheatCount").textContent = violationCount;
+      const cp = document.getElementById("cheatPill");
+      cp.className = "stat-pill stat-cheat" + (violationCount >= 3 ? " danger" : violationCount > 0 ? " warn" : "");
+
+      const lost = maxBrains - brains;
+      document.getElementById("lawnZombie").style.right = `${Math.min(72, 6 + lost * 14)}%`;
+
+      QUESTIONS.forEach((q, idx) => {
+        const el = document.getElementById(`nav-${idx}`);
+        if (!el) return;
+        el.className = "nav-dot";
+        if (userAnswers[idx] !== null) el.classList.add(userAnswers[idx] === q.answer ? "ok" : "no");
+        if (idx === currentIdx) el.classList.add("current");
+      });
+    }
+
+    function animatePvZ(isOk) {
+      const plant = document.getElementById("lawnPlant");
+      const pea = document.getElementById("lawnPea");
+      const zombie = document.getElementById("lawnZombie");
+      const status = document.getElementById("lawnStatus");
+      if (isOk) {
+        plant.classList.add("shoot");
+        pea.classList.remove("fire"); void pea.offsetWidth; pea.classList.add("fire");
+        setTimeout(() => zombie.classList.add("hit"), 250);
+        setTimeout(() => { plant.classList.remove("shoot"); zombie.classList.remove("hit"); }, 520);
+        status.textContent = "💥 Píu! Trúng Zombie (+50 ☀️ Mặt Trời)";
+      } else {
+        status.textContent = "🧟 Zombie tiến gần hơn! Mất 1 🧠 Não";
+      }
+    }
+
+    function selectOption(choiceIdx) {
+      if (userAnswers[currentIdx] !== null) return;
+      const q = QUESTIONS[currentIdx];
+      userAnswers[currentIdx] = choiceIdx;
+      if (choiceIdx === q.answer) {
+        correctCount++; sunPoints += 50; playBeep(860, 0.12); animatePvZ(true);
+      } else {
+        brains = Math.max(0, brains - 1); playBeep(200, 0.22, "sawtooth"); animatePvZ(false);
+      }
+      renderQuestion(false);
+    }
+
+    function renderQuestion(shouldScroll = false) {
+      const q = QUESTIONS[currentIdx];
+      const picked = userAnswers[currentIdx];
+      const answered = picked !== null;
+
+      document.getElementById("qNumber").textContent = `Câu ${q.num} / 50`;
+      document.getElementById("qText").innerHTML = `${q.num}. ${q.q}`;
+      const grid = document.getElementById("optionsGrid");
+      grid.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      q.options.forEach((opt, i) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "opt-btn";
+        b.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>`;
+        if (answered) {
+          b.disabled = true;
+          if (i === q.answer) b.classList.add("correct");
+          else if (i === picked && picked !== q.answer) b.classList.add("wrong");
+        } else {
+          b.onclick = () => selectOption(i);
+        }
+        grid.appendChild(b);
+      });
+
+      const fb = document.getElementById("feedbackBanner");
+      if (answered) {
+        if (picked === q.answer) {
+          fb.className = "feedback-banner show ok";
+          fb.innerHTML = `🌻 <strong>Chính xác!</strong> Cây bắn đậu hạ gục Zombie (+50 ☀️)<div class="exp-box">${q.exp}</div>`;
+        } else {
+          fb.className = "feedback-banner show no";
+          fb.innerHTML = `🧟 <strong>Chưa đúng!</strong> Đáp án đúng là <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong><div class="exp-box">${q.exp}</div>`;
+        }
+      } else {
+        fb.className = "feedback-banner";
+      }
+
+      document.getElementById("prevBtn").disabled = currentIdx === 0;
+      document.getElementById("nextBtn").textContent = currentIdx === QUESTIONS.length - 1 ? "🏁 Nộp bài" : "Câu tiếp theo ➡️";
+      updateStats();
+      if (shouldScroll) scrollToCurrentQuestion();
+    }
+
+    function prevQuestion() { if (currentIdx > 0) { currentIdx--; renderQuestion(true); } }
+    function nextQuestion() { if (currentIdx < QUESTIONS.length - 1) { currentIdx++; renderQuestion(true); } else { openSubmitModal(); } }
+
+    function openSubmitModal() {
+      const un = userAnswers.filter(a => a === null).length;
+      document.getElementById("submitModalDesc").innerHTML = un > 0
+        ? `Bạn còn <strong>${un} câu chưa làm</strong>. Xác nhận nộp bài ngay?`
+        : `Bạn đã làm đủ <strong>50/50 câu</strong>! Xác nhận nộp bài và gửi điểm cho cô?`;
+      document.getElementById("submitModal").classList.add("show");
+    }
+
+    function finalizeExam(reason) {
+      examActive = false;
+      if (timerInterval) clearInterval(timerInterval);
+      document.querySelectorAll(".modal-overlay").forEach(m => m.classList.remove("show"));
+
+      const score10 = ((correctCount / QUESTIONS.length) * 10).toFixed(1).replace(/\.0$/, "");
+      const usedSec = totalSeconds - remainingSeconds;
+      const name = document.getElementById("studentName").value.trim() || "Học sinh";
+      const cls = document.getElementById("studentClass").value.trim() || "--";
+
+      let title = "🌻 Bảo vệ thành công!";
+      if (reason === "timeout") title = "⏱️ Hết 45 phút – Tự động nộp bài";
+      if (reason === "cheat") title = "⚠️ Thoát màn hình (3/3) – Thu bài";
+
+      document.getElementById("resTitle").textContent = title;
+      document.getElementById("resTimestamp").textContent = `Nộp lúc: ${new Date().toLocaleString("vi-VN")}`;
+      document.getElementById("resScore10").textContent = score10;
+      document.getElementById("resName").textContent = name;
+      document.getElementById("resClass").textContent = cls;
+      document.getElementById("resCorrect").textContent = `${correctCount} / 50`;
+      document.getElementById("resSun").textContent = sunPoints;
+      document.getElementById("resDuration").textContent = formatMMSS(usedSec);
+      document.getElementById("resViolations").textContent = `${violationCount} / 3`;
+
+      sendScoreToSheet({
+        examName: EXAM_NAME, name, studentClass: cls,
+        score: score10, correct: `${correctCount} / 50`,
+        duration: formatMMSS(usedSec), violations: `${violationCount} / 3`
+      });
+
+      filterReview("all");
+      showScreen("resultScreen");
+    }
+
+    function filterReview(mode) {
+      ["all", "wrong", "correct"].forEach(m => document.getElementById(`flt-${m}`).classList.toggle("active", m === mode));
+      const box = document.getElementById("reviewContainer"); box.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      QUESTIONS.forEach((q, idx) => {
+        const picked = userAnswers[idx], isOk = picked === q.answer;
+        if (mode === "wrong" && isOk) return;
+        if (mode === "correct" && !isOk) return;
+        const d = document.createElement("div");
+        d.className = "review-item" + (isOk ? "" : " wrong");
+        d.innerHTML = `
+          <div class="review-q">${q.num}. ${q.q}</div>
+          <div style="font-size:0.86rem; font-weight:700;">Bạn chọn: <span style="color:${isOk?'#15803d':'#dc2626'}">${picked===null?'Chưa chọn':letters[picked]+'. '+q.options[picked]}</span> | Đúng: <span style="color:#15803d">${letters[q.answer]}. ${q.options[q.answer]}</span></div>
+          <div class="review-exp">${q.exp}</div>`;
+        box.appendChild(d);
+      });
+    }
+  </script>
+</body>
+</html>
