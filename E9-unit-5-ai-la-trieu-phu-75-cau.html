@@ -181,12 +181,18 @@
     .opt-letter { color: var(--gold); font-weight: 900; font-size: 1rem; flex-shrink: 0; }
 
     .feedback-banner {
-      display: none; border-radius: 14px; padding: 12px 14px; font-weight: 700; font-size: 0.92rem;
-      margin-bottom: 12px; line-height: 1.5; border: 2px solid;
+      display: none; border-radius: 14px; padding: 14px 16px; font-weight: 600; font-size: 0.94rem;
+      margin-bottom: 12px; line-height: 1.6; border: 2px solid;
     }
     .feedback-banner.show { display: block; animation: fadeIn 0.2s ease; }
-    .feedback-banner.ok { background: rgba(22, 163, 74, 0.2); border-color: #4ade80; color: #bbf7d0; }
-    .feedback-banner.no { background: rgba(220, 38, 38, 0.22); border-color: #f87171; color: #fecaca; }
+    .feedback-banner.ok { background: rgba(22, 163, 74, 0.2); border-color: #4ade80; color: #dcfce7; }
+    .feedback-banner.no { background: rgba(220, 38, 38, 0.22); border-color: #f87171; color: #fee2e2; }
+    .exp-detail {
+      margin-top: 8px; padding: 10px 12px; border-radius: 10px;
+      background: rgba(2, 6, 23, 0.65); border-left: 4px solid var(--gold);
+      color: #f1f5f9; font-size: 0.91rem; line-height: 1.55;
+    }
+    .exp-detail strong { color: var(--gold); }
 
     .q-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
     .nav-panel { margin-top: 14px; padding-top: 10px; border-top: 1.5px dashed rgba(56, 189, 248, 0.4); }
@@ -225,11 +231,11 @@
     .filter-btn.active { background: var(--gold); color: #020617; border-color: var(--gold); }
     .review-item {
       background: #020617; border: 1.5px solid #334155; border-left: 5px solid #22c55e;
-      border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
+      border-radius: 10px; padding: 12px 14px; margin-bottom: 9px;
     }
     .review-item.wrong { border-left-color: #ef4444; }
-    .review-q { font-weight: 800; color: #fff; margin-bottom: 4px; font-size: 0.94rem; }
-    .review-exp { font-size: 0.86rem; color: #cbd5e1; margin-top: 4px; }
+    .review-q { font-weight: 800; color: #fff; margin-bottom: 5px; font-size: 0.95rem; }
+    .review-exp { font-size: 0.88rem; color: #e2e8f0; margin-top: 6px; line-height: 1.55; background: rgba(15, 23, 42, 0.85); padding: 8px 10px; border-radius: 8px; border-left: 3px solid var(--gold); }
 
     /* MODAL */
     .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(2, 6, 23, 0.84); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
@@ -253,7 +259,7 @@
         <div class="brand-icon">💎</div>
         <div>
           <div class="brand-title">AI LÀ TRIỆU PHÚ – UNIT 5</div>
-          <div class="brand-sub">75 câu từ vựng Global Success 9 • 3 Quyền trợ giúp • Đảo đề &amp; ABCD</div>
+          <div class="brand-sub">75 câu từ vựng Global Success 9 • Giải thích &amp; Dịch chi tiết từng câu</div>
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
@@ -269,7 +275,7 @@
           <div>
             <h1 class="hero-title">Chinh Phục 75 Câu Từ Vựng Unit 5!</h1>
             <p class="hero-desc">
-              Luyện trọn bộ <strong>75 câu Global Success 9 – Unit 5</strong> (<em>Our Experiences</em>) theo phong cách <strong>Ai Là Triệu Phú</strong>. Mỗi câu trả lời đúng cộng thêm <strong>+200.000 VNĐ</strong> tiền thưởng ảo!
+              Luyện trọn bộ <strong>75 câu Global Success 9 – Unit 5</strong> (<em>Our Experiences</em>) theo phong cách <strong>Ai Là Triệu Phú</strong>. Sau mỗi câu đều có <strong>giải thích chi tiết và dịch nghĩa cả câu</strong>!
             </p>
             <div class="input-row">
               <div class="field-group">
@@ -367,7 +373,7 @@
       </div>
 
       <div class="card">
-        <h2 style="font-size:1.15rem; font-weight:900; color:var(--gold); margin-bottom:10px;">📘 Tổng hợp đáp án đúng (75 câu)</h2>
+        <h2 style="font-size:1.15rem; font-weight:900; color:var(--gold); margin-bottom:10px;">📘 Tổng hợp đáp án, Giải thích &amp; Dịch chi tiết (75 câu)</h2>
         <div class="review-controls">
           <button type="button" class="filter-btn active" id="flt-all" onclick="filterReview('all')">Tất cả (75)</button>
           <button type="button" class="filter-btn" id="flt-wrong" onclick="filterReview('wrong')">Câu sai / Bỏ trống</button>
@@ -413,81 +419,81 @@
     const EXAM_NAME = "E9 - Unit 5 Ai Là Triệu Phú (75 câu)";
 
     const ORIGINAL_QUESTIONS = [
-      { q: "Last summer, we went to Nha Trang and had a wonderful ______ swimming with colorful fish.", options: ["experience", "suburb", "theme", "journal"], answer: 0, exp: "<b>experience</b>: trải nghiệm." },
-      { q: "The view from the top of the mountain at sunrise was truly ______.", options: ["helpless", "amazing", "brainless", "hopeless"], answer: 1, exp: "<b>amazing</b>: tuyệt vời, đáng kinh ngạc." },
-      { q: "My brother joined a(n) ______ summer camp where he had to wake up at 5 a.m. and follow strict rules.", options: ["army-like", "enjoyable", "pleasant", "touching"], answer: 0, exp: "<b>army-like</b>: giống như trong quân đội (kỷ luật nghiêm)." },
-      { q: "Before choosing a university, many high school students like to tour its ______ to see the classrooms and dorms.", options: ["seabed", "campus", "coral reef", "outskirt"], answer: 1, exp: "<b>campus</b>: khuôn viên trường học." },
-      { q: "Speaking in front of the whole class helped Mai build up her ______.", options: ["lack", "bully", "confidence", "soldier"], answer: 2, exp: "<b>confidence</b>: sự tự tin." },
-      { q: "Divers go underwater to explore the colorful ______ full of sea creatures.", options: ["board game", "team leader", "coral reef", "training course"], answer: 2, exp: "<b>coral reef</b>: rạn san hô." },
-      { q: "If you love nature, you should take a(n) ______ to Cuc Phuong National Park.", options: ["eco-tour", "tribal dance", "gong show", "performance"], answer: 0, exp: "<b>eco-tour</b>: chuyến du lịch sinh thái." },
-      { q: "Phở and Bún chả are popular ______ that every tourist should try in Hanoi.", options: ["species", "local specialities", "flora", "fauna"], answer: 1, exp: "<b>local specialities</b>: đặc sản địa phương." },
-      { q: "During our trip to the Central Highlands, we gathered around the fire to ______ and listen to traditional music.", options: ["put up a tent", "ride a jeep", "see a gong show", "tour a campus"], answer: 2, exp: "<b>see a gong show</b>: xem biểu diễn cồng chiêng." },
-      { q: "We decided to ______ across the sand dunes in Mui Ne, and it was so bumpy and fun!", options: ["ride a jeep", "go snorkelling", "abolish", "hand in"], answer: 0, exp: "<b>ride a jeep</b>: đi xe jeep." },
-      { q: "Riding the highest roller coaster in the amusement park was a ______ experience.", options: ["thrilled", "embarrassed", "thrilling", "touched"], answer: 2, exp: "<b>thrilling</b>: kịch tính, hồi hộp (mô tả sự vật/trải nghiệm)." },
-      { q: "Lan was ______ when she found out she won the first prize in the English speaking contest.", options: ["thrilling", "thrilled", "embarrassing", "unpleasant"], answer: 1, exp: "<b>thrilled</b>: vô cùng phấn khích (cảm xúc của người)." },
-      { q: "Which phrase means \"tham gia một chuyến du lịch sinh thái\"?", options: ["take an eco-tour", "take risks", "tour a campus", "go snorkelling"], answer: 0, exp: "<b>take an eco-tour</b>: tham gia du lịch sinh thái." },
-      { q: "This ______ of the forest is restricted to tourists to protect wild animals.", options: ["journal", "area", "theme", "memory"], answer: 1, exp: "<b>area</b>: khu vực." },
-      { q: "We need to protect the ______ (plants) in this national park from deforestation.", options: ["fauna", "species", "flora", "seabed"], answer: 2, exp: "<b>flora</b>: hệ thực vật." },
-      { q: "The word \"fauna\" refers to ______.", options: ["all the plants of an area", "all the animals of an area", "the bottom of the sea", "a traditional dance"], answer: 1, exp: "<b>fauna</b>: hệ động vật." },
-      { q: "This forest is home to hundreds of rare animal ______, including the red-shanked douc langur.", options: ["themes", "soldiers", "species", "outskirts"], answer: 2, exp: "<b>species</b>: loài (động/thực vật)." },
-      { q: "Ha Long Bay is famous for its ______ limestone islands and emerald waters.", options: ["magnificent", "terrible", "strict", "exhausted"], answer: 0, exp: "<b>magnificent</b>: tráng lệ, nguy nga." },
-      { q: "We had a very ______ evening playing cards and chatting around the campfire.", options: ["hopeless", "enjoyable", "unpleasant", "helpless"], answer: 1, exp: "<b>enjoyable</b>: thú vị, dễ chịu." },
-      { q: "The kids couldn't wait to ______ the hidden caves along the coastline.", options: ["submit", "explore", "lack", "bully"], answer: 1, exp: "<b>explore</b>: khám phá." },
-      { q: "Nam came up with a ______ idea to solve the problem for our group project.", options: ["brilliant", "homeless", "exhausted", "brainless"], answer: 0, exp: "<b>brilliant</b>: xuất sắc, thông minh." },
-      { q: "We walked ______ the sandy beach at sunset, collecting seashells.", options: ["on purpose", "along", "by mistake", "by chance"], answer: 1, exp: "<b>along</b>: dọc theo." },
-      { q: "Visiting my grandparents' village every summer gave me so many ______ childhood experiences.", options: ["memorable", "strict", "terrible", "helpless"], answer: 0, exp: "<b>memorable</b>: đáng nhớ." },
-      { q: "Tourists were invited to join the local people in a traditional ______ around the bonfire.", options: ["tribal dance", "board game", "training course", "coral reef"], answer: 0, exp: "<b>tribal dance</b>: điệu nhảy bộ lạc/dân tộc." },
-      { q: "If you only ______ the text without understanding it, you will forget it very quickly.", options: ["figure out", "learn by rote", "give it a go", "take risks"], answer: 1, exp: "<b>learn by rote</b>: học vẹt." },
-      { q: "Our English teacher asked us to ______ the list of 20 irregular verbs before Friday.", options: ["learn by heart", "hand in", "put up a tent", "communicate with"], answer: 0, exp: "<b>learn by heart</b>: học thuộc lòng." },
-      { q: "While diving, we could clearly see the sandy ______ and small starfish.", options: ["suburb", "seabed", "outskirt", "campus"], answer: 1, exp: "<b>seabed</b>: đáy biển." },
-      { q: "The water is so clear here that it’s the perfect place to ______.", options: ["go snorkelling", "take an eco-tour", "see a gong show", "abolish"], answer: 0, exp: "<b>go snorkelling</b>: lặn với ống thở." },
-      { q: "It took us almost thirty minutes to ______ before the rain started.", options: ["hand in", "put up a tent", "figure out", "participate in"], answer: 1, exp: "<b>put up a tent</b>: dựng lều." },
-      { q: "What does \"tour a campus\" mean?", options: ["Dựng lều cắm trại", "Tham quan khuôn viên trường", "Lặn biển ngắm san hô", "Tham gia khóa huấn luyện"], answer: 1, exp: "<b>tour a campus</b>: tham quan khuôn viên trường." },
-      { q: "When my phone ran out of battery in a strange city, I felt completely ______.", options: ["helpful", "brilliant", "helpless", "pleasant"], answer: 2, exp: "<b>helpless</b>: bất lực." },
-      { q: "The local villagers were very ______; they showed us the right way back to our hotel.", options: ["helpful", "hopeless", "exhausted", "embarrassing"], answer: 0, exp: "<b>helpful</b>: hữu ích, nhiệt tình giúp đỡ." },
-      { q: "The situation seemed ______, as the map was torn and we had no signal.", options: ["amazing", "hopeless", "exhilarating", "magnificent"], answer: 1, exp: "<b>hopeless</b>: vô vọng." },
-      { q: "Volunteers built small shelters to support ______ people during the cold winter.", options: ["thrilled", "touched", "homeless", "strict"], answer: 2, exp: "<b>homeless</b>: vô gia cư." },
-      { q: "Leaving the camp without water or a map was a completely ______ decision.", options: ["brainless", "enjoyable", "memorable", "touching"], answer: 0, exp: "<b>brainless</b>: thiếu suy nghĩ, ngớ ngẩn." },
-      { q: "Paragliding over the ocean was an ______ experience that I will never forget.", options: ["embarrassing", "exhilarating", "unpleasant", "exhausted"], answer: 1, exp: "<b>exhilarating</b>: phấn chấn, hào hứng." },
-      { q: "Forgetting my lines in the middle of the school play was the most ______ moment of my life.", options: ["embarrassed", "embarrassing", "thrilling", "exhilarating"], answer: 1, exp: "<b>embarrassing</b>: đáng xấu hổ (mô tả khoảnh khắc/sự việc)." },
-      { q: "Phong felt really ______ when he accidentally called his teacher \"Mom\".", options: ["embarrassing", "thrilling", "embarrassed", "touching"], answer: 2, exp: "<b>embarrassed</b>: xấu hổ, ngượng ngùng (cảm xúc của người)." },
-      { q: "The weather in Da Lat is usually cool and ______ all year round.", options: ["terrible", "pleasant", "unpleasant", "strict"], answer: 1, exp: "<b>pleasant</b>: dễ chịu." },
-      { q: "Sleeping in a tent full of mosquitoes was a very ______ experience for me.", options: ["pleasant", "unpleasant", "magnificent", "brilliant"], answer: 1, exp: "<b>unpleasant</b>: khó chịu, không dễ chịu." },
-      { q: "Whenever the teacher calls my name suddenly, ______ and I can’t remember the answer.", options: ["I learn by rote", "my mind goes blank", "I give it a try", "I take risks"], answer: 1, exp: "<b>my mind goes blank</b>: đầu óc trống rỗng." },
-      { q: "Watching the students say goodbye to their retiring teacher was a truly ______.", options: ["touching moment", "training course", "local speciality", "board game"], answer: 0, exp: "<b>touching moment</b>: khoảnh khắc xúc động." },
-      { q: "She was deeply ______ when her classmates threw her a surprise birthday party.", options: ["touching", "touched", "thrilling", "helpless"], answer: 1, exp: "<b>touched</b>: cảm động (cảm xúc của người)." },
-      { q: "I didn't break the vase ______; it slipped out of my hands while I was cleaning it.", options: ["by chance", "by mistake", "on purpose", "along"], answer: 2, exp: "<b>on purpose</b>: cố tình." },
-      { q: "I met my old primary school teacher ______ at the supermarket yesterday.", options: ["by chance", "on purpose", "by mistake", "along"], answer: 0, exp: "<b>by chance</b>: tình cờ." },
-      { q: "Oops! I think I sent the email to the wrong person ______.", options: ["on purpose", "by mistake", "by chance", "along"], answer: 1, exp: "<b>by mistake</b>: do nhầm lẫn." },
-      { q: "All students must ______ their essays to the teacher by 5 p.m. tomorrow.", options: ["explore", "submit", "abolish", "hire"], answer: 1, exp: "<b>submit</b>: nộp bài." },
-      { q: "Which phrasal verb has the SAME meaning as \"submit\"?", options: ["put up", "hand in", "figure out", "participate in"], answer: 1, exp: "<b>submit = hand in</b>: nộp bài." },
-      { q: "The food at that roadside restaurant was ______, so we left without finishing it.", options: ["terrible", "brilliant", "pleasant", "unforgettable"], answer: 0, exp: "<b>terrible</b>: tệ hại, kinh khủng." },
-      { q: "Our class trip to Ninh Binh was an ______ journey that we still talk about today.", options: ["unforgettable", "unpleasant", "embarrassed", "exhausted"], answer: 0, exp: "<b>unforgettable</b>: khó quên." },
-      { q: "We decided to ______ a bicycle to ride around the ancient town.", options: ["attend", "hire", "abolish", "submit"], answer: 1, exp: "<b>hire</b>: thuê." },
-      { q: "Over 500 students will ______ the school’s English Festival next Sunday.", options: ["attend", "abolish", "bully", "lack"], answer: 0, exp: "<b>attend</b>: tham dự." },
-      { q: "Last July, Tuan joined a two-week summer ______ to improve his survival skills.", options: ["coral reef", "training course", "local speciality", "touching moment"], answer: 1, exp: "<b>training course</b>: khóa huấn luyện." },
-      { q: "Every ______ in the army has to wake up early and train hard every morning.", options: ["soldier", "species", "suburb", "journal"], answer: 0, exp: "<b>soldier</b>: người lính." },
-      { q: "Minh was chosen as the ______ because he is very responsible and good at organizing things.", options: ["outskirt", "team leader", "seabed", "campus"], answer: 1, exp: "<b>team leader</b>: trưởng nhóm." },
-      { q: "The students gave an amazing ______ of traditional folk songs at the festival.", options: ["lack", "performance", "memory", "area"], answer: 1, exp: "<b>performance</b>: màn biểu diễn." },
-      { q: "The main ______ of this year’s summer camp is \"Protecting Our Environment\".", options: ["theme", "flora", "fauna", "soldier"], answer: 0, exp: "<b>theme</b>: chủ đề." },
-      { q: "Our math teacher is very ______; we must always finish our homework on time.", options: ["helpless", "strict", "homeless", "thrilled"], answer: 1, exp: "<b>strict</b>: nghiêm khắc." },
-      { q: "They bought a small house on the ______ of the city to enjoy the quiet countryside air.", options: ["outskirt", "seabed", "campus", "species"], answer: 0, exp: "<b>outskirt</b>: vùng ngoại ô." },
-      { q: "What does the word \"suburb\" mean?", options: ["Trung tâm thành phố", "Vùng ngoại ô", "Khuôn viên trường", "Đáy biển"], answer: 1, exp: "<b>suburb</b>: vùng ngoại ô." },
-      { q: "Learning English helps you easily ______ people from different countries.", options: ["communicate with", "put up", "figure out", "abolish"], answer: 0, exp: "<b>communicate with</b>: giao tiếp với." },
-      { q: "On rainy weekends, my family often sits in the living room and plays a ______ like Monopoly or Chess.", options: ["gong show", "board game", "training course", "coral reef"], answer: 1, exp: "<b>board game</b>: trò chơi trên bàn cờ." },
-      { q: "It is completely wrong to ______ weaker students at school.", options: ["explore", "attend", "bully", "hire"], answer: 2, exp: "<b>bully</b>: bắt nạt." },
-      { q: "After hiking for six hours up the mountain, everyone felt completely ______.", options: ["exhausted", "thrilled", "amazing", "exhilarating"], answer: 0, exp: "<b>exhausted</b>: kiệt sức." },
-      { q: "Which phrase means the SAME as \"exhausted\"?", options: ["brilliant", "tired out", "enjoyable", "touched"], answer: 1, exp: "<b>exhausted = tired out</b>: kiệt sức." },
-      { q: "Many remote villages still ______ clean water and electricity.", options: ["submit", "hire", "lack", "attend"], answer: 2, exp: "<b>lack</b>: thiếu." },
-      { q: "His failure in the exam was mainly due to a ______ confidence.", options: ["lack of", "touch of", "theme of", "suburb of"], answer: 0, exp: "<b>lack of</b>: sự thiếu hụt." },
-      { q: "That photo brings back a happy ______ of our graduation day.", options: ["memory", "species", "soldier", "flora"], answer: 0, exp: "<b>memory</b>: kỷ niệm, ký ức." },
-      { q: "You should sometimes ______ and try something new if you want to grow.", options: ["take risks", "learn by rote", "hand in", "put up"], answer: 0, exp: "<b>take risks</b>: mạo hiểm, chấp nhận rủi ro." },
-      { q: "All students are encouraged to ______ outdoor activities after school.", options: ["participate in", "communicate with", "abolish", "explore"], answer: 0, exp: "<b>participate in</b>: tham gia vào." },
-      { q: "Don't be afraid to make mistakes! Just ______ and speak English.", options: ["give it a go", "go blank", "lack of", "learn by rote"], answer: 0, exp: "<b>give it a go</b>: cứ thử làm xem." },
-      { q: "What does \"give it a try\" mean?", options: ["Từ bỏ", "Thử làm gì đó", "Cố tình làm", "Nộp bài"], answer: 1, exp: "<b>give it a try</b>: thử làm gì đó." },
-      { q: "During the trip, Hoa kept a travel ______ to write down everything she saw and felt.", options: ["journal", "seabed", "outskirt", "coral reef"], answer: 0, exp: "<b>journal</b>: nhật ký hành trình." },
-      { q: "It took me an hour to ______ how to solve this difficult math problem.", options: ["hand in", "figure out", "put up", "bully"], answer: 1, exp: "<b>figure out</b>: tìm ra cách giải quyết." },
-      { q: "What does the verb \"abolish\" mean?", options: ["Thành lập, xây dựng", "Bãi bỏ, hủy bỏ", "Tham gia vào", "Giao tiếp với"], answer: 1, exp: "<b>abolish</b>: bãi bỏ, hủy bỏ." }
+      { q: "Last summer, we went to Nha Trang and had a wonderful ______ swimming with colorful fish.", options: ["experience", "suburb", "theme", "journal"], answer: 0, exp: "<strong>Giải thích:</strong> <b>experience</b> (n): trải nghiệm. Các từ còn lại: <i>suburb</i> (ngoại ô), <i>theme</i> (chủ đề), <i>journal</i> (nhật ký).", trans: "Mùa hè năm ngoái, chúng tôi đã đi Nha Trang và có một trải nghiệm tuyệt vời khi bơi cùng những chú cá đầy màu sắc." },
+      { q: "The view from the top of the mountain at sunrise was truly ______.", options: ["helpless", "amazing", "brainless", "hopeless"], answer: 1, exp: "<strong>Giải thích:</strong> <b>amazing</b> (adj): tuyệt vời, đáng kinh ngạc (mang nghĩa tích cực). Các từ còn lại mang nghĩa tiêu cực: <i>helpless</i> (bất lực), <i>brainless</i> (thiếu suy nghĩ), <i>hopeless</i> (vô vọng).", trans: "Khung cảnh từ đỉnh núi lúc bình minh thật sự rất tuyệt vời." },
+      { q: "My brother joined a(n) ______ summer camp where he had to wake up at 5 a.m. and follow strict rules.", options: ["army-like", "enjoyable", "pleasant", "touching"], answer: 0, exp: "<strong>Giải thích:</strong> <b>army-like</b> (adj): giống như trong quân đội (phải dậy lúc 5 giờ sáng và tuân theo kỷ luật nghiêm).", trans: "Anh trai tôi đã tham gia một trại hè giống như trong quân đội, nơi anh ấy phải dậy lúc 5 giờ sáng và tuân theo các quy định nghiêm ngặt." },
+      { q: "Before choosing a university, many high school students like to tour its ______ to see the classrooms and dorms.", options: ["seabed", "campus", "coral reef", "outskirt"], answer: 1, exp: "<strong>Giải thích:</strong> <b>campus</b> (n): khuôn viên trường đại học (gồm phòng học, ký túc xá). Các từ khác: <i>seabed</i> (đáy biển), <i>coral reef</i> (rạn san hô), <i>outskirt</i> (ngoại ô).", trans: "Trước khi chọn trường đại học, nhiều học sinh cấp ba thích tham quan khuôn viên trường để xem phòng học và ký túc xá." },
+      { q: "Speaking in front of the whole class helped Mai build up her ______.", options: ["lack", "bully", "confidence", "soldier"], answer: 2, exp: "<strong>Giải thích:</strong> <b>build up confidence</b>: xây dựng sự tự tin. <i>lack</i> (sự thiếu), <i>bully</i> (kẻ bắt nạt), <i>soldier</i> (người lính).", trans: "Việc nói trước cả lớp đã giúp Mai xây dựng sự tự tin của mình." },
+      { q: "Divers go underwater to explore the colorful ______ full of sea creatures.", options: ["board game", "team leader", "coral reef", "training course"], answer: 2, exp: "<strong>Giải thích:</strong> <b>coral reef</b> (n): rạn san hô (đầy sinh vật biển dưới nước).", trans: "Các thợ lặn đi xuống dưới nước để khám phá rạn san hô đầy màu sắc và nhiều sinh vật biển." },
+      { q: "If you love nature, you should take a(n) ______ to Cuc Phuong National Park.", options: ["eco-tour", "tribal dance", "gong show", "performance"], answer: 0, exp: "<strong>Giải thích:</strong> <b>eco-tour</b> (n): chuyến du lịch sinh thái (phù hợp với người yêu thiên nhiên).", trans: "Nếu bạn yêu thiên nhiên, bạn nên tham gia một chuyến du lịch sinh thái đến Vườn Quốc gia Cúc Phương." },
+      { q: "Phở and Bún chả are popular ______ that every tourist should try in Hanoi.", options: ["species", "local specialities", "flora", "fauna"], answer: 1, exp: "<strong>Giải thích:</strong> <b>local specialities</b>: đặc sản địa phương.", trans: "Phở và Bún chả là những đặc sản địa phương nổi tiếng mà du khách nào cũng nên thử khi đến Hà Nội." },
+      { q: "During our trip to the Central Highlands, we gathered around the fire to ______ and listen to traditional music.", options: ["put up a tent", "ride a jeep", "see a gong show", "tour a campus"], answer: 2, exp: "<strong>Giải thích:</strong> <b>see a gong show</b>: xem biểu diễn cồng chiêng (nét văn hóa đặc trưng của Tây Nguyên).", trans: "Trong chuyến đi tới Tây Nguyên, chúng tôi quây quần quanh đống lửa để xem biểu diễn cồng chiêng và nghe nhạc truyền thống." },
+      { q: "We decided to ______ across the sand dunes in Mui Ne, and it was so bumpy and fun!", options: ["ride a jeep", "go snorkelling", "abolish", "hand in"], answer: 0, exp: "<strong>Giải thích:</strong> <b>ride a jeep</b>: đi xe jeep (vượt đồi cát Mũi Né).", trans: "Chúng tôi đã quyết định đi xe jeep qua những đồi cát ở Mũi Né, thật xóc nhưng rất vui!" },
+      { q: "Riding the highest roller coaster in the amusement park was a ______ experience.", options: ["thrilled", "embarrassed", "thrilling", "touched"], answer: 2, exp: "<strong>Giải thích:</strong> Tính từ đuôi <b>-ing</b> (<b>thrilling</b>: kịch tính, hồi hộp) dùng để mô tả bản chất của sự vật/trải nghiệm.", trans: "Đi tàu lượn siêu tốc cao nhất trong công viên giải trí là một trải nghiệm đầy kịch tính." },
+      { q: "Lan was ______ when she found out she won the first prize in the English speaking contest.", options: ["thrilling", "thrilled", "embarrassing", "unpleasant"], answer: 1, exp: "<strong>Giải thích:</strong> Tính từ đuôi <b>-ed</b> (<b>thrilled</b>: vô cùng phấn khích) dùng để mô tả cảm xúc của người.", trans: "Lan vô cùng phấn khích khi biết mình giành giải nhất trong cuộc thi nói tiếng Anh." },
+      { q: "Which phrase means \"tham gia một chuyến du lịch sinh thái\"?", options: ["take an eco-tour", "take risks", "tour a campus", "go snorkelling"], answer: 0, exp: "<strong>Giải thích:</strong> <b>take an eco-tour</b>: tham gia một chuyến du lịch sinh thái.", trans: "Cụm từ nào có nghĩa là \"tham gia một chuyến du lịch sinh thái\"?" },
+      { q: "This ______ of the forest is restricted to tourists to protect wild animals.", options: ["journal", "area", "theme", "memory"], answer: 1, exp: "<strong>Giải thích:</strong> <b>area</b> (n): khu vực (của khu rừng).", trans: "Khu vực này của khu rừng bị hạn chế đối với khách du lịch để bảo vệ động vật hoang dã." },
+      { q: "We need to protect the ______ (plants) in this national park from deforestation.", options: ["fauna", "species", "flora", "seabed"], answer: 2, exp: "<strong>Giải thích:</strong> <b>flora</b> (n): hệ thực vật (plants).", trans: "Chúng ta cần bảo vệ hệ thực vật trong vườn quốc gia này khỏi nạn phá rừng." },
+      { q: "The word \"fauna\" refers to ______.", options: ["all the plants of an area", "all the animals of an area", "the bottom of the sea", "a traditional dance"], answer: 1, exp: "<strong>Giải thích:</strong> <b>fauna</b> (n): hệ động vật (tất cả các loài động vật của một khu vực).", trans: "Từ \"fauna\" chỉ tất cả các loài động vật của một khu vực." },
+      { q: "This forest is home to hundreds of rare animal ______, including the red-shanked douc langur.", options: ["themes", "soldiers", "species", "outskirts"], answer: 2, exp: "<strong>Giải thích:</strong> <b>species</b> (n): loài (động/thực vật).", trans: "Khu rừng này là nơi sinh sống của hàng trăm loài động vật quý hiếm, bao gồm cả voọc chà vá chân nâu." },
+      { q: "Ha Long Bay is famous for its ______ limestone islands and emerald waters.", options: ["magnificent", "terrible", "strict", "exhausted"], answer: 0, exp: "<strong>Giải thích:</strong> <b>magnificent</b> (adj): tráng lệ, nguy nga.", trans: "Vịnh Hạ Long nổi tiếng với những hòn đảo đá vôi tráng lệ và làn nước xanh ngọc bích." },
+      { q: "We had a very ______ evening playing cards and chatting around the campfire.", options: ["hopeless", "enjoyable", "unpleasant", "helpless"], answer: 1, exp: "<strong>Giải thích:</strong> <b>enjoyable</b> (adj): thú vị, dễ chịu.", trans: "Chúng tôi đã có một buổi tối rất thú vị khi chơi bài và trò chuyện quanh đống lửa trại." },
+      { q: "The kids couldn't wait to ______ the hidden caves along the coastline.", options: ["submit", "explore", "lack", "bully"], answer: 1, exp: "<strong>Giải thích:</strong> <b>explore</b> (v): khám phá (hang động).", trans: "Lũ trẻ háo hức không thể chờ đợi để khám phá những hang động bí ẩn dọc bờ biển." },
+      { q: "Nam came up with a ______ idea to solve the problem for our group project.", options: ["brilliant", "homeless", "exhausted", "brainless"], answer: 0, exp: "<strong>Giải thích:</strong> <b>brilliant</b> (adj): xuất sắc, thông minh, tuyệt vời.", trans: "Nam đã nghĩ ra một ý tưởng xuất sắc để giải quyết vấn đề cho dự án nhóm của chúng tôi." },
+      { q: "We walked ______ the sandy beach at sunset, collecting seashells.", options: ["on purpose", "along", "by mistake", "by chance"], answer: 1, exp: "<strong>Giải thích:</strong> <b>along</b> (prep): dọc theo (bãi biển).", trans: "Chúng tôi đi dạo dọc theo bãi biển cát vào lúc hoàng hôn để nhặt vỏ sò." },
+      { q: "Visiting my grandparents' village every summer gave me so many ______ childhood experiences.", options: ["memorable", "strict", "terrible", "helpless"], answer: 0, exp: "<strong>Giải thích:</strong> <b>memorable</b> (adj): đáng nhớ.", trans: "Việc về thăm làng của ông bà vào mỗi mùa hè đã mang lại cho tôi rất nhiều kỷ niệm thời thơ ấu đáng nhớ." },
+      { q: "Tourists were invited to join the local people in a traditional ______ around the bonfire.", options: ["tribal dance", "board game", "training course", "coral reef"], answer: 0, exp: "<strong>Giải thích:</strong> <b>tribal dance</b>: điệu nhảy bộ lạc/dân tộc truyền thống.", trans: "Du khách được mời tham gia cùng người dân địa phương trong một điệu nhảy dân tộc truyền thống quanh đống lửa." },
+      { q: "If you only ______ the text without understanding it, you will forget it very quickly.", options: ["figure out", "learn by rote", "give it a go", "take risks"], answer: 1, exp: "<strong>Giải thích:</strong> <b>learn by rote</b>: học vẹt (học thuộc máy móc mà không hiểu).", trans: "Nếu bạn chỉ học vẹt đoạn văn mà không hiểu nó, bạn sẽ quên rất nhanh." },
+      { q: "Our English teacher asked us to ______ the list of 20 irregular verbs before Friday.", options: ["learn by heart", "hand in", "put up a tent", "communicate with"], answer: 0, exp: "<strong>Giải thích:</strong> <b>learn by heart</b>: học thuộc lòng.", trans: "Giáo viên tiếng Anh yêu cầu chúng tôi học thuộc lòng danh sách 20 động từ bất quy tắc trước thứ Sáu." },
+      { q: "While diving, we could clearly see the sandy ______ and small starfish.", options: ["suburb", "seabed", "outskirt", "campus"], answer: 1, exp: "<strong>Giải thích:</strong> <b>seabed</b> (n): đáy biển.", trans: "Khi đang lặn, chúng tôi có thể nhìn rõ đáy biển đầy cát và những con sao biển nhỏ." },
+      { q: "The water is so clear here that it’s the perfect place to ______.", options: ["go snorkelling", "take an eco-tour", "see a gong show", "abolish"], answer: 0, exp: "<strong>Giải thích:</strong> <b>go snorkelling</b>: lặn với ống thở (nước trong rất phù hợp để lặn).", trans: "Nước ở đây trong đến mức đây là nơi hoàn hảo để đi lặn ngắm san hô bằng ống thở." },
+      { q: "It took us almost thirty minutes to ______ before the rain started.", options: ["hand in", "put up a tent", "figure out", "participate in"], answer: 1, exp: "<strong>Giải thích:</strong> <b>put up a tent</b>: dựng lều.", trans: "Chúng tôi mất gần ba mươi phút để dựng lều trước khi trời bắt đầu mưa." },
+      { q: "What does \"tour a campus\" mean?", options: ["Dựng lều cắm trại", "Tham quan khuôn viên trường", "Lặn biển ngắm san hô", "Tham gia khóa huấn luyện"], answer: 1, exp: "<strong>Giải thích:</strong> <b>tour a campus</b>: tham quan khuôn viên trường học/đại học.", trans: "Cụm từ \"tour a campus\" có nghĩa là tham quan khuôn viên trường." },
+      { q: "When my phone ran out of battery in a strange city, I felt completely ______.", options: ["helpful", "brilliant", "helpless", "pleasant"], answer: 2, exp: "<strong>Giải thích:</strong> <b>helpless</b> (adj): bất lực, không biết làm gì.", trans: "Khi điện thoại hết pin ở một thành phố xa lạ, tôi cảm thấy hoàn toàn bất lực." },
+      { q: "The local villagers were very ______; they showed us the right way back to our hotel.", options: ["helpful", "hopeless", "exhausted", "embarrassing"], answer: 0, exp: "<strong>Giải thích:</strong> <b>helpful</b> (adj): nhiệt tình giúp đỡ, hữu ích.", trans: "Người dân địa phương rất nhiệt tình giúp đỡ; họ đã chỉ cho chúng tôi đường đúng về khách sạn." },
+      { q: "The situation seemed ______, as the map was torn and we had no signal.", options: ["amazing", "hopeless", "exhilarating", "magnificent"], answer: 1, exp: "<strong>Giải thích:</strong> <b>hopeless</b> (adj): vô vọng (bản đồ bị rách và không có sóng).", trans: "Tình hình có vẻ vô vọng vì bản đồ đã bị rách và chúng tôi không có sóng điện thoại." },
+      { q: "Volunteers built small shelters to support ______ people during the cold winter.", options: ["thrilled", "touched", "homeless", "strict"], answer: 2, exp: "<strong>Giải thích:</strong> <b>homeless</b> (adj): vô gia cư.", trans: "Các tình nguyện viên đã xây dựng những nơi trú ẩn nhỏ để hỗ trợ người vô gia cư trong mùa đông lạnh giá." },
+      { q: "Leaving the camp without water or a map was a completely ______ decision.", options: ["brainless", "enjoyable", "memorable", "touching"], answer: 0, exp: "<strong>Giải thích:</strong> <b>brainless</b> (adj): thiếu suy nghĩ, ngớ ngẩn.", trans: "Rời khỏi khu cắm trại mà không mang nước hay bản đồ là một quyết định hoàn toàn thiếu suy nghĩ." },
+      { q: "Paragliding over the ocean was an ______ experience that I will never forget.", options: ["embarrassing", "exhilarating", "unpleasant", "exhausted"], answer: 1, exp: "<strong>Giải thích:</strong> <b>exhilarating</b> (adj): phấn chấn, hào hứng, đầy phấn khích.", trans: "Dù lượn trên biển là một trải nghiệm đầy phấn khích mà tôi sẽ không bao giờ quên." },
+      { q: "Forgetting my lines in the middle of the school play was the most ______ moment of my life.", options: ["embarrassed", "embarrassing", "thrilling", "exhilarating"], answer: 1, exp: "<strong>Giải thích:</strong> <b>embarrassing</b> (adj đuôi -ing): đáng xấu hổ (mô tả khoảnh khắc/sự việc).", trans: "Quên lời thoại giữa vở kịch của trường là khoảnh khắc đáng xấu hổ nhất trong đời tôi." },
+      { q: "Phong felt really ______ when he accidentally called his teacher \"Mom\".", options: ["embarrassing", "thrilling", "embarrassed", "touching"], answer: 2, exp: "<strong>Giải thích:</strong> <b>embarrassed</b> (adj đuôi -ed): cảm thấy xấu hổ, ngượng ngùng (cảm xúc của người).", trans: "Phong cảm thấy thực sự ngượng ngùng khi vô tình gọi cô giáo là \"Mẹ\"." },
+      { q: "The weather in Da Lat is usually cool and ______ all year round.", options: ["terrible", "pleasant", "unpleasant", "strict"], answer: 1, exp: "<strong>Giải thích:</strong> <b>pleasant</b> (adj): dễ chịu, mát mẻ.", trans: "Thời tiết ở Đà Lạt thường mát mẻ và dễ chịu quanh năm." },
+      { q: "Sleeping in a tent full of mosquitoes was a very ______ experience for me.", options: ["pleasant", "unpleasant", "magnificent", "brilliant"], answer: 1, exp: "<strong>Giải thích:</strong> <b>unpleasant</b> (adj): khó chịu, không dễ chịu.", trans: "Ngủ trong chiếc lều đầy muỗi là một trải nghiệm rất khó chịu đối với tôi." },
+      { q: "Whenever the teacher calls my name suddenly, ______ and I can’t remember the answer.", options: ["I learn by rote", "my mind goes blank", "I give it a try", "I take risks"], answer: 1, exp: "<strong>Giải thích:</strong> <b>my mind goes blank</b>: đầu óc tôi trống rỗng.", trans: "Mỗi khi giáo viên bất ngờ gọi tên tôi, đầu óc tôi trống rỗng và không thể nhớ ra câu trả lời." },
+      { q: "Watching the students say goodbye to their retiring teacher was a truly ______.", options: ["touching moment", "training course", "local speciality", "board game"], answer: 0, exp: "<strong>Giải thích:</strong> <b>touching moment</b>: khoảnh khắc xúc động.", trans: "Nhìn các học sinh nói lời tạm biệt với người giáo viên sắp nghỉ hưu thực sự là một khoảnh khắc xúc động." },
+      { q: "She was deeply ______ when her classmates threw her a surprise birthday party.", options: ["touching", "touched", "thrilling", "helpless"], answer: 1, exp: "<strong>Giải thích:</strong> <b>touched</b> (adj đuôi -ed): cảm động (cảm xúc của người).", trans: "Cô ấy vô cùng cảm động khi các bạn cùng lớp tổ chức cho mình một bữa tiệc sinh nhật bất ngờ." },
+      { q: "I didn't break the vase ______; it slipped out of my hands while I was cleaning it.", options: ["by chance", "by mistake", "on purpose", "along"], answer: 2, exp: "<strong>Giải thích:</strong> <b>on purpose</b>: cố tình, cố ý.", trans: "Tôi không cố tình làm vỡ cái bình; nó bị tuột khỏi tay khi tôi đang lau chùi." },
+      { q: "I met my old primary school teacher ______ at the supermarket yesterday.", options: ["by chance", "on purpose", "by mistake", "along"], answer: 0, exp: "<strong>Giải thích:</strong> <b>by chance</b>: tình cờ, ngẫu nhiên.", trans: "Hôm qua tôi tình cờ gặp lại cô giáo tiểu học cũ ở siêu thị." },
+      { q: "Oops! I think I sent the email to the wrong person ______.", options: ["on purpose", "by mistake", "by chance", "along"], answer: 1, exp: "<strong>Giải thích:</strong> <b>by mistake</b>: do nhầm lẫn, vô ý.", trans: "Ôi! Tôi nghĩ mình đã gửi nhầm email cho người khác do sơ suất." },
+      { q: "All students must ______ their essays to the teacher by 5 p.m. tomorrow.", options: ["explore", "submit", "abolish", "hire"], answer: 1, exp: "<strong>Giải thích:</strong> <b>submit</b> (v): nộp bài (bài luận, báo cáo).", trans: "Tất cả học sinh phải nộp bài luận cho giáo viên trước 5 giờ chiều ngày mai." },
+      { q: "Which phrasal verb has the SAME meaning as \"submit\"?", options: ["put up", "hand in", "figure out", "participate in"], answer: 1, exp: "<strong>Giải thích:</strong> <b>submit = hand in</b>: nộp bài.", trans: "Cụm động từ nào có cùng nghĩa với từ \"submit\" (nộp bài)?" },
+      { q: "The food at that roadside restaurant was ______, so we left without finishing it.", options: ["terrible", "brilliant", "pleasant", "unforgettable"], answer: 0, exp: "<strong>Giải thích:</strong> <b>terrible</b> (adj): tệ hại, kinh khủng.", trans: "Đồ ăn ở quán ven đường đó rất tệ, nên chúng tôi đã rời đi mà không ăn hết." },
+      { q: "Our class trip to Ninh Binh was an ______ journey that we still talk about today.", options: ["unforgettable", "unpleasant", "embarrassed", "exhausted"], answer: 0, exp: "<strong>Giải thích:</strong> <b>unforgettable</b> (adj): không thể nào quên, khó quên.", trans: "Chuyến đi của lớp chúng tôi đến Ninh Bình là một hành trình khó quên mà đến nay chúng tôi vẫn nhắc lại." },
+      { q: "We decided to ______ a bicycle to ride around the ancient town.", options: ["attend", "hire", "abolish", "submit"], answer: 1, exp: "<strong>Giải thích:</strong> <b>hire</b> (v): thuê (xe đạp, thuyền...).", trans: "Chúng tôi quyết định thuê một chiếc xe đạp để đi dạo quanh phố cổ." },
+      { q: "Over 500 students will ______ the school’s English Festival next Sunday.", options: ["attend", "abolish", "bully", "lack"], answer: 0, exp: "<strong>Giải thích:</strong> <b>attend</b> (v): tham dự (sự kiện, lễ hội).", trans: "Hơn 500 học sinh sẽ tham dự Lễ hội Tiếng Anh của trường vào Chủ nhật tới." },
+      { q: "Last July, Tuan joined a two-week summer ______ to improve his survival skills.", options: ["coral reef", "training course", "local speciality", "touching moment"], answer: 1, exp: "<strong>Giải thích:</strong> <b>training course</b>: khóa huấn luyện, khóa đào tạo.", trans: "Tháng Bảy năm ngoái, Tuấn đã tham gia một khóa huấn luyện mùa hè kéo dài hai tuần để cải thiện kỹ năng sinh tồn." },
+      { q: "Every ______ in the army has to wake up early and train hard every morning.", options: ["soldier", "species", "suburb", "journal"], answer: 0, exp: "<strong>Giải thích:</strong> <b>soldier</b> (n): người lính, bộ đội.", trans: "Mỗi người lính trong quân đội đều phải dậy sớm và tập luyện chăm chỉ mỗi sáng." },
+      { q: "Minh was chosen as the ______ because he is very responsible and good at organizing things.", options: ["outskirt", "team leader", "seabed", "campus"], answer: 1, exp: "<strong>Giải thích:</strong> <b>team leader</b>: trưởng nhóm.", trans: "Minh được chọn làm trưởng nhóm vì cậu ấy rất có trách nhiệm và giỏi tổ chức công việc." },
+      { q: "The students gave an amazing ______ of traditional folk songs at the festival.", options: ["lack", "performance", "memory", "area"], answer: 1, exp: "<strong>Giải thích:</strong> <b>performance</b> (n): màn biểu diễn, tiết mục.", trans: "Các học sinh đã mang đến một màn biểu diễn dân ca truyền thống tuyệt vời tại lễ hội." },
+      { q: "The main ______ of this year’s summer camp is \"Protecting Our Environment\".", options: ["theme", "flora", "fauna", "soldier"], answer: 0, exp: "<strong>Giải thích:</strong> <b>theme</b> (n): chủ đề.", trans: "Chủ đề chính của trại hè năm nay là \"Bảo vệ Môi trường của Chúng ta\"." },
+      { q: "Our math teacher is very ______; we must always finish our homework on time.", options: ["helpless", "strict", "homeless", "thrilled"], answer: 1, exp: "<strong>Giải thích:</strong> <b>strict</b> (adj): nghiêm khắc.", trans: "Giáo viên toán của chúng tôi rất nghiêm khắc; chúng tôi luôn phải hoàn thành bài tập về nhà đúng hạn." },
+      { q: "They bought a small house on the ______ of the city to enjoy the quiet countryside air.", options: ["outskirt", "seabed", "campus", "species"], answer: 0, exp: "<strong>Giải thích:</strong> <b>on the outskirt(s) of</b>: ở vùng ngoại ô của thành phố.", trans: "Họ đã mua một ngôi nhà nhỏ ở vùng ngoại ô thành phố để tận hưởng không khí yên tĩnh của vùng quê." },
+      { q: "What does the word \"suburb\" mean?", options: ["Trung tâm thành phố", "Vùng ngoại ô", "Khuôn viên trường", "Đáy biển"], answer: 1, exp: "<strong>Giải thích:</strong> <b>suburb</b> (n): vùng ngoại ô.", trans: "Từ \"suburb\" có nghĩa là vùng ngoại ô." },
+      { q: "Learning English helps you easily ______ people from different countries.", options: ["communicate with", "put up", "figure out", "abolish"], answer: 0, exp: "<strong>Giải thích:</strong> <b>communicate with sb</b>: giao tiếp với ai.", trans: "Học tiếng Anh giúp bạn dễ dàng giao tiếp với mọi người đến từ các quốc gia khác nhau." },
+      { q: "On rainy weekends, my family often sits in the living room and plays a ______ like Monopoly or Chess.", options: ["gong show", "board game", "training course", "coral reef"], answer: 1, exp: "<strong>Giải thích:</strong> <b>board game</b>: trò chơi trên bàn cờ (Cờ tỷ phú, cờ vua...).", trans: "Vào những ngày cuối tuần trời mưa, gia đình tôi thường ngồi ở phòng khách chơi board game như Cờ tỷ phú hoặc Cờ vua." },
+      { q: "It is completely wrong to ______ weaker students at school.", options: ["explore", "attend", "bully", "hire"], answer: 2, exp: "<strong>Giải thích:</strong> <b>bully</b> (v): bắt nạt.", trans: "Bắt nạt những học sinh yếu thế hơn ở trường là hoàn toàn sai trái." },
+      { q: "After hiking for six hours up the mountain, everyone felt completely ______.", options: ["exhausted", "thrilled", "amazing", "exhilarating"], answer: 0, exp: "<strong>Giải thích:</strong> <b>exhausted</b> (adj): kiệt sức.", trans: "Sau sáu giờ leo núi, mọi người đều cảm thấy hoàn toàn kiệt sức." },
+      { q: "Which phrase means the SAME as \"exhausted\"?", options: ["brilliant", "tired out", "enjoyable", "touched"], answer: 1, exp: "<strong>Giải thích:</strong> <b>exhausted = tired out</b>: kiệt sức, mệt lả.", trans: "Cụm từ nào đồng nghĩa với \"exhausted\" (kiệt sức)?" },
+      { q: "Many remote villages still ______ clean water and electricity.", options: ["submit", "hire", "lack", "attend"], answer: 2, exp: "<strong>Giải thích:</strong> <b>lack</b> (v): thiếu (nước sạch, điện).", trans: "Nhiều ngôi làng vùng sâu vùng xa vẫn còn thiếu nước sạch và điện." },
+      { q: "His failure in the exam was mainly due to a ______ confidence.", options: ["lack of", "touch of", "theme of", "suburb of"], answer: 0, exp: "<strong>Giải thích:</strong> <b>a lack of + N</b>: sự thiếu hụt cái gì.", trans: "Việc cậu ấy thi trượt chủ yếu là do thiếu sự tự tin." },
+      { q: "That photo brings back a happy ______ of our graduation day.", options: ["memory", "species", "soldier", "flora"], answer: 0, exp: "<strong>Giải thích:</strong> <b>memory</b> (n): kỷ niệm, ký ức.", trans: "Bức ảnh đó gợi lại một kỷ niệm hạnh phúc về ngày tốt nghiệp của chúng tôi." },
+      { q: "You should sometimes ______ and try something new if you want to grow.", options: ["take risks", "learn by rote", "hand in", "put up"], answer: 0, exp: "<strong>Giải thích:</strong> <b>take risks</b>: mạo hiểm, chấp nhận rủi ro.", trans: "Đôi khi bạn nên chấp nhận rủi ro và thử điều gì đó mới mẻ nếu muốn trưởng thành hơn." },
+      { q: "All students are encouraged to ______ outdoor activities after school.", options: ["participate in", "communicate with", "abolish", "explore"], answer: 0, exp: "<strong>Giải thích:</strong> <b>participate in</b>: tham gia vào.", trans: "Tất cả học sinh đều được khuyến khích tham gia vào các hoạt động ngoài trời sau giờ học." },
+      { q: "Don't be afraid to make mistakes! Just ______ and speak English.", options: ["give it a go", "go blank", "lack of", "learn by rote"], answer: 0, exp: "<strong>Giải thích:</strong> <b>give it a go</b>: cứ thử làm xem.", trans: "Đừng sợ mắc lỗi! Cứ thử đi và nói tiếng Anh nhé." },
+      { q: "What does \"give it a try\" mean?", options: ["Từ bỏ", "Thử làm gì đó", "Cố tình làm", "Nộp bài"], answer: 1, exp: "<strong>Giải thích:</strong> <b>give it a try</b>: thử làm gì đó.", trans: "Cụm từ \"give it a try\" có nghĩa là thử làm gì đó." },
+      { q: "During the trip, Hoa kept a travel ______ to write down everything she saw and felt.", options: ["journal", "seabed", "outskirt", "coral reef"], answer: 0, exp: "<strong>Giải thích:</strong> <b>journal</b> (n): nhật ký hành trình.", trans: "Trong suốt chuyến đi, Hoa đã giữ một cuốn nhật ký du lịch để ghi lại mọi thứ cô ấy nhìn thấy và cảm nhận." },
+      { q: "It took me an hour to ______ how to solve this difficult math problem.", options: ["hand in", "figure out", "put up", "bully"], answer: 1, exp: "<strong>Giải thích:</strong> <b>figure out</b>: tìm ra cách giải quyết, hiểu ra.", trans: "Tôi mất một tiếng đồng hồ để tìm ra cách giải bài toán khó này." },
+      { q: "What does the verb \"abolish\" mean?", options: ["Thành lập, xây dựng", "Bãi bỏ, hủy bỏ", "Tham gia vào", "Giao tiếp với"], answer: 1, exp: "<strong>Giải thích:</strong> <b>abolish</b> (v): bãi bỏ, hủy bỏ (luật lệ, tục lệ...).", trans: "Động từ \"abolish\" có nghĩa là bãi bỏ, hủy bỏ." }
     ];
 
     function shuffleArray(arr) {
@@ -729,12 +735,17 @@
 
       const fb = document.getElementById("feedbackBanner");
       if (answered) {
+        const detailHtml = `
+          <div class="exp-detail">
+            <div>💡 ${q.exp}</div>
+            <div style="margin-top:5px;">🌐 <strong>Dịch nghĩa:</strong> ${q.trans}</div>
+          </div>`;
         if (picked === q.answer) {
           fb.className = "feedback-banner show ok";
-          fb.innerHTML = `💎 <strong>Chính xác!</strong> +200.000đ tiền thưởng!<br>💡 ${q.exp}`;
+          fb.innerHTML = `💎 <strong>Chính xác!</strong> +200.000đ tiền thưởng!${detailHtml}`;
         } else {
           fb.className = "feedback-banner show no";
-          fb.innerHTML = `❌ <strong>Chưa đúng!</strong> Đáp án đúng là <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong><br>💡 ${q.exp}`;
+          fb.innerHTML = `❌ <strong>Chưa đúng!</strong> Đáp án đúng là <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong>${detailHtml}`;
         }
       } else {
         fb.className = "feedback-banner";
@@ -806,7 +817,10 @@
         d.innerHTML = `
           <div class="review-q">${q.num}. ${q.q}</div>
           <div style="font-size:0.86rem; font-weight:700;">Bạn chọn: <span style="color:${isOk?'#4ade80':'#f87171'}">${picked===null?'Chưa chọn':letters[picked]+'. '+q.options[picked]}</span> | Đúng: <span style="color:#4ade80">${letters[q.answer]}. ${q.options[q.answer]}</span></div>
-          <div class="review-exp">💡 ${q.exp}</div>`;
+          <div class="review-exp">
+            <div>💡 ${q.exp}</div>
+            <div style="margin-top:4px;">🌐 <strong style="color:#facc15;">Dịch nghĩa:</strong> ${q.trans}</div>
+          </div>`;
         box.appendChild(d);
       });
     }
