@@ -189,6 +189,12 @@
       font-size: clamp(1.25rem, 2.8vw, 1.85rem); font-weight: 900; color: var(--neon-gold);
       line-height: 1.35; text-shadow: 0 0 14px rgba(250, 204, 21, 0.4);
     }
+    .signal-meaning {
+      display: none; margin-top: 10px; font-size: 1rem; font-weight: 800;
+      color: #67e8f9; background: rgba(2, 6, 23, 0.65); padding: 6px 14px;
+      border-radius: 999px; border: 1.5px solid rgba(34, 211, 238, 0.5);
+    }
+    .signal-meaning.show { display: inline-block; animation: fadeIn 0.22s ease; }
 
     .lifelines { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 12px; }
     .hint-box {
@@ -219,7 +225,7 @@
 
     .feedback-banner {
       display: none; border-radius: 12px; padding: 12px 14px; font-weight: 700; font-size: 0.93rem;
-      margin-bottom: 10px; line-height: 1.5; border: 2px solid;
+      margin-bottom: 10px; line-height: 1.55; border: 2px solid;
     }
     .feedback-banner.show { display: block; animation: fadeIn 0.2s ease; }
     .feedback-banner.ok { background: rgba(22, 163, 74, 0.22); border-color: var(--neon-green); color: #dcfce7; }
@@ -266,7 +272,7 @@
     }
     .review-item.wrong { border-left-color: var(--neon-red); }
     .review-q { font-weight: 800; color: var(--neon-gold); margin-bottom: 4px; font-size: 0.94rem; }
-    .review-exp { font-size: 0.86rem; color: #cbd5e1; margin-top: 4px; }
+    .review-exp { font-size: 0.86rem; color: #cbd5e1; margin-top: 4px; line-height: 1.5; }
 
     .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(2, 6, 23, 0.85); z-index: 1000; align-items: center; justify-content: center; padding: 16px; }
     .modal-overlay.show { display: flex; }
@@ -284,7 +290,7 @@
         <div class="brand-icon">🚀</div>
         <div>
           <div class="brand-title">DU HÀNH THỜI GIAN – 60 DẤU HIỆU THÌ</div>
-          <div class="brand-sub">HTĐ • HTTD • HTHT • TLĐ • QKTD | Tự động đảo đề &amp; gửi điểm</div>
+          <div class="brand-sub">Chọn đáp án xong tự dịch nghĩa dấu hiệu • Đảo đề &amp; tự gửi điểm</div>
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
@@ -300,7 +306,7 @@
           <div>
             <h1 class="hero-title">Khởi Hành Tàu Vũ Trụ Thời Gian!</h1>
             <p class="hero-desc">
-              Đọc tín hiệu thời gian trên radar để chọn đúng <strong>cổng thì</strong> (<strong>HTĐ, HTTD, HTHT, TLĐ, QKTD</strong>). Trả lời đúng tàu sẽ tăng tốc tiến gần hành tinh đích và nổ sao chúc mừng!
+              Đọc tín hiệu thời gian trên radar để chọn đúng <strong>cổng thì</strong> (<strong>HTĐ, HTTD, HTHT, TLĐ, QKTD</strong>). Ngay khi chọn đáp án, hệ thống sẽ <strong>tự động dịch nghĩa tiếng Việt</strong> của dấu hiệu đó!
             </p>
             <div class="input-row">
               <div class="field-group">
@@ -315,7 +321,7 @@
             <div id="homeError" class="inline-error">⚠️ Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi phóng tàu!</div>
             <div class="rule-note">
               ⏱️ Thời gian: <strong>35 phút</strong> • 60 tín hiệu thời gian • Đảo ngẫu nhiên cả câu và <strong>A, B, C, D</strong>.<br>
-              💡 Có sẵn nút <strong>Gợi ý nhanh</strong> và <strong>50:50</strong> (loại bỏ 2 đáp án nhiễu).<br>
+              🌐 Ấn chọn key xong sẽ <strong>hiện bản dịch tiếng Việt</strong> của dấu hiệu ngay lập tức.<br>
               📊 <strong>Tự động gửi điểm</strong> về Google Sheets của cô Chung • Chống thoát tab tối đa <strong>3 lần</strong>.
             </div>
             <button type="button" class="btn-neon btn-gold" style="font-size:1.05rem; padding:12px 26px;" onclick="startExam()">
@@ -360,6 +366,7 @@
         <div class="signal-box" id="signalBox">
           <div class="signal-label">Tín hiệu phát hiện được:</div>
           <div class="signal-phrase" id="signalPhrase">over the past few years</div>
+          <div class="signal-meaning" id="signalMeaning"></div>
         </div>
 
         <div class="lifelines">
@@ -409,7 +416,7 @@
       </div>
 
       <div class="card">
-        <h2 style="font-size:1.15rem; font-weight:900; color:var(--neon-cyan); margin-bottom:10px;">📘 Đáp án &amp; Giải thích 60 dấu hiệu thời gian</h2>
+        <h2 style="font-size:1.15rem; font-weight:900; color:var(--neon-cyan); margin-bottom:10px;">📘 Đáp án, Dịch nghĩa &amp; Giải thích (60 câu)</h2>
         <div class="review-controls">
           <button type="button" class="filter-btn active" id="flt-all" onclick="filterReview('all')">Tất cả (60)</button>
           <button type="button" class="filter-btn" id="flt-wrong" onclick="filterReview('wrong')">Câu sai / Bỏ trống</button>
@@ -463,66 +470,66 @@
     };
 
     const RAW_ITEMS = [
-      { p: "over the past few years", t: "HTHT" },
-      { p: "at 8 p.m. last night", t: "QKTD" },
-      { p: "twice a week", t: "HTĐ" },
-      { p: "since 2020", t: "HTHT" },
-      { p: "while (hai hành động đang diễn ra song song trong quá khứ)", t: "QKTD" },
-      { p: "Look!", t: "HTTD" },
-      { p: "This is the first time...", t: "HTHT" },
-      { p: "tomorrow", t: "TLĐ" },
-      { p: "at this time yesterday", t: "QKTD" },
-      { p: "several times", t: "HTHT" },
-      { p: "every morning", t: "HTĐ" },
-      { p: "all morning yesterday", t: "QKTD" },
-      { p: "already", t: "HTHT" },
-      { p: "now", t: "HTTD" },
-      { p: "recently", t: "HTHT" },
-      { p: "from 2 p.m. to 4 p.m. yesterday", t: "QKTD" },
-      { p: "next week", t: "TLĐ" },
-      { p: "three times (tính đến hiện tại)", t: "HTHT" },
-      { p: "usually", t: "HTĐ" },
-      { p: "at 7 a.m. last Monday", t: "QKTD" },
-      { p: "yet", t: "HTHT" },
-      { p: "at the moment", t: "HTTD" },
-      { p: "in recent years", t: "HTHT" },
-      { p: "at that time (trong quá khứ)", t: "QKTD" },
-      { p: "in 2030", t: "TLĐ" },
-      { p: "for 5 years", t: "HTHT" },
-      { p: "three times a month", t: "HTĐ" },
-      { p: "at 10 o'clock last Sunday", t: "QKTD" },
-      { p: "just", t: "HTHT" },
-      { p: "right now", t: "HTTD" },
-      { p: "It is the second time...", t: "HTHT" },
-      { p: "all day yesterday", t: "QKTD" },
-      { p: "always", t: "HTĐ" },
-      { p: "lately", t: "HTHT" },
-      { p: "next month", t: "TLĐ" },
-      { p: "at this moment last week", t: "QKTD" },
-      { p: "in the last few months", t: "HTHT" },
-      { p: "Listen!", t: "HTTD" },
-      { p: "ever", t: "HTHT" },
-      { p: "at noon yesterday", t: "QKTD" },
-      { p: "often", t: "HTĐ" },
-      { p: "so far", t: "HTHT" },
-      { p: "when (một hành động đang diễn ra thì hành động khác xen vào trong quá khứ)", t: "QKTD" },
-      { p: "in the future", t: "TLĐ" },
-      { p: "up to now", t: "HTHT" },
-      { p: "between 7 p.m. and 9 p.m. last night", t: "QKTD" },
-      { p: "twice (tính đến hiện tại)", t: "HTHT" },
-      { p: "at present", t: "HTTD" },
-      { p: "many times", t: "HTHT" },
-      { p: "at midnight yesterday", t: "QKTD" },
-      { p: "sometimes", t: "HTĐ" },
-      { p: "during the last 5 years", t: "HTHT" },
-      { p: "soon", t: "TLĐ" },
-      { p: "at 6 p.m. two days ago", t: "QKTD" },
-      { p: "up to the present", t: "HTHT" },
-      { p: "Keep silent!", t: "HTTD" },
-      { p: "before (đứng cuối câu, mang nghĩa \"trước đây\")", t: "HTHT" },
-      { p: "all evening last Saturday", t: "QKTD" },
-      { p: "I think / I promise", t: "TLĐ" },
-      { p: "since I was a child", t: "HTHT" }
+      { p: "over the past few years", m: "trong vài năm qua", t: "HTHT" },
+      { p: "at 8 p.m. last night", m: "lúc 8 giờ tối hôm qua", t: "QKTD" },
+      { p: "twice a week", m: "hai lần một tuần", t: "HTĐ" },
+      { p: "since 2020", m: "kể từ năm 2020", t: "HTHT" },
+      { p: "while (hai hành động đang diễn ra song song trong quá khứ)", m: "trong khi", t: "QKTD" },
+      { p: "Look!", m: "Nhìn kìa!", t: "HTTD" },
+      { p: "This is the first time...", m: "Đây là lần đầu tiên...", t: "HTHT" },
+      { p: "tomorrow", m: "ngày mai", t: "TLĐ" },
+      { p: "at this time yesterday", m: "vào giờ này ngày hôm qua", t: "QKTD" },
+      { p: "several times", m: "một vài lần", t: "HTHT" },
+      { p: "every morning", m: "mỗi buổi sáng", t: "HTĐ" },
+      { p: "all morning yesterday", m: "suốt buổi sáng hôm qua", t: "QKTD" },
+      { p: "already", m: "đã rồi", t: "HTHT" },
+      { p: "now", m: "bây giờ", t: "HTTD" },
+      { p: "recently", m: "gần đây", t: "HTHT" },
+      { p: "from 2 p.m. to 4 p.m. yesterday", m: "từ 2 giờ đến 4 giờ chiều hôm qua", t: "QKTD" },
+      { p: "next week", m: "tuần tới", t: "TLĐ" },
+      { p: "three times (tính đến hiện tại)", m: "ba lần (tính đến nay)", t: "HTHT" },
+      { p: "usually", m: "thường xuyên", t: "HTĐ" },
+      { p: "at 7 a.m. last Monday", m: "lúc 7 giờ sáng thứ Hai tuần trước", t: "QKTD" },
+      { p: "yet", m: "chưa / rồi (trong câu phủ định, nghi vấn)", t: "HTHT" },
+      { p: "at the moment", m: "ngay lúc này", t: "HTTD" },
+      { p: "in recent years", m: "trong những năm gần đây", t: "HTHT" },
+      { p: "at that time (trong quá khứ)", m: "vào lúc đó (trong quá khứ)", t: "QKTD" },
+      { p: "in 2030", m: "vào năm 2030", t: "TLĐ" },
+      { p: "for 5 years", m: "trong 5 năm (khoảng thời gian)", t: "HTHT" },
+      { p: "three times a month", m: "ba lần một tháng", t: "HTĐ" },
+      { p: "at 10 o'clock last Sunday", m: "lúc 10 giờ Chủ nhật tuần trước", t: "QKTD" },
+      { p: "just", m: "vừa mới", t: "HTHT" },
+      { p: "right now", m: "ngay bây giờ", t: "HTTD" },
+      { p: "It is the second time...", m: "Đây là lần thứ hai...", t: "HTHT" },
+      { p: "all day yesterday", m: "suốt cả ngày hôm qua", t: "QKTD" },
+      { p: "always", m: "luôn luôn", t: "HTĐ" },
+      { p: "lately", m: "gần đây, dạo gần đây", t: "HTHT" },
+      { p: "next month", m: "tháng tới", t: "TLĐ" },
+      { p: "at this moment last week", m: "vào đúng lúc này tuần trước", t: "QKTD" },
+      { p: "in the last few months", m: "trong vài tháng gần đây", t: "HTHT" },
+      { p: "Listen!", m: "Nghe kìa!", t: "HTTD" },
+      { p: "ever", m: "đã từng", t: "HTHT" },
+      { p: "at noon yesterday", m: "vào buổi trưa hôm qua", t: "QKTD" },
+      { p: "often", m: "thường xuyên", t: "HTĐ" },
+      { p: "so far", m: "cho đến nay", t: "HTHT" },
+      { p: "when (một hành động đang diễn ra thì hành động khác xen vào trong quá khứ)", m: "khi", t: "QKTD" },
+      { p: "in the future", m: "trong tương lai", t: "TLĐ" },
+      { p: "up to now", m: "cho đến bây giờ", t: "HTHT" },
+      { p: "between 7 p.m. and 9 p.m. last night", m: "trong khoảng từ 7 giờ đến 9 giờ tối qua", t: "QKTD" },
+      { p: "twice (tính đến hiện tại)", m: "hai lần (tính đến nay)", t: "HTHT" },
+      { p: "at present", m: "hiện tại", t: "HTTD" },
+      { p: "many times", m: "nhiều lần", t: "HTHT" },
+      { p: "at midnight yesterday", m: "vào nửa đêm hôm qua", t: "QKTD" },
+      { p: "sometimes", m: "thỉnh thoảng", t: "HTĐ" },
+      { p: "during the last 5 years", m: "trong suốt 5 năm qua", t: "HTHT" },
+      { p: "soon", m: "chẳng bao lâu nữa / sớm thôi", t: "TLĐ" },
+      { p: "at 6 p.m. two days ago", m: "lúc 6 giờ chiều hai ngày trước", t: "QKTD" },
+      { p: "up to the present", m: "cho đến hiện tại", t: "HTHT" },
+      { p: "Keep silent!", m: "Hãy giữ im lặng!", t: "HTTD" },
+      { p: "before (đứng cuối câu, mang nghĩa \"trước đây\")", m: "trước đây", t: "HTHT" },
+      { p: "all evening last Saturday", m: "suốt buổi tối thứ Bảy tuần trước", t: "QKTD" },
+      { p: "I think / I promise", m: "tôi nghĩ / tôi hứa", t: "TLĐ" },
+      { p: "since I was a child", m: "kể từ khi tôi còn nhỏ", t: "HTHT" }
     ];
 
     function shuffleArray(arr) {
@@ -542,6 +549,7 @@
         return {
           num: idx + 1,
           phrase: item.p,
+          meaning: item.m,
           tenseKey: item.t,
           options,
           answer: optionKeys.indexOf(item.t),
@@ -578,7 +586,6 @@
       } catch (e) {}
     }
 
-    // Starfield & laser burst FX
     const starCanvas = document.getElementById("starCanvas");
     const sCtx = starCanvas.getContext("2d");
     let stars = [], sparks = [];
@@ -767,6 +774,16 @@
 
       document.getElementById("qNumber").textContent = `Câu ${q.num} / ${QUESTIONS.length}`;
       document.getElementById("signalPhrase").textContent = q.phrase;
+
+      const meaningEl = document.getElementById("signalMeaning");
+      if (answered) {
+        meaningEl.innerHTML = `🌐 Nghĩa: ${q.meaning}`;
+        meaningEl.classList.add("show");
+      } else {
+        meaningEl.textContent = "";
+        meaningEl.classList.remove("show");
+      }
+
       document.getElementById("hintBox").classList.remove("show");
       document.getElementById("btn5050").disabled = answered;
 
@@ -789,12 +806,13 @@
 
       const fb = document.getElementById("feedbackBanner");
       if (answered) {
+        const transLine = `🌐 <strong>Dịch dấu hiệu:</strong> "${q.phrase}" → <strong>${q.meaning}</strong>`;
         if (picked === q.answer) {
           fb.className = "feedback-banner show ok";
-          fb.innerHTML = `🚀 <strong>Chính xác!</strong> (+10 điểm năng lượng)<br>💡 ${q.hint}`;
+          fb.innerHTML = `🚀 <strong>Chính xác!</strong> (+10 điểm năng lượng)<br>${transLine}<br>💡 ${q.hint}`;
         } else {
           fb.className = "feedback-banner show no";
-          fb.innerHTML = `💥 <strong>Chưa đúng!</strong> Đáp án đúng là <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong><br>💡 ${q.hint}`;
+          fb.innerHTML = `💥 <strong>Chưa đúng!</strong> Đáp án đúng là <strong>${letters[q.answer]}. ${q.options[q.answer]}</strong><br>${transLine}<br>💡 ${q.hint}`;
         }
       } else {
         fb.className = "feedback-banner";
@@ -862,7 +880,7 @@
         const d = document.createElement("div");
         d.className = "review-item" + (isOk ? "" : " wrong");
         d.innerHTML = `
-          <div class="review-q">${q.num}. ${q.phrase}</div>
+          <div class="review-q">${q.num}. ${q.phrase} <span style="color:#67e8f9; font-weight:700;">— ${q.meaning}</span></div>
           <div style="font-size:0.86rem; font-weight:700;">Bạn chọn: <span style="color:${isOk?'#4ade80':'#f87171'}">${picked===null?'Chưa chọn':letters[picked]+'. '+q.options[picked]}</span> | Đúng: <span style="color:#4ade80">${letters[q.answer]}. ${q.options[q.answer]}</span></div>
           <div class="review-exp">💡 ${q.hint}</div>`;
         box.appendChild(d);
