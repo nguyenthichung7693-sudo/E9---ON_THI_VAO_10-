@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎧 BÀI NGHE TIẾNG ANH – PART 1 &amp; PART 2 (8 CÂU) – MS. CHUNG</title>
+  <style>
+    :root {
+      --bg-1: #0c4a6e;
+      --accent: #0284c7;
+      --accent-dark: #075985;
+      --green: #16a34a;
+      --red: #dc2626;
+      --amber: #d97706;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #bae6fd;
+      --shadow: 0 10px 26px rgba(12, 74, 110, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #e0f2fe 0%, #f0f9ff 55%, #f8fafc 100%);
+      background-attachment: fixed;
+      color: var(--text);
+      min-height: 100vh;
+      padding: 14px 12px 48px;
+    }
+
+    .container { max-width: 920px; margin: 0 auto; }
+
+    .header {
+      background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 60%, #0d9488 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .header h1 { font-size: clamp(1.25rem, 2.8vw, 1.75rem); font-weight: 900; margin-bottom: 4px; }
+    .header p { font-size: 0.92rem; color: #e0f2fe; font-weight: 600; }
+    .teacher-badge {
+      background: rgba(255,255,255,0.18);
+      border: 1.5px solid rgba(255,255,255,0.4);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    .card {
+      background: var(--card);
+      border: 2.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 12px;
+    }
+    @media (max-width: 600px) { .info-grid { grid-template-columns: 1fr; } }
+    .field label {
+      display: block; font-size: 0.86rem; font-weight: 800; color: #0369a1; margin-bottom: 5px;
+    }
+    .field input {
+      width: 100%; padding: 11px 13px; border-radius: 11px;
+      border: 2px solid #bae6fd; font-size: 1rem; font-weight: 700; outline: none;
+    }
+    .field input:focus { border-color: var(--accent); background: #f0f9ff; }
+
+    .part-title {
+      font-size: 1.15rem; font-weight: 900; color: #0369a1;
+      border-left: 6px solid #0284c7; padding-left: 12px; margin-bottom: 10px;
+    }
+    .part-desc { font-size: 0.92rem; color: var(--muted); font-weight: 600; margin-bottom: 14px; line-height: 1.5; }
+
+    .audio-box {
+      background: #f0f9ff; border: 2px dashed #0284c7; border-radius: 14px;
+      padding: 12px 14px; margin-bottom: 16px;
+    }
+    .audio-box-title { font-size: 0.86rem; font-weight: 800; color: #0c4a6e; margin-bottom: 8px; }
+    .audio-box audio { width: 100%; margin-bottom: 6px; }
+    .audio-note { font-size: 0.78rem; color: #64748b; font-weight: 600; }
+
+    .q-block {
+      background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 12px;
+      transition: border-color 0.15s;
+    }
+    .q-block.is-correct { border-color: var(--green); background: #f0fdf4; }
+    .q-block.is-wrong { border-color: var(--red); background: #fef2f2; }
+
+    .q-title { font-size: 1rem; font-weight: 800; color: #0f172a; margin-bottom: 10px; line-height: 1.45; }
+
+    .opts-row {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+    }
+    @media (max-width: 600px) { .opts-row { grid-template-columns: 1fr; } }
+    .opts-tf { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .opt-label {
+      display: flex; align-items: center; gap: 8px;
+      background: #fff; border: 2px solid #cbd5e1; border-radius: 11px;
+      padding: 9px 12px; font-weight: 700; font-size: 0.94rem; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .opt-label:hover { border-color: var(--accent); background: #f0f9ff; }
+    .opt-label input { accent-color: #0284c7; width: 17px; height: 17px; cursor: pointer; }
+    .opt-label.ans-correct { border-color: var(--green); background: #dcfce7; color: #14532d; }
+    .opt-label.ans-wrong { border-color: var(--red); background: #fee2e2; color: #991b1b; }
+
+    .q-explain {
+      display: none; margin-top: 10px; padding: 9px 12px; border-radius: 10px;
+      background: #fff; border-left: 4px solid #0284c7; font-size: 0.88rem; line-height: 1.5; color: #1e293b;
+    }
+    .q-explain.show { display: block; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 16px; }
+    .btn {
+      border: none; border-radius: 13px; padding: 12px 24px; font-size: 1rem; font-weight: 900;
+      cursor: pointer; font-family: inherit; transition: transform 0.1s;
+    }
+    .btn:active { transform: translateY(2px); }
+    .btn-primary { background: linear-gradient(180deg, #0ea5e9, #0284c7); color: #fff; box-shadow: 0 4px 0 #075985; }
+    .btn-secondary { background: #e2e8f0; color: #0f172a; box-shadow: 0 4px 0 #94a3b8; }
+
+    .error-msg {
+      display: none; background: #fee2e2; border: 2px solid #dc2626; color: #991b1b;
+      padding: 10px 14px; border-radius: 11px; font-weight: 800; font-size: 0.9rem; margin-top: 12px; text-align: center;
+    }
+    .error-msg.show { display: block; }
+
+    #resultBox {
+      display: none; text-align: center; background: #f0fdf4; border: 3px solid #16a34a;
+      border-radius: 18px; padding: 20px; margin-bottom: 16px;
+    }
+    #resultBox.show { display: block; }
+    .big-score { font-size: 3rem; font-weight: 900; color: #15803d; line-height: 1.1; margin: 6px 0; }
+    .sheet-note {
+      display: inline-block; margin-top: 8px; background: #dcfce7; color: #14532d;
+      padding: 6px 14px; border-radius: 999px; font-weight: 800; font-size: 0.85rem;
+    }
+
+    .script-box {
+      display: none; margin-top: 12px; background: #fefce8; border: 2px solid #eab308;
+      border-radius: 12px; padding: 14px; font-size: 0.88rem; line-height: 1.65; color: #1e293b;
+    }
+    .script-box.show { display: block; }
+    .script-box h4 { color: #854d0e; margin-bottom: 6px; font-size: 0.94rem; }
+
+    .footer { text-align: center; font-size: 0.84rem; color: var(--muted); font-weight: 700; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>🎧 BÀI TẬP NGHE TIẾNG ANH – A. LISTENING</h1>
+        <p>Part 1 (Trắc nghiệm 1–4) &amp; Part 2 (Đúng/Sai 5–8) • Nộp bài xem Key &amp; Giải thích ngay</p>
+      </div>
+      <div class="teacher-badge">👩‍🏫 Cô Nguyễn Thị Chung • Zalo: 0967087749</div>
+    </header>
+
+    <!-- THÔNG TIN HỌC SINH -->
+    <section class="card">
+      <div class="info-grid">
+        <div class="field">
+          <label for="studentName">👤 Họ và tên học sinh *</label>
+          <input type="text" id="studentName" placeholder="Ví dụ: Nguyễn Minh Anh" />
+        </div>
+        <div class="field">
+          <label for="studentClass">🏫 Lớp *</label>
+          <input type="text" id="studentClass" placeholder="Ví dụ: 9A1" />
+        </div>
+      </div>
+      <div id="formError" class="error-msg">⚠️ Vui lòng nhập đầy đủ Họ và tên và Lớp trước khi nộp bài!</div>
+    </section>
+
+    <!-- KẾT QUẢ -->
+    <section id="resultBox">
+      <div style="font-size:0.88rem; font-weight:900; color:#166534; text-transform:uppercase;">🎉 Kết quả bài nghe</div>
+      <div class="big-score"><span id="score10">0</span> <span style="font-size:1.3rem; color:#475569;">/ 10</span></div>
+      <div style="font-size:1rem; font-weight:800; color:#0f172a;" id="scoreDetail">Đúng 0 / 8 câu</div>
+      <div class="sheet-note">✅ Đã mở khóa đáp án (Key), giải thích chi tiết &amp; gửi điểm về Google Sheets!</div>
+    </section>
+
+    <!-- PART 1 -->
+    <section class="card">
+      <div class="part-title">PART 1: Multiple Choice (Questions 1 – 4)</div>
+      <p class="part-desc">Listen to the recording and mark the letter <b>A, B, C, or D</b> to indicate the correct answer to each of the following questions. <i>(You will hear the recording TWICE.)</i></p>
+
+      <div class="audio-box">
+        <div class="audio-box-title">🔊 File nghe Part 1 (part1.mp3)</div>
+        <audio controls preload="none">
+          <source src="part1.mp3" type="audio/mpeg" />
+          Trình duyệt của bạn không hỗ trợ phát audio.
+        </audio>
+        <div class="audio-note">💡 Cô tải file audio Part 1 lên cùng thư mục GitHub và đặt tên là <code>part1.mp3</code> để học sinh bấm nghe trực tiếp.</div>
+      </div>
+
+      <div id="part1Container"></div>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="card">
+      <div class="part-title">PART 2: True or False (Questions 5 – 8)</div>
+      <p class="part-desc">Listen to Adam talking about a cooking class he did and decide whether the following statements are <b>True (T)</b> or <b>False (F)</b>. <i>(You will hear the conversation TWICE.)</i></p>
+
+      <div class="audio-box">
+        <div class="audio-box-title">🔊 File nghe Part 2 (part2.mp3)</div>
+        <audio controls preload="none">
+          <source src="part2.mp3" type="audio/mpeg" />
+          Trình duyệt của bạn không hỗ trợ phát audio.
+        </audio>
+        <div class="audio-note">💡 Cô tải file audio Part 2 lên cùng thư mục GitHub và đặt tên là <code>part2.mp3</code> để học sinh bấm nghe trực tiếp.</div>
+      </div>
+
+      <div id="part2Container"></div>
+
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="submitBtn" onclick="submitListening()">✅ Nộp bài &amp; Xem Key ngay</button>
+        <button type="button" class="btn btn-secondary" id="resetBtn" onclick="resetListening()" style="display:none;">🔄 Làm lại</button>
+        <button type="button" class="btn btn-secondary" id="scriptBtn" onclick="toggleScript()" style="display:none;">📜 Xem Tapescript</button>
+      </div>
+
+      <div id="tapescriptBox" class="script-box">
+        <h4>📜 Tapescript tham khảo</h4>
+        <p><b>Part 1:</b><br>
+        1. Man: Oh no! I haven't got my phone... I put it down on the seat while I was putting my jacket on (in the taxi).<br>
+        2. Boy: I'm going to have fish now. — Girl: That's a good idea. I'll have the same as you.<br>
+        3. Girl: Has it stopped raining yet? — Boy: Yes, but it's still really windy.<br>
+        4. Anna: Don't worry. I'll lend you my umbrella. — Kurt: Thanks, Anna.</p>
+        <p style="margin-top:8px;"><b>Part 2 (Adam's cooking class):</b><br>
+        • Adam: <i>"I don't want to be a chef like her (my mother)."</i> → Q5: False<br>
+        • Adam: <i>"...making dishes can be great fun."</i> → Q6: True<br>
+        • Adam: <i>"It took me only three hours to make a very special meal..."</i> → Q7: True<br>
+        • Adam: <i>"There were fourteen (14) of us..."</i> → Q8: False</p>
+      </div>
+    </section>
+
+    <div class="footer">🎧 A. Listening (Part 1 &amp; Part 2) • Cô Nguyễn Thị Chung (Zalo: 0967087749)</div>
+  </div>
+
+  <script>
+    const SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbz-o2OnhNRY3__3IHZIZTpP8ZaKav9W0JkBgyhePxwgzT2p2ZFiPjpwc1eNYfzlCSpOmw/exec";
+    const EXAM_NAME = "Listening Part 1 & Part 2 (8 câu)";
+
+    const QUESTIONS = [
+      {
+        part: 1, num: 1,
+        text: "Where has the man left his mobile phone?",
+        options: [
+          { key: "A", label: "In his jacket pocket" },
+          { key: "B", label: "On a table in the library" },
+          { key: "C", label: "On the seat in a taxi" },
+          { key: "D", label: "On a table in the kitchen" }
+        ],
+        answer: "C",
+        exp: "Người đàn ông nói: <i>“I put it down on the seat while I was putting my jacket on”</i> (khi hai người còn ở trên xe taxi)."
+      },
+      {
+        part: 1, num: 2,
+        text: "What will the girl eat?",
+        options: [
+          { key: "A", label: "Pizza" },
+          { key: "B", label: "Salad" },
+          { key: "C", label: "Chicken" },
+          { key: "D", label: "Fish" }
+        ],
+        answer: "D",
+        exp: "Bạn nam chọn cá (<i>“I’m going to have fish now”</i>) và bạn nữ nói <i>“I’ll have the same as you”</i> (mình sẽ ăn giống bạn)."
+      },
+      {
+        part: 1, num: 3,
+        text: "What is the weather like now?",
+        options: [
+          { key: "A", label: "It is raining" },
+          { key: "B", label: "It is snowing" },
+          { key: "C", label: "It is windy" },
+          { key: "D", label: "It is sunny" }
+        ],
+        answer: "C",
+        exp: "Khi bạn nữ hỏi đã tạnh mưa chưa, bạn nam trả lời: <i>“Yes, but it’s still really windy.”</i>"
+      },
+      {
+        part: 1, num: 4,
+        text: "What does Kurt borrow?",
+        options: [
+          { key: "A", label: "A jacket" },
+          { key: "B", label: "An umbrella" },
+          { key: "C", label: "A cap" },
+          { key: "D", label: "A scarf" }
+        ],
+        answer: "B",
+        exp: "Anna nói: <i>“Don’t worry. I’ll lend you my umbrella.”</i> → Kurt mượn một chiếc ô."
+      },
+      {
+        part: 2, num: 5,
+        text: "Adam wants to be a chef like his mother.",
+        options: [
+          { key: "A", label: "T (True)" },
+          { key: "B", label: "F (False)" }
+        ],
+        answer: "B",
+        exp: "Adam nói rõ: <i>“I don’t want to be a chef like her.”</i> → <b>F (False)</b>."
+      },
+      {
+        part: 2, num: 6,
+        text: "Adam thought cooking was fun after the class.",
+        options: [
+          { key: "A", label: "T (True)" },
+          { key: "B", label: "F (False)" }
+        ],
+        answer: "A",
+        exp: "Adam nói sau nửa tiếng vào học cậu ấy nhận ra đây là cơ hội tuyệt vời và <i>“making dishes can be great fun.”</i> → <b>T (True)</b>."
+      },
+      {
+        part: 2, num: 7,
+        text: "Adam took three hours to finish his special dish.",
+        options: [
+          { key: "A", label: "T (True)" },
+          { key: "B", label: "F (False)" }
+        ],
+        answer: "A",
+        exp: "Adam nói: <i>“It took me only three hours to make a very special meal...”</i> → <b>T (True)</b>."
+      },
+      {
+        part: 2, num: 8,
+        text: "There were 40 people in the cooking class with Adam.",
+        options: [
+          { key: "A", label: "T (True)" },
+          { key: "B", label: "F (False)" }
+        ],
+        answer: "B",
+        exp: "Trong bài nghe là <b>fourteen (14)</b> chứ không phải <i>forty (40)</i>: <i>“There were 14 of us...”</i> → <b>F (False)</b>."
+      }
+    ];
+
+    function renderQuestions() {
+      const p1 = document.getElementById("part1Container");
+      const p2 = document.getElementById("part2Container");
+      p1.innerHTML = "";
+      p2.innerHTML = "";
+
+      QUESTIONS.forEach(q => {
+        const block = document.createElement("div");
+        block.className = "q-block";
+        block.id = `qblock-${q.num}`;
+
+        const optsClass = q.part === 1 ? "opts-row" : "opts-tf";
+        const optsHtml = q.options.map(o => `
+          <label class="opt-label" id="lbl-${q.num}-${o.key}">
+            <input type="radio" name="q${q.num}" value="${o.key}" />
+            <span><b>${o.key}.</b> ${o.label}</span>
+          </label>
+        `).join("");
+
+        block.innerHTML = `
+          <div class="q-title">Question ${q.num}. ${q.text}</div>
+          <div class="${optsClass}">${optsHtml}</div>
+          <div class="q-explain" id="exp-${q.num}"></div>
+        `;
+        (q.part === 1 ? p1 : p2).appendChild(block);
+      });
+    }
+
+    function submitListening() {
+      const name = document.getElementById("studentName").value.trim();
+      const cls = document.getElementById("studentClass").value.trim();
+      const err = document.getElementById("formError");
+      if (!name || !cls) {
+        err.classList.add("show");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      err.classList.remove("show");
+
+      let correct = 0;
+      QUESTIONS.forEach(q => {
+        const pickedEl = document.querySelector(`input[name="q${q.num}"]:checked`);
+        const picked = pickedEl ? pickedEl.value : null;
+        const block = document.getElementById(`qblock-${q.num}`);
+        const expEl = document.getElementById(`exp-${q.num}`);
+
+        // Disable all inputs
+        document.querySelectorAll(`input[name="q${q.num}"]`).forEach(inp => inp.disabled = true);
+
+        const isOk = picked === q.answer;
+        if (isOk) correct++;
+
+        block.classList.add(isOk ? "is-correct" : "is-wrong");
+        const rightLbl = document.getElementById(`lbl-${q.num}-${q.answer}`);
+        if (rightLbl) rightLbl.classList.add("ans-correct");
+        if (picked && picked !== q.answer) {
+          const wrongLbl = document.getElementById(`lbl-${q.num}-${picked}`);
+          if (wrongLbl) wrongLbl.classList.add("ans-wrong");
+        }
+
+        expEl.innerHTML = `${isOk ? "✅ <b>Chính xác!</b>" : `❌ <b>Chưa đúng.</b> Đáp án đúng là <b>${q.answer}</b>.`}<br>💡 ${q.exp}`;
+        expEl.classList.add("show");
+      });
+
+      const score10 = ((correct / QUESTIONS.length) * 10).toFixed(1).replace(/\.0$/, "");
+      document.getElementById("score10").textContent = score10;
+      document.getElementById("scoreDetail").textContent = `Đúng ${correct} / ${QUESTIONS.length} câu (${name} – Lớp ${cls})`;
+      document.getElementById("resultBox").classList.add("show");
+
+      document.getElementById("submitBtn").style.display = "none";
+      document.getElementById("resetBtn").style.display = "inline-block";
+      document.getElementById("scriptBtn").style.display = "inline-block";
+
+      // Send to Google Sheets
+      if (SHEET_WEBHOOK_URL) {
+        fetch(SHEET_WEBHOOK_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({
+            examName: EXAM_NAME,
+            name: name,
+            studentClass: cls,
+            score: score10,
+            correct: `${correct} / ${QUESTIONS.length}`,
+            duration: "Listening",
+            violations: "0 / 3"
+          })
+        }).catch(() => {});
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function resetListening() {
+      document.getElementById("resultBox").classList.remove("show");
+      document.getElementById("tapescriptBox").classList.remove("show");
+      document.getElementById("submitBtn").style.display = "inline-block";
+      document.getElementById("resetBtn").style.display = "none";
+      document.getElementById("scriptBtn").style.display = "none";
+      renderQuestions();
+    }
+
+    function toggleScript() {
+      document.getElementById("tapescriptBox").classList.toggle("show");
+    }
+
+    renderQuestions();
+  </script>
+</body>
+</html>
